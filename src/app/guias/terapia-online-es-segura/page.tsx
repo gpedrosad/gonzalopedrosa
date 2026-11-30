@@ -36,9 +36,19 @@ export default function GuiaTerapiaOnlineEsSeguraPage() {
           answer:
             "El formato online no sirve para urgencias: puede acompañar un momento difícil, pero no puede trasladarte ni activar ayuda física. Por eso al inicio se acostumbra acordar dónde estás, con quién vives, un contacto de emergencia y qué hacer si la situación se desborda. Ante riesgo inmediato, en Chile se llama al 131 (SAMU) o se acude al servicio de urgencia más cercano, y existe la línea de prevención del suicidio *4141, gratuita desde celulares.",
         },
+        {
+          question: "¿Es segura y confidencial la terapia psicológica por videollamada?",
+          answer:
+            "Puede serlo, si se cumplen condiciones concretas. El secreto profesional rige igual que en la consulta presencial; además, la plataforma no debería grabar sin tu acuerdo explícito, conviene que estés en un lugar privado donde nadie te escuche y que exista un plan acordado para una crisis. Si alguna de esas piezas no está clara, vale la pena preguntarlo antes de seguir.",
+        },
+        {
+          question: "¿Qué pasa si se corta la conexión en plena sesión?",
+          answer:
+            "Lo ideal es haberlo acordado antes, para que un corte no te deje esperando sin saber qué hacer. Las alternativas habituales son reintentar la conexión, seguir por teléfono o reagendar el tiempo que quedó pendiente. Cómo se maneja depende de cada profesional, así que conviene preguntarlo al inicio.",
+        },
       ]}
-      updatedIso="2026-11-01"
-      updatedLabel="1 de noviembre de 2026"
+      updatedIso="2026-11-30"
+      updatedLabel="30 de noviembre de 2026"
       relatedSite={[
         {
           href: "/terapia-online",
@@ -107,6 +117,25 @@ export default function GuiaTerapiaOnlineEsSeguraPage() {
         <Link href="/terapia-online">terapia online</Link> resume qué es y cómo
         se organiza en Chile, para que sepas qué estás evaluando antes de
         entrar en los detalles de privacidad.
+      </p>
+
+      <h2>¿Es segura y confidencial la terapia por videollamada?</h2>
+      <p>
+        Puede serlo, pero no por el solo hecho de ser online: depende de
+        condiciones concretas. El secreto profesional rige igual que en una
+        consulta presencial, así que lo que cuentas queda resguardado con los
+        mismos límites acotados que se explican más abajo. Lo que cambia es el
+        entorno: la plataforma, el enlace y el lugar desde donde te conectas
+        pasan a ser parte del encuadre.
+      </p>
+      <p>
+        En la práctica, una sesión por videollamada es segura y confidencial
+        cuando se cumplen cuatro cosas: quien te atiende explica el secreto
+        profesional y sus límites, la plataforma no graba sin tu acuerdo
+        explícito, tú estás en un lugar privado donde nadie te escucha y existe
+        un plan acordado si aparece una crisis. Si falta alguna, no significa
+        que el formato no sirva, sino que hay algo que conversar antes de
+        seguir.
       </p>
 
       <h2>Confidencialidad y secreto profesional</h2>
@@ -223,6 +252,62 @@ export default function GuiaTerapiaOnlineEsSeguraPage() {
         interrumpan durante esa hora. Otras son límites que se asumen y que
         corresponde conversar con quien te atiende, no descubrir sobre la
         marcha.
+      </p>
+
+      <p>
+        Dicho corto: las desventajas de la terapia online tienen menos que ver
+        con la tecnología que con las condiciones del encuentro, y conviene
+        pesarlas frente a lo que el formato te facilita. Si estás comparando,{" "}
+        <Link href="/guias/terapia-online-o-presencial">
+          terapia online o presencial
+        </Link>{" "}
+        pone ambas opciones lado a lado.
+      </p>
+
+      <h2>Cómo saber si tu sesión online es segura: lista de verificación</h2>
+      <p>
+        Antes de empezar, o en las primeras sesiones, puedes revisar estos
+        puntos. Son referencias prácticas, no una norma: sirven para notar qué
+        está claro y qué falta conversar.
+      </p>
+      <ul>
+        <li>
+          Quien te atiende te explicó cómo funciona la confidencialidad, sus
+          límites y qué se registra en la ficha.
+        </li>
+        <li>
+          La sesión no se graba, salvo que hayas dado tu consentimiento
+          explícito y sepas para qué y quién la escucha.
+        </li>
+        <li>
+          El enlace de la sesión es de uso personal y no está publicado en un
+          lugar abierto.
+        </li>
+        <li>
+          Estás en un lugar donde nadie te escucha, idealmente con audífonos y
+          la puerta cerrada.
+        </li>
+        <li>
+          Te conectas desde una red propia o de confianza, en vez de una wifi
+          pública.
+        </li>
+        <li>
+          Hay un plan acordado si se corta la conexión: cómo se retoma y por qué
+          vía.
+        </li>
+        <li>
+          Hay un plan acordado para una crisis: dónde estás, un contacto de
+          emergencia y a quién llamar.
+        </li>
+      </ul>
+      <p>
+        La lista cubre las condiciones de la sesión, pero no reemplaza un paso
+        previo: verificar que quien te atiende sea un profesional habilitado.
+        Cómo hacerlo está explicado en{" "}
+        <Link href="/guias/como-elegir-psicologo-online">
+          cómo elegir psicólogo online
+        </Link>
+        .
       </p>
 
       <h2>Crisis o riesgo durante una videollamada</h2>
