@@ -882,6 +882,106 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
 const QUESTION_PAGES: InfoPage[] = [
   {
     cluster: "preguntas",
+    slug: "que-es-la-ansiedad-generalizada",
+    updated: "2026-11-30",
+    navLabel: "Ansiedad generalizada",
+    title: "Ansiedad generalizada (TAG): qué es y síntomas",
+    h1: "¿Qué es la ansiedad generalizada?",
+    description:
+      "Qué es el trastorno de ansiedad generalizada (TAG), sus síntomas más frecuentes, en qué se diferencia de un ataque de pánico y cómo se trata.",
+    answer:
+      "La ansiedad generalizada es una preocupación excesiva y difícil de controlar que aparece la mayor parte de los días, durante meses, y se reparte entre varios temas a la vez: trabajo, salud, familia o plata. Suele acompañarse de tensión, cansancio, irritabilidad, problemas de sueño o dificultad para concentrarse. Reconocerte en esta descripción no es un diagnóstico: eso lo hace un profesional en una evaluación.",
+    sections: [
+      {
+        heading: "Qué es la ansiedad generalizada",
+        paragraphs: [
+          "El nombre clínico es trastorno de ansiedad generalizada, a veces abreviado TAG. Lo central no es un miedo puntual, sino una preocupación que se estira: termina un tema y aparece otro, y la cabeza queda anticipando lo que podría salir mal aunque no haya nada urgente delante.",
+          "Muchas personas lo describen como no poder cortar la preocupación aunque sepan que es desproporcionada. Intentan razonar, distraerse o revisar todo de nuevo, y la inquietud vuelve. Con el tiempo, eso cansa y empieza a ocupar espacio en el trabajo, en las relaciones y en el descanso.",
+        ],
+      },
+      {
+        heading: "Síntomas más frecuentes de la ansiedad generalizada",
+        paragraphs: [
+          "Además de la preocupación, suelen aparecer señales que se mantienen en el día a día. No tienes que reconocerte en todas, y ninguna por sí sola confirma un trastorno.",
+          "El cuerpo también participa: puede haber palpitaciones, sensación de falta de aire, malestar en el estómago o mandíbula y hombros apretados durante horas. El detalle de lo que se siente en cada parte del cuerpo, y cuándo conviene una revisión médica, está en [síntomas físicos de la ansiedad](/preguntas/sintomas-fisicos-de-la-ansiedad).",
+        ],
+        bullets: [
+          "Inquietud o sensación de estar con los nervios de punta.",
+          "Cansancio que no se explica solo por la actividad del día.",
+          "Dificultad para concentrarse o sensación de quedar en blanco.",
+          "Irritabilidad, menos paciencia con lo cotidiano.",
+          "Tensión muscular sostenida.",
+          "Sueño alterado: cuesta dormirse, despiertas a medianoche o no descansas.",
+        ],
+      },
+      {
+        heading: "¿Existe el ataque de ansiedad generalizada?",
+        paragraphs: [
+          "No como término clínico. La ansiedad generalizada no se presenta como un ataque: es una preocupación de fondo, sostenida, que acompaña buena parte de los días. Puede tener momentos más intensos, pero no funciona como una crisis que empieza y termina.",
+          "Lo que llega de golpe, con miedo intenso y un pico en minutos, suele corresponder a un ataque de pánico. Esa diferencia, y lo que la gente suele querer decir con «ataque de ansiedad», está explicada en [ataque de ansiedad o de pánico](/preguntas/ataque-de-ansiedad-o-ataque-de-panico).",
+        ],
+      },
+      {
+        heading: "Ansiedad generalizada y ataques de pánico",
+        paragraphs: [
+          "Pueden darse juntos. Una persona puede vivir con la preocupación de fondo y, además, tener crisis de pánico puntuales. Son cuadros distintos, y la guía CG113 de NICE los aborda en un mismo documento. Si te reconoces en ambos, eso se ordena en una evaluación, no con una lista.",
+        ],
+      },
+      {
+        heading: "Diferencia con el estrés y con la preocupación normal",
+        paragraphs: [
+          "Preocuparse es parte de la vida: ante un problema concreto, la preocupación ayuda a prepararse y suele bajar cuando el problema se resuelve. En la ansiedad generalizada, la preocupación sigue aunque el tema cambie o se resuelva, y cuesta frenarla aunque no sirva para nada práctico.",
+          "El estrés, en cambio, suele estar más ligado a una carga reconocible, como un periodo de mucho trabajo, y tiende a ceder cuando esa carga baja. La comparación completa está en [ansiedad o estrés](/preguntas/ansiedad-o-estres). Si lo que más te pesa es la cabeza que sigue dando vueltas de noche, revisa [por qué la mente no para](/preguntas/por-que-la-mente-no-para).",
+        ],
+      },
+      {
+        heading: "Cómo se trata la ansiedad generalizada",
+        paragraphs: [
+          "La psicoterapia es parte central del tratamiento. Guías clínicas como la de NICE recomiendan, en particular, la terapia cognitivo-conductual, que trabaja la forma en que se sostiene la preocupación y lo que se hace para manejarla. Qué implica ese enfoque está en [qué es la terapia cognitivo-conductual](/preguntas/que-es-la-terapia-cognitivo-conductual).",
+          "En algunos casos también corresponde una evaluación médica o psiquiátrica para considerar medicación. Esa decisión la toma un médico, y muchas veces se combina con la terapia. El camino y los tiempos dependen de cada persona: ninguna página puede decirte cuánto vas a demorar ni qué resultado vas a tener.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Qué es el trastorno de ansiedad generalizada?",
+        answer:
+          "Es un cuadro de ansiedad en que la preocupación es excesiva, difícil de controlar y se mantiene la mayor parte de los días durante meses, repartida entre varios temas. Se acompaña de síntomas como tensión, cansancio o mal dormir. El diagnóstico lo hace un profesional.",
+      },
+      {
+        question: "¿Cuáles son los síntomas de la ansiedad generalizada?",
+        answer:
+          "Además de la preocupación constante, suelen aparecer inquietud, cansancio, dificultad para concentrarse, irritabilidad, tensión muscular y problemas de sueño. También puede haber síntomas en el cuerpo, como palpitaciones o malestar digestivo. No hace falta tenerlos todos.",
+      },
+      {
+        question: "¿Existe el ataque de ansiedad generalizada?",
+        answer:
+          "No como diagnóstico. La ansiedad generalizada es sostenida, no se presenta en forma de ataque. Cuando aparece una crisis brusca con miedo intenso que llega a su máximo en minutos, suele tratarse de un ataque de pánico.",
+      },
+      {
+        question: "¿Se puede tener ansiedad generalizada y ataques de pánico?",
+        answer:
+          "Sí. Son cuadros distintos que pueden darse en la misma persona: preocupación de fondo la mayor parte del tiempo y, además, crisis puntuales de pánico. Ordenar qué está pasando corresponde a una evaluación.",
+      },
+      {
+        question: "¿La ansiedad generalizada se cura?",
+        answer:
+          "Se trata, y con tratamiento suele mejorar. La psicoterapia, especialmente la terapia cognitivo-conductual, es una de las opciones que recomiendan las guías clínicas, y a veces se suma medicación indicada por un médico. Cómo evoluciona depende de cada persona.",
+      },
+    ],
+    related: [
+      { href: "/preguntas/sintomas-fisicos-de-la-ansiedad", label: "Síntomas físicos de la ansiedad" },
+      { href: "/preguntas/ataque-de-ansiedad-o-ataque-de-panico", label: "Ataque de ansiedad o de pánico" },
+      { href: "/preguntas/ansiedad-o-estres", label: "Ansiedad o estrés" },
+      { href: "/preguntas/por-que-la-mente-no-para", label: "Por qué la mente no para" },
+      { href: "/preguntas/que-es-la-terapia-cognitivo-conductual", label: "Terapia cognitivo-conductual" },
+    ],
+    safety:
+      "Si la preocupación viene con ideas de hacerte daño, llama al *4141. Ante dolor de pecho nuevo, desmayo o falta de aire que no cede, llama al 131 o acude a un servicio de urgencia.",
+    sources: [NICE_ANSIEDAD, DIPRECE_ANSIEDAD],
+  },
+  {
+    cluster: "preguntas",
     slug: "ataque-de-ansiedad-o-ataque-de-panico",
     updated: "2026-11-28",
     navLabel: "Ataque de ansiedad o de pánico",
@@ -974,6 +1074,7 @@ const QUESTION_PAGES: InfoPage[] = [
       },
     ],
     related: [
+      { href: "/preguntas/que-es-la-ansiedad-generalizada", label: "Ansiedad generalizada" },
       { href: "/preguntas/que-es-un-ataque-de-panico", label: "Qué es un ataque de pánico" },
       { href: "/preguntas/sintomas-fisicos-de-la-ansiedad", label: "Síntomas físicos de la ansiedad" },
       { href: "/guias/ataque-de-panico-que-hacer", label: "Qué hacer en un ataque de pánico" },
@@ -1599,6 +1700,7 @@ const QUESTION_PAGES: InfoPage[] = [
       },
     ],
     related: [
+      { href: "/preguntas/que-es-la-ansiedad-generalizada", label: "Ansiedad generalizada" },
       { href: "/psicologo-ansiedad-chillan", label: "Ansiedad: qué es y cómo se trabaja" },
       { href: "/guias/regulacion-emocional", label: "Cómo se regula una emoción" },
       { href: "/preguntas/ansiedad-o-estres", label: "Ansiedad o estrés" },

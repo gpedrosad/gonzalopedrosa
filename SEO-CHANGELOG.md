@@ -2,6 +2,28 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-11-30 — Contenido nuevo: ansiedad generalizada (TAG) y refuerzo de terapia online segura
+
+### `/preguntas/que-es-la-ansiedad-generalizada` (nueva)
+- Nueva ficha informativa en `QUESTION_PAGES` (primer elemento). Ninguna URL del sitio trataba el trastorno de ansiedad generalizada; las queries caían en `/preguntas/sintomas-fisicos-de-la-ansiedad`, que no responde esa intención.
+- Queries objetivo (GSC 90 d al 28/11/2026): "trastorno de ansiedad generalizada síntomas" (6 impr, pos 25,7); "ataque de ansiedad generalizada" (5 impr, pos 20,2); "ansiedad generalizada con ataques de panico" (3 impr, pos 26,0).
+- No se disputa "ansiedad generalizada síntomas físicos" (6 impr, pos 9,5): queda en síntomas físicos; acá solo un párrafo de resumen con enlace.
+- Secciones: qué es, síntomas frecuentes (bullets), "¿Existe el ataque de ansiedad generalizada?", TAG y pánico (breve, enlaza a ataque de ansiedad o de pánico), diferencia con estrés y preocupación normal, cómo se trata en general (TCC según NICE, evaluación médica para medicación, sin prometer resultados). 5 FAQs basadas en las queries. Fuentes: NICE CG113 y DIPRECE.
+- Enlaces entrantes: agregado en `related` de `sintomas-fisicos-de-la-ansiedad` y de `ataque-de-ansiedad-o-ataque-de-panico`.
+- `organic-routes.ts`: nueva ruta (lastModified 2026-11-30, priority 0.72).
+
+### `/guias/terapia-online-es-segura` (refuerzo)
+- GSC 28 d al 28/11: 30 impr, 0 clics, pos 14,4. Queries 90 d: "¿es segura y confidencial la terapia psicológica por videollamada?" (11 impr, pos 10,0); "desventajas de la terapia online" (10 impr, pos 25,0).
+- Sin cambios en title, description, h1 ni breadcrumbLabel.
+- Nueva sección H2 "¿Es segura y confidencial la terapia por videollamada?" (respuesta directa) tras "Qué significa que la terapia online sea segura".
+- Nueva sección H2 con lista de verificación de 7 ítems antes de "Crisis o riesgo durante una videollamada", con enlace a `/guias/como-elegir-psicologo-online` para la habilitación.
+- Párrafo-resumen de desventajas al final de "Riesgos reales y desventajas" con enlace a `/guias/terapia-online-o-presencial`.
+- 2 FAQs nuevas: confidencialidad por videollamada y corte de conexión.
+- `updatedIso`/`updatedLabel` ya existían: se actualizaron a 2026-11-30 en lugar de duplicar props (evita error TS de atributo JSX repetido).
+- `organic-routes.ts`: ruta agregada tras `/guias/regulacion-emocional` (lastModified 2026-11-30, priority 0.72).
+
+Medir: 2026-12-14 (14 d) y 2026-12-28 (28 d)
+
 ## 2026-11-28 — Contenido nuevo: ataque de ansiedad vs. ataque de pánico + refuerzo de ERP para el TOC
 
 ### `/preguntas/ataque-de-ansiedad-o-ataque-de-panico` (nueva)
