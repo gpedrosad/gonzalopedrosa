@@ -2190,7 +2190,7 @@ const QUESTION_PAGES: InfoPage[] = [
   {
     cluster: "preguntas",
     slug: "como-es-una-sesion-de-psicologia-online",
-    updated: "2026-10-30",
+    updated: "2026-12-02",
     navLabel: "Cómo es la hora",
     crumbParent: { label: "Terapia online", href: "/terapia-online" },
     title: "¿Cómo es una sesión de psicología online? Paso a paso",
@@ -2236,6 +2236,22 @@ const QUESTION_PAGES: InfoPage[] = [
           "Tampoco responde si el formato puede servir: eso está en [¿la terapia online funciona?](/preguntas/la-terapia-online-funciona). El mapa del formato está en [terapia online](/terapia-online). La atención local, con sala en Chillán, es [psicólogo online en Chillán](/psicologo-online-chillan). Esta ficha se queda en cómo es la hora.",
         ],
       },
+      {
+        heading: "6. Si se corta la conexión o te interrumpen",
+        paragraphs: [
+          "Si la imagen se congela o se cae la llamada, vuelve a entrar con el mismo enlace. Muchas veces basta con eso. Si la conexión sigue inestable, apagar la cámara un rato puede ayudar a que pase el audio. Si te cuesta escuchar, dilo apenas pase: repetir una frase es mejor que adivinarla.",
+          "Conviene preguntar al principio qué se hace si pasa, y no resolverlo en medio del corte. Si la hora no se puede retomar, en la página de atención está escrito que se retoma o se reprograma sin un cobro extra por ese corte. Esta ficha no agrega otras reglas.",
+          "Si alguien entra a la pieza o golpea la puerta, avisa y pausa. No hace falta seguir hablando como si nada: la conversación se retoma cuando vuelves a estar a solas. Si pasa seguido, vale la pena revisar el lugar o el horario. Lo que toca a privacidad, plataformas y datos está en [¿es segura la terapia online?](/guias/terapia-online-es-segura).",
+        ],
+      },
+      {
+        heading: "7. Primera hora y horas siguientes",
+        paragraphs: [
+          "La primera hora suele incluir ponerse de acuerdo en el motivo de consulta: qué te trae, qué te gustaría que cambie y cómo se va a trabajar. También es un buen momento para preguntar lo práctico, por ejemplo qué hacer si se corta la conexión.",
+          "Las horas siguientes retoman el hilo. Traes un punto de la semana, a veces el paso que anotaste la vez anterior, y la conversación sigue desde ahí. No hay una estructura fija que se repita igual cada semana ni un número de horas que sirva para todos.",
+          "Cómo se sostiene ese hilo de una semana a otra está en [cómo funciona la terapia psicológica online](/preguntas/como-funciona-la-terapia-psicologica-online). Cuánto puede durar un proceso completo es otra pregunta: [cuánto dura una terapia psicológica](/preguntas/cuanto-dura-una-terapia-psicologica).",
+        ],
+      },
     ],
     faqs: [
       {
@@ -2258,6 +2274,21 @@ const QUESTION_PAGES: InfoPage[] = [
         answer:
           "La videollamada es para quien está en Chile, con horario compatible, conexión y un lugar privado. La consulta presencial está en Chillán. Esta página no abre sedes en otras ciudades.",
       },
+      {
+        question: "¿Cuánto dura una sesión de psicología online?",
+        answer:
+          "Dura 50 minutos, lo mismo que una sesión presencial. Cuánto dura un proceso completo es otra pregunta, que se responde en la ficha sobre cuánto dura una terapia psicológica.",
+      },
+      {
+        question: "¿Qué necesito para una sesión por videollamada?",
+        answer:
+          "Una conexión estable, cámara, micrófono y un lugar privado, idealmente una pieza con puerta. Si la casa es ruidosa o hay gente cerca, unos audífonos ayudan. Sirve un computador, una tablet o un celular.",
+      },
+      {
+        question: "¿Qué pasa si se corta internet en plena sesión?",
+        answer:
+          "Vuelve a entrar con el mismo enlace. Si no se puede seguir, la página de atención indica que se retoma o se reprograma sin un cobro extra por ese corte.",
+      },
     ],
     related: [
       { href: "/terapia-online", label: "Terapia online" },
@@ -2265,6 +2296,8 @@ const QUESTION_PAGES: InfoPage[] = [
       { href: "/preguntas/la-terapia-online-funciona", label: "¿La terapia online funciona?" },
       { href: "/psicologo-online-chillan", label: "Psicólogo online en Chillán" },
       { href: "/terapia-online-vs-presencial-chillan", label: "Online y presencial" },
+      { href: "/guias/terapia-online-es-segura", label: "¿Es segura la terapia online?" },
+      { href: "/preguntas/cuanto-dura-una-terapia-psicologica", label: "¿Cuánto dura una terapia psicológica?" },
     ],
     safety:
       "Una videollamada no es una urgencia. Si hay ideas de hacerte daño o de querer morir, llama ahora al *4141. Es gratuito, confidencial y atiende las 24 horas. Salud Responde atiende al 600 360 7777. En una urgencia, llama al 131.",

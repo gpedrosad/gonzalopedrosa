@@ -2,6 +2,22 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-02 — Contenido nuevo: refuerzo de «¿Cómo es una sesión de psicología online?» (sin página nueva)
+
+### Página nueva: SKIP
+No se creó ninguna URL. Lo que tiene demanda ya tiene página o sería de venta/local: «certificado psicológico» corresponde a un servicio local; «desventajas de la terapia online» pertenece al cluster online vs presencial congelado (`/guias/terapia-online-o-presencial`, `/guias/terapia-online-es-segura`).
+
+### `/preguntas/como-es-una-sesion-de-psicologia-online`
+- Query exacta «¿cómo es una sesión de psicología online?»: 85 impr en 90 d repartidas entre `/terapia-online` (p66), `/preguntas/como-funciona-la-terapia-psicologica-online` (p37,5) y esta página (18 impr, p38,2; 13 impr en 28 d, p26,5). A nivel página: 39 impr en 28 d, p13,3 (x7,9).
+- Otras queries de la página: «sesiones online» 2 impr p69,5; «psicologo por videollamada» 1 impr p17; «cuanto dura una sesion de terapia psicologica» 12 impr p73 (su intención de proceso se deriva por enlace a `/preguntas/cuanto-dura-una-terapia-psicologica`, sin duplicar contenido).
+- Nuevas secciones al final: «6. Si se corta la conexión o te interrumpen» (reconectar con el mismo enlace, conviene acordar antes qué se hace si pasa, se retoma o reprograma sin cobro extra por el corte según lo ya publicado, avisar y pausar si alguien entra; enlace a `/guias/terapia-online-es-segura` para privacidad) y «7. Primera hora y horas siguientes» (motivo de consulta y forma de trabajo en la primera hora; las siguientes retoman el hilo; sin estructura fija ni plazos; enlaces a `/preguntas/como-funciona-la-terapia-psicologica-online` y `/preguntas/cuanto-dura-una-terapia-psicologica`).
+- 3 FAQs nuevas: duración de la sesión (50 minutos, sin cambios; ficha de duración del proceso mencionada sin enlace en la FAQ), qué se necesita para la videollamada y qué pasa si se corta internet.
+- `related`: se agregan `/guias/terapia-online-es-segura` y `/preguntas/cuanto-dura-una-terapia-psicologica`.
+- `updated` y `lastModified` en `src/lib/organic-routes.ts`: 2026-10-30 → 2026-12-02.
+- Sin cambios en title, description, h1 ni answer. Sin CTA de agenda.
+
+Medir: 2026-12-16 (14 d) y 2026-12-30 (28 d)
+
 ## 2026-11-30 — Contenido nuevo: ansiedad generalizada (TAG) y refuerzo de terapia online segura
 
 ### `/preguntas/que-es-la-ansiedad-generalizada` (nueva)
