@@ -293,7 +293,7 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
     changeFrequency: "monthly",
     priority: 0.72,
   },
-  { route: "/preguntas/como-es-una-sesion-de-psicologia-online", lastModified: "2026-10-30", changeFrequency: "monthly", priority: 0.72 },
+  { route: "/preguntas/como-es-una-sesion-de-psicologia-online", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/como-funciona-la-terapia-psicologica-online", lastModified: "2026-10-30", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/reembolso-isapre-terapia-online", lastModified: "2026-10-27", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/que-hace-un-especialista-en-estres-postraumatico", lastModified: "2026-10-30", changeFrequency: "monthly", priority: 0.72 },
