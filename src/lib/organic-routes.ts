@@ -262,7 +262,7 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
   { route: "/guias/terapia-online-es-segura", lastModified: "2026-11-30", changeFrequency: "monthly", priority: 0.72 },
   {
     route: "/guias/familiar-con-problema-de-alcohol",
-    lastModified: "2026-11-10",
+    lastModified: "2026-12-03",
     changeFrequency: "monthly",
     priority: 0.72,
   },
@@ -277,7 +277,7 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
   { route: "/preguntas/que-es-un-ataque-de-panico", lastModified: "2026-10-28", changeFrequency: "monthly", priority: 0.7 },
   { route: "/preguntas/ataque-de-ansiedad-o-ataque-de-panico", lastModified: "2026-11-28", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/que-es-la-ansiedad-generalizada", lastModified: "2026-11-30", changeFrequency: "monthly", priority: 0.72 },
-  { route: "/preguntas/cuanto-dura-un-duelo", lastModified: "2026-11-04", changeFrequency: "monthly", priority: 0.7 },
+  { route: "/preguntas/cuanto-dura-un-duelo", lastModified: "2026-12-03", changeFrequency: "monthly", priority: 0.7 },
   { route: "/preguntas/que-es-la-erp-para-el-toc", lastModified: "2026-11-28", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/obsesiones-y-compulsiones", lastModified: "2026-10-27", changeFrequency: "monthly", priority: 0.72 },
   { route: "/preguntas/procrastinacion-y-ansiedad", lastModified: "2026-10-19", changeFrequency: "monthly", priority: 0.72 },

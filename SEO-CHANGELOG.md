@@ -2,6 +2,29 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-03 — CTR 2026-12-03: familiar con problema de alcohol y cuánto dura un duelo
+
+Search Console (último día completo 2026-12-02). 90d: 81 clics / 4.614 impr / CTR 1.76 % / pos 30.8. 7d (2026-11-26..2026-12-02): 6 clics / 681 impr / CTR 0.88 % / pos 36.8 vs prev7 (2026-11-19..2026-11-25): 7 clics / 569 impr / CTR 1.23 % / pos 35.9. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-17 (14 d).
+
+### `/guias/familiar-con-problema-de-alcohol`
+
+Antes: 28d (2026-11-05..2026-12-02): 0 clics / 55 impr / CTR 0.00 % / pos 9.0; 7d 0/21 vs prev7 0/9. Consultas: (anonimizadas).
+Consulta objetivo: «cómo ayudar a un familiar con problema de alcohol (sin consultas visibles; según tema)». Title `Familiar con problema de alcohol: qué hacer y qué no` → `Cómo ayudar a un familiar con problema de alcohol`. Meta → «Cómo ayudar a un familiar que bebe de más: señales desde afuera, cómo hablarle en sobrio y por qué pagar, esconder o vigilar no ayuda.». H1: igual. Motivo: Sin consultas visibles: se orienta el title a la intención más buscada («cómo ayudar») y la meta cierra con un gancho concreto en vez de «No diagnostica».
+Modelo: claude-opus-5-5. Aplicado 2026-12-03. Medir 2026-12-17 (14 d).
+
+### `/preguntas/cuanto-dura-un-duelo`
+
+Antes: 28d (2026-11-05..2026-12-02): 0 clics / 41 impr / CTR 0.00 % / pos 10.5; 7d 0/11 vs prev7 0/13. Consultas: «cuanto dura un duelo» 0 clics/2 impr, pos 78.0; «cuanto dura?» 0 clics/1 impr, pos 5.0.
+Consulta objetivo: «cuanto dura un duelo». Title `¿Cuánto dura un duelo? No hay un plazo único` → `¿Cuánto dura un duelo? Lo normal y cuándo consultar`. Meta → «No hay un plazo único: el dolor vuelve en olas. Para hablar de duelo prolongado, el DSM-5-TR usa cerca de doce meses en adultos y la CIE-11, seis meses.». H1: igual. Motivo: La meta muestra en el snippet los plazos concretos que ya están en el lead (doce meses DSM-5-TR, seis CIE-11). El title promete qué es normal y cuándo consultar, en vez de solo negar un plazo.
+Modelo: claude-opus-5-5. Aplicado 2026-12-03. Medir 2026-12-17 (14 d).
+
+### Mediciones (sin control, no causal)
+
+- L21 (11-21, parcial 12d) `/preguntas/cada-cuanto-ir-al-psicologo`: 2026-11-09..2026-11-20 0/48 (CTR 0.0 %, pos 11.3) → 2026-11-21..2026-12-02 1/13 (CTR 7.69 %, pos 7.5)
+
+Lectura: L21 sigue parcial (12 d); la medición completa es el 2026-12-05. L42 (medidas-mesa-comedor) empeoró en los 7 d previos al re-cambio del 27/11; el reintento se mide el 2026-12-11.
+
+
 ## 2026-12-02 — Contenido nuevo: refuerzo de «¿Cómo es una sesión de psicología online?» (sin página nueva)
 
 ### Página nueva: SKIP
