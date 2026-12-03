@@ -797,12 +797,12 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
   {
     cluster: "guias",
     slug: "familiar-con-problema-de-alcohol",
-    updated: "2026-11-10",
+    updated: "2026-12-03",
     navLabel: "Familiar con problema de alcohol",
-    title: "Familiar con problema de alcohol: qué hacer y qué no",
+    title: "Cómo ayudar a un familiar con problema de alcohol",
     h1: "Qué hacer si un familiar tiene un problema con el alcohol",
     description:
-      "Qué hacer si un familiar bebe de más: señales que se ven desde afuera, cómo hablarle en sobrio y qué no ayuda: pagar, esconder o vigilar. No diagnostica.",
+      "Cómo ayudar a un familiar que bebe de más: señales desde afuera, cómo hablarle en sobrio y por qué pagar, esconder o vigilar no ayuda.",
     answer:
       "Si un familiar bebe de más, el problema no se define solo por la cantidad. Importa si el alcohol ya decide el ánimo, el sueño, la plata o las peleas, y si los intentos de parar duran poco. Tú puedes anotar hechos, hablarle en sobrio y cuidar tus límites. No puedes controlar el trago de otra persona ni diagnosticarla.",
     sections: [
