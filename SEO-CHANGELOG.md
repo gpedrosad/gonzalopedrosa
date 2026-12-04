@@ -2,6 +2,27 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-04 — Contenido nuevo: refuerzo de /guias/familiar-con-ludopatia (sin página nueva)
+
+### Tarea 1 — Nueva página: SKIP
+No se creó ninguna página. Lo que tiene demanda ya tiene URL o rompe las reglas del sitio informativo:
+- «certificado psicológico» (43 impr) → corresponde al servicio local de Chillán, no a una guía informativa.
+- «desventajas de la terapia online» (30 impr) y variantes → ya cubierto por `/guias/terapia-online-o-presencial` (congelada).
+- «psiquiatra terapia» → ya cubierto por `/guias/psicologo-o-psiquiatra` (congelada).
+- «cuánto dura una sesión» (16 impr) → se resuelve dentro de páginas existentes.
+
+### `src/app/guias/familiar-con-ludopatia/page.tsx`
+GSC 28 d: 65 impr, 0 clics, posición media 14,3 (x4 vs ritmo previo). Queries visibles (90 d): «ludopatia» 6 impr p89,7; «como ayudar a un ludopata» 5 impr p95; «ayuda a ludopatía» 4 impr p95; «ayuda a ludopatas» 1 impr p98; «psiquiatra ludopatia» 1 impr p94.
+- Nueva sección `<h2>Cómo ayudar a un ludópata: lo que sí puedes hacer</h2>` antes de «Qué no depende de ti»: párrafo + lista de 6 acciones que resumen la guía (conversar con hechos, no pagar deudas ni prestar plata, proteger la economía del hogar, acompañar a buscar ayuda, cuidar el desgaste propio, buscar apoyo para sí). Apunta a «como ayudar a un ludopata», «ayuda a ludopatía», «ayuda a ludopatas».
+- Nueva sección `<h2>Si no quiere ayuda</h2>`: límites que se sostienen aunque no acepte tratarse y orientación para el familiar sin culpa; enlace interno a `/preguntas/la-ludopatia-es-una-enfermedad`.
+- `faqs` con 5 preguntas (schema FAQPage vía GuiaArticle): cómo ayudar, si no reconoce el problema, pagar deudas de juego, psicólogo o psiquiatra (apunta a «psiquiatra ludopatia»), riesgo de hacerse daño (*4141 y urgencias).
+- `updatedIso="2026-12-04"` / `updatedLabel="4 de diciembre de 2026"`.
+- `relatedGuides`: + `/preguntas/la-ludopatia-es-una-enfermedad` y `/preguntas/pareja-con-adiccion-al-juego`.
+- Sin cambios en title, description, path, breadcrumbLabel, relatedSite ni párrafos existentes. Sin CTA ni enlaces nuevos a páginas locales.
+- `src/lib/organic-routes.ts`: `lastModified` de `/guias/familiar-con-ludopatia` 2026-10-23 → 2026-12-04 (sitemap).
+
+Medir: 2026-12-18 (14 d) y 2027-01-01 (28 d)
+
 ## 2026-12-03 — CTR 2026-12-03: familiar con problema de alcohol y cuánto dura un duelo
 
 Search Console (último día completo 2026-12-02). 90d: 81 clics / 4.614 impr / CTR 1.76 % / pos 30.8. 7d (2026-11-26..2026-12-02): 6 clics / 681 impr / CTR 0.88 % / pos 36.8 vs prev7 (2026-11-19..2026-11-25): 7 clics / 569 impr / CTR 1.23 % / pos 35.9. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-17 (14 d).

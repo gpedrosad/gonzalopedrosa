@@ -245,7 +245,7 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
     priority: 0.8,
   },
   { route: "/guias", lastModified: "2026-10-28", changeFrequency: "monthly", priority: 0.75 },
-  { route: "/guias/familiar-con-ludopatia", lastModified: "2026-10-23", changeFrequency: "monthly", priority: 0.7 },
+  { route: "/guias/familiar-con-ludopatia", lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.7 },
   { route: "/guias/psicologo-o-psiquiatra", lastModified: "2026-10-28", changeFrequency: "monthly", priority: 0.7 },
   { route: "/guias/ataque-de-panico-que-hacer", lastModified: "2026-10-24", changeFrequency: "monthly", priority: 0.7 },
   { route: "/guias/duelo-etapas-y-mitos", lastModified: "2026-10-17", changeFrequency: "monthly", priority: 0.7 },

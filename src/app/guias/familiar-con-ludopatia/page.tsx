@@ -15,6 +15,35 @@ export default function GuiaFamiliarLudopatiaPage() {
       breadcrumbLabel="Familiar con ludopatía"
       path={path}
       description={description}
+      updatedIso="2026-12-04"
+      updatedLabel="4 de diciembre de 2026"
+      faqs={[
+        {
+          question: "¿Cómo ayudar a un ludópata?",
+          answer:
+            "Habla en un momento tranquilo y apóyate en hechos concretos, no en insultos. No pagues deudas de juego ni prestes plata, y protege la economía de la casa. Ofrece acompañarlo a buscar ayuda profesional y busca también apoyo para ti.",
+        },
+        {
+          question: "¿Qué hago si mi familiar no quiere reconocer que tiene un problema con el juego?",
+          answer:
+            "No puedes obligar a un adulto a querer parar, pero sí puedes sostener tus límites aunque no acepte tratarse: no financiar el juego y cuidar la plata del hogar. Repite el límite con calma y deja la puerta abierta para cuando quiera hablar de ayuda. Mientras tanto, tú sí puedes pedir orientación para ti como familiar.",
+        },
+        {
+          question: "¿Debo pagar las deudas de juego de mi familiar?",
+          answer:
+            "Pagar la deuda que dejó la apuesta suele alivianar el momento y permitir que el ciclo siga. Proteger el techo o la comida de los niños es distinto a cubrir el juego. Anota deudas, fechas y a quién se le debe; si hay que ordenar pagos o hablar con un banco, eso se consulta con alguien que sepa de deudas, porque un psicólogo no reemplaza esa orientación.",
+        },
+        {
+          question: "¿La ludopatía la trata un psicólogo o un psiquiatra?",
+          answer:
+            "La base suele ser la psicoterapia con un profesional que trabaje adicciones. La evaluación psiquiátrica se suma si hay depresión, ansiedad intensa u otro problema al lado, porque el psiquiatra es médico y puede indicar medicación. No siempre hay que elegir uno solo: a veces trabajan en paralelo. La guía Psicólogo o psiquiatra de este sitio explica la diferencia con más detalle.",
+        },
+        {
+          question: "¿Qué hago si habla de hacerse daño por las deudas?",
+          answer:
+            "Tómalo en serio y pon la seguridad primero, aunque lo diga en medio de una discusión por plata. No entregues plata bajo amenaza y no enfrentes eso a solas. En Chile puedes llamar al *4141, la línea de prevención del suicidio, y si hay riesgo inmediato, recurre a un servicio de urgencia.",
+        },
+      ]}
       relatedSite={[
         {
           href: "/tratamiento-ludopatia-chillan",
@@ -47,6 +76,16 @@ export default function GuiaFamiliarLudopatiaPage() {
           href: "/guias/familiar-con-problema-de-alcohol",
           label: "Familiar con problema de alcohol",
           note: "Si el patrón que ves en casa es la bebida y no la apuesta.",
+        },
+        {
+          href: "/preguntas/la-ludopatia-es-una-enfermedad",
+          label: "¿La ludopatía es una enfermedad?",
+          note: "Por qué el juego compulsivo no se explica solo por falta de voluntad.",
+        },
+        {
+          href: "/preguntas/pareja-con-adiccion-al-juego",
+          label: "Pareja con adicción al juego",
+          note: "Si quien juega es tu pareja y compartes la economía de la casa.",
         },
       ]}
     >
@@ -246,6 +285,62 @@ export default function GuiaFamiliarLudopatiaPage() {
         problema de plata y de juego, que los adultos lo están viendo y que
         ellos no tienen que arreglarlo. Un niño que escucha “no le digas a
         nadie” queda sosteniendo un miedo que no le corresponde.
+      </p>
+
+      <h2>Cómo ayudar a un ludópata: lo que sí puedes hacer</h2>
+      <p>
+        Ayudar a una persona con adicción al juego no es convencerla en una
+        sola conversación ni resolverle las deudas. Es cambiar lo que depende
+        de ti, para que el juego deje de tener un colchón y para que, cuando
+        ella quiera ayuda, el camino ya esté a mano. Lo que plantea esta guía
+        se puede resumir en unas pocas acciones:
+      </p>
+      <ul>
+        <li>
+          Elige un momento tranquilo, sin público y lejos de una pérdida
+          reciente, y habla desde hechos concretos: fechas, montos y pagos que
+          quedaron pendientes.
+        </li>
+        <li>
+          No pagues deudas de juego ni prestes plata, aunque te la pidan con
+          urgencia o para “otra cosa”. Cubrir lo básico de la casa no es lo
+          mismo que financiar la apuesta.
+        </li>
+        <li>
+          Protege la economía del hogar: separa cuentas cuando se pueda, cambia
+          claves y lleva un registro de deudas y a quién se le debe.
+        </li>
+        <li>
+          Ofrece acompañarla a buscar ayuda profesional, por ejemplo pidiendo
+          la hora juntos o yendo con ella si así lo quiere.
+        </li>
+        <li>
+          Cuida tu propio desgaste: tu sueño, tu pega y tu salud no deberían
+          girar completos alrededor del juego de otra persona.
+        </li>
+        <li>
+          Busca apoyo para ti, con alguien de confianza o en un espacio
+          profesional, sin esperar a que ella acepte tratarse.
+        </li>
+      </ul>
+
+      <h2>Si no quiere ayuda</h2>
+      <p>
+        Que la persona niegue el problema o rechace tratarse no anula tus
+        límites. Puedes seguir sin prestar plata, sin cubrir deudas de juego y
+        cuidando las cuentas de la casa, aunque ella se enoje o diga que
+        exageras. Esos límites no son un castigo: son la parte del problema que
+        sí está en tus manos.
+      </p>
+      <p>
+        Tú puedes pedir orientación para ti como familiar, aunque ella no haya
+        dado ningún paso. Hacerlo no es rendirse ni traicionarla, y no tienes
+        por qué cargar culpa por cuidarte. También ayuda entender por qué{" "}
+        <Link href="/preguntas/la-ludopatia-es-una-enfermedad">
+          la ludopatía es una enfermedad
+        </Link>{" "}
+        y no solo un asunto de fuerza de voluntad: mirarlo así baja la pelea
+        sobre quién tiene la culpa y deja más espacio para hablar de ayuda.
       </p>
 
       <h2>Qué no depende de ti</h2>
