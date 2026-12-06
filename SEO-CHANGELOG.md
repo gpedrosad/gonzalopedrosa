@@ -2,6 +2,25 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-06 — Contenido nuevo: bloque de definición de EMDR en la ficha del ejercicio autoadministrado (sin página nueva)
+
+### Tarea 1 — Nueva página: SKIP
+Opus propuso `/preguntas/cuanto-dura-una-sesion-de-psicologia` (19 impr en 90 d, pos 56–74). Rechazada: demanda demasiado baja, el 04/12 ya se había descartado, y se solapa con `/preguntas/cuanto-dura-una-terapia-psicologica` y `/preguntas/como-es-una-sesion-de-psicologia-online`.
+
+### `/preguntas/emdr-autoadministrado-y-terapia`
+- Demanda real GSC: la consulta «emdr» rankea en esta ficha con 25 impresiones en 90 días (pos 21,8, 0 clics) y 14 impresiones en 28 días (pos 21,6, 0 clics). La guía `/guias/que-es-el-emdr` está más abajo para esa misma query (pos 46,7).
+- Se agregó la sección «EMDR en pocas palabras» antes de «Qué incluye el recurso y qué le falta». Define el EMDR como procedimiento profesional por fases, usando solo hechos ya publicados en la guía. Aclara que esta ficha trata solo del ejercicio digital y remite a «La guía de EMDR».
+- Se agregaron 3 FAQs al final:
+  - «¿Qué es el EMDR?»
+  - «¿El EMDR autoadministrado es lo mismo que una terapia EMDR?»
+  - «¿Puedo hacer EMDR solo?», con derivación a evaluación en trauma y al *4141, que ya estaba publicado.
+- Se agregó en `related` el enlace a `/guias/que-es-el-tept`. Esa ruta ya está enlazada desde la guía de EMDR.
+- Se agregó `updated: "2026-12-06"`.
+- No se tocaron title, h1, description, answer, las secciones existentes, safety ni sources.
+- Objetivo: que quien busca «emdr» entienda el concepto en segundos y pase a la guía, sin duplicarla.
+
+Medir: 2026-12-20 (14 d) y 2027-01-03 (28 d)
+
 ## 2026-12-04 — Contenido nuevo: refuerzo de /guias/familiar-con-ludopatia (sin página nueva)
 
 ### Tarea 1 — Nueva página: SKIP
