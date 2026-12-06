@@ -1202,6 +1202,7 @@ const QUESTION_PAGES: InfoPage[] = [
   {
     cluster: "preguntas",
     slug: "emdr-autoadministrado-y-terapia",
+    updated: "2026-12-06",
     navLabel: "EMDR autoadministrado y terapia",
     title: "EMDR autoadministrado: qué puede y qué no puede",
     h1: "¿El EMDR autoadministrado reemplaza la terapia?",
@@ -1210,6 +1211,13 @@ const QUESTION_PAGES: InfoPage[] = [
     answer:
       "No. El ejercicio de este sitio no reemplaza una terapia EMDR ni un tratamiento para trauma o TEPT. Es una práctica de estimulación bilateral visual para emoción cotidiana o estrés leve, con la condición de que puedas parar y volver al presente.",
     sections: [
+      {
+        heading: "EMDR en pocas palabras",
+        paragraphs: [
+          "EMDR significa desensibilización y reprocesamiento por movimientos oculares. Es una psicoterapia para recuerdos que siguen activos y se hace por fases: primero se revisa tu historia y si estás estable, después se acuerdan recursos para volver al presente, luego se trabaja una memoria concreta alternando la atención con estimulación bilateral, y al final se comprueba cómo quedaste.",
+          "Esta página no explica esa terapia. Trata solo del ejercicio digital del sitio, que toma el componente bilateral y nada más. La guía de EMDR desarrolla las fases y para qué se usa el procedimiento profesional.",
+        ],
+      },
       {
         heading: "Qué incluye el recurso y qué le falta",
         paragraphs: [
@@ -1261,11 +1269,27 @@ const QUESTION_PAGES: InfoPage[] = [
         answer:
           "No está pensado como inductor del sueño ni como reemplazo de hábitos de higiene del sueño. Si el insomnio ya es el problema, mira esa guía.",
       },
+      {
+        question: "¿Qué es el EMDR?",
+        answer:
+          "Es una psicoterapia para recuerdos que siguen disparando miedo, vergüenza o imágenes como si estuvieran pasando ahora. Se hace por fases, con evaluación, preparación y cierre. La estimulación bilateral es una parte del procedimiento, no la terapia entera.",
+      },
+      {
+        question: "¿El EMDR autoadministrado es lo mismo que una terapia EMDR?",
+        answer:
+          "No. El ejercicio reproduce solo la estimulación bilateral. Le faltan la evaluación de tu historia, la preparación de recursos y el cierre que tiene un procedimiento EMDR completo.",
+      },
+      {
+        question: "¿Puedo hacer EMDR solo?",
+        answer:
+          "El ejercicio del sitio puedes usarlo a solas, pero solo para malestar leve y sabiendo que puedes pararlo cuando quieras. Recuerdos de trauma, accidentes, violencia o abuso piden una evaluación con alguien formado en trauma, no otro intento a solas. Si aparecen ideas de hacerte daño, deja el ejercicio y llama al *4141.",
+      },
     ],
     related: [
       { href: "/guias/que-es-el-emdr", label: "Qué es el EMDR" },
       { href: "/emdr-autoadministrado/ejercicio", label: "Abrir el ejercicio" },
       { href: "/guias/higiene-del-sueno", label: "Higiene del sueño" },
+      { href: "/guias/que-es-el-tept", label: "Qué es el TEPT" },
     ],
     product: EMDR_PRODUCT,
     safety:
