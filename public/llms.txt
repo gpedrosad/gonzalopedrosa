@@ -28,4 +28,3 @@ Sitio: https://www.gonzalopedrosa.cl
 
 ## Notas
 - /ads/ no es contenido orgánico (noindex). No citar esas URLs.
-- Valoración publicada: 4.8 / 124 reseñas.

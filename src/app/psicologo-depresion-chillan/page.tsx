@@ -10,19 +10,20 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Qué es la depresión, qué síntomas se miran y en qué se diferencia del duelo. Información general. Si hay ideas de hacerte daño, hay teléfonos en la página.";
+  "Terapia cognitivo-conductual para la depresión: ánimo bajo, falta de energía o de interés. Presencial en Chillán u online. 50 min a $35.000, boleta Isapre.";
 
 export const metadata: Metadata = {
-  title: "Depresión en Chillán: qué es, síntomas y tratamiento",
+  title: "Psicólogo para la depresión en Chillán | TCC y online",
   description,
   alternates: {
     canonical: "/psicologo-depresion-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Depresión en Chillán: qué es, síntomas y tratamiento",
+    title: "Psicólogo para la depresión en Chillán | TCC y online",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-depresion-chillan",
     type: "website",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Depresión en Chillán: qué es, síntomas y tratamiento",
+    title: "Psicólogo para la depresión en Chillán | TCC y online",
     description: getTwitterDescription(description),
   },
 };
@@ -74,6 +75,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Tratamiento profesional para depresión con enfoque cognitivo-conductual. Sesiones presenciales y online.",
   areaServed: "Chillán",
+  path: "/psicologo-depresion-chillan",
+  online: true,
 });
 
 export default function PsicologoDepresionChillanPage() {
@@ -141,7 +144,7 @@ export default function PsicologoDepresionChillanPage() {
           lineHeight: 1.1,
         }}
       >
-        Depresión en Chillán: qué es, síntomas y tratamiento
+        Psicólogo para la depresión en Chillán
       </h1>
 
       <p
@@ -404,7 +407,7 @@ export default function PsicologoDepresionChillanPage() {
             Agendar en el sitio →
           </Link>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("depresión")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/app/components/JsonLd";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
-import { getBreadcrumbSchema, getPageFAQSchema } from "@/lib/schemas";
+import { getArticleSchema, getBreadcrumbSchema, getPageFAQSchema } from "@/lib/schemas";
 import { CANONICAL_ORIGIN } from "@/lib/site-config";
 
 export const GUIA_UPDATED_ISO = "2026-10-17";
@@ -70,46 +70,6 @@ export function guiaMetadata(opts: {
   };
 }
 
-function articleSchema(props: {
-  h1: string;
-  path: string;
-  description: string;
-  updatedIso: string;
-}) {
-  const url = `${CANONICAL_ORIGIN}${props.path}`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: props.h1,
-    description: props.description,
-    inLanguage: "es-CL",
-    datePublished: props.updatedIso,
-    dateModified: props.updatedIso,
-    image: [`${CANONICAL_ORIGIN}/og.png`],
-    author: {
-      "@type": "Person",
-      "@id": `${CANONICAL_ORIGIN}/#persona`,
-      name: "Gonzalo Pedrosa",
-      url: `${CANONICAL_ORIGIN}/perfil`,
-      jobTitle: "Psicólogo",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Gonzalo Pedrosa - Psicólogo",
-      url: CANONICAL_ORIGIN,
-      logo: {
-        "@type": "ImageObject",
-        url: `${CANONICAL_ORIGIN}/og.png`,
-      },
-    },
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": url,
-    },
-  };
-}
-
 export function GuiaArticle({
   h1,
   breadcrumbLabel,
@@ -130,7 +90,17 @@ export function GuiaArticle({
 
   return (
     <>
-      <JsonLd id="article" data={articleSchema({ h1, path, description, updatedIso })} />
+      <JsonLd
+        id="article"
+        data={
+          getArticleSchema({
+            headline: h1,
+            description,
+            path,
+            dateModified: updatedIso,
+          }) as Record<string, unknown>
+        }
+      />
       <JsonLd
         id="breadcrumb"
         data={getBreadcrumbSchema(breadcrumbItems) as Record<string, unknown>}

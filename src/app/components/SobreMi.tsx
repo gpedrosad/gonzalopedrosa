@@ -14,7 +14,7 @@ interface SobreMiProps {
 }
 
 const DEFAULT_PREFIX =
-  `Hola mi nombre es Gonzalo Pedrosa y tengo más de ${CLINICAL_STATS.yearsExperience} años de experiencia con`;
+  `Hola, mi nombre es Gonzalo Pedrosa y tengo más de ${CLINICAL_STATS.yearsExperience} años de experiencia en terapia cognitivo-conductual.`;
 
 const SobreMi: React.FC<SobreMiProps> = ({
   content,

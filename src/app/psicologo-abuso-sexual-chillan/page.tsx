@@ -11,6 +11,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const title = "Psicólogo abuso infantil en Chillán: trauma en adultos";
 const description =
@@ -67,6 +68,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Acompañamiento psicológico confidencial para procesar trauma por abuso sexual en Chillán o por videollamada.",
   areaServed: "Chillán",
+  path: "/psicologo-abuso-sexual-chillan",
+  online: true,
 });
 
 export default function PsicologoAbusoSexualChillanPage() {
@@ -283,7 +286,7 @@ export default function PsicologoAbusoSexualChillanPage() {
           <Link href="/agendar" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
             Agendar en el sitio →
           </Link>
-          <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.875rem", textDecoration: "underline" }}>
+          <a href={waHref()} target="_blank" rel="noopener noreferrer" style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.875rem", textDecoration: "underline" }}>
             O escribir por WhatsApp
           </a>
         </div>

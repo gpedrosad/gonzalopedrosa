@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Psicólogo Particular en Chillán, Chile | Gonzalo Pedrosa",
@@ -61,6 +62,8 @@ export default function PsicologoParticularChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-particular-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_particular_chillanFAQs}
         serviceType="Psicología Particular"
@@ -203,7 +206,7 @@ export default function PsicologoParticularChillanPage() {
           Si tienes Isapre, emito boleta para que solicites reembolso según tu
           plan. Más información en{" "}
           <Link
-            href="/psicologo-reembolso-isapre-chillan"
+            href="/psicologo-isapre-chillan"
             style={{ color: "#0369a1", textDecoration: "underline" }}
           >
             reembolso Isapre
@@ -366,7 +369,7 @@ export default function PsicologoParticularChillanPage() {
             >
               Escríbeme por{" "}
               <a
-                href="https://wa.me/56968257817"
+                href={waHref("psicólogo particular")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: "#000", textDecoration: "underline" }}
@@ -409,7 +412,7 @@ export default function PsicologoParticularChillanPage() {
           Atención personalizada sin esperas. Agenda tu primera sesión.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("psicólogo particular")}
           target="_blank"
           rel="noopener noreferrer"
           style={{
@@ -445,7 +448,7 @@ export default function PsicologoParticularChillanPage() {
         <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
           {[
             { label: "Precios", href: "/consulta-psicologica-precio-chillan" },
-            { label: "Reembolso Isapre", href: "/psicologo-reembolso-isapre-chillan" },
+            { label: "Reembolso Isapre", href: "/psicologo-isapre-chillan" },
             { label: "Online", href: "/psicologo-online-chillan" },
             { label: "TCC", href: "/psicologo-cognitivo-conductual-chillan" },
           ].map((item, i) => (

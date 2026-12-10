@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { SITE_URL, getTwitterDescription } from "@/lib/schemas";
 import { RelatedReading } from "@/app/components/RelatedReading";
+import { waHref } from "@/lib/site-config";
 
 const description =
   "Terapia ERP para el TOC en Chillán: te acercas al disparador y no haces el ritual. También se llama EPR o ERP TOC. Presencial u online, sin un plazo fijo.";
@@ -69,6 +70,8 @@ export default function TratamientoTocChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/tratamiento-toc-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={tratamiento_toc_chillanFAQs}
         serviceType="Terapia ERP para TOC"
@@ -173,16 +176,11 @@ export default function TratamientoTocChillanPage() {
           mismo método: el segundo es el nombre en español.
         </p>
         <p style={{ color: "#444", lineHeight: 1.7, margin: 0 }}>
-          El paso a paso, qué no es ERP y los errores frecuentes están en{" "}
+          Si quieres entender el método antes de empezar, lee{" "}
           <Link href="/preguntas/que-es-la-erp-para-el-toc" style={{ color: "#000", textDecoration: "underline" }}>
             qué es la ERP para el TOC
           </Link>
-          . Esta página es la de Chillán. La diferencia entre obsesión y
-          compulsión está en{" "}
-          <Link href="/preguntas/obsesiones-y-compulsiones" style={{ color: "#000", textDecoration: "underline" }}>
-            obsesiones y compulsiones
-          </Link>
-          . La ERP es una forma de{" "}
+          {" "}(paso a paso, qué no es ERP y errores frecuentes). La ERP es una forma de{" "}
           <Link href="/preguntas/que-es-la-terapia-cognitivo-conductual" style={{ color: "#000", textDecoration: "underline" }}>
             terapia cognitivo-conductual
           </Link>
@@ -200,25 +198,16 @@ export default function TratamientoTocChillanPage() {
             lineHeight: 1.3,
           }}
         >
-          ERP para el TOC
+          Cómo trabajo la ERP en terapia
         </h2>
         <p style={{ color: "#444", lineHeight: 1.7, marginBottom: "1rem" }}>
-          Si la búsqueda es ERP TOC o terapia ERP para el TOC, el método es
-          este: exposición con prevención de respuesta. La{" "}
+          La{" "}
           <strong>terapia ERP</strong> (Exposure and Response Prevention),
           conocida en español como <strong>EPR</strong>, es el tratamiento con
           más evidencia para el trastorno obsesivo-compulsivo. No se trata de
           “dejar de pensar”: se trata de enfrentar el disparador y{" "}
           <em>no</em> hacer el ritual, hasta que el cerebro aprende que la
-          amenaza baja sin compulsión. El paso a paso está en{" "}
-          <Link href="/preguntas/que-es-la-erp-para-el-toc" style={{ color: "#000", textDecoration: "underline" }}>
-            qué es la ERP para el TOC
-          </Link>
-          . La diferencia entre obsesión y compulsión está en{" "}
-          <Link href="/preguntas/obsesiones-y-compulsiones" style={{ color: "#000", textDecoration: "underline" }}>
-            obsesiones y compulsiones
-          </Link>
-          .
+          amenaza baja sin compulsión. En sesión lo trabajamos en tres partes:
         </p>
         <div style={{ display: "grid", gap: "0.75rem" }}>
           {[
@@ -289,8 +278,8 @@ export default function TratamientoTocChillanPage() {
             <h3 style={{ fontWeight: 600, marginBottom: "0.5rem" }}>Compulsiones</h3>
             <p style={{ color: "#666", fontSize: "0.9375rem", lineHeight: 1.6 }}>
               Comportamientos o actos mentales repetitivos que la persona se
-              siente impulsada a realizar para reducir la ansiedad. Cómo se
-              distinguen de la obsesión está en{" "}
+              siente impulsada a realizar para reducir la ansiedad. Si te
+              cuesta distinguirlas, revisa{" "}
               <Link href="/preguntas/obsesiones-y-compulsiones" style={{ color: "#000", textDecoration: "underline" }}>
                 obsesiones y compulsiones
               </Link>
@@ -563,7 +552,7 @@ export default function TratamientoTocChillanPage() {
           El tratamiento especializado puede ayudarte a recuperar tu vida.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("TOC")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

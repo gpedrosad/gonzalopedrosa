@@ -12,11 +12,9 @@ import {
   getTwitterDescription,
 } from "@/lib/schemas";
 
-export const dynamic = "force-dynamic";
-
 const title = "Gonzalo Pedrosa | Perfil de psicólogo clínico en Chillán";
 const description =
-  "Perfil de Gonzalo Pedrosa, psicólogo clínico en Chillán: TCC, boleta Isapre y +7 años. Ficha de quien escribe las guías; el mismo nombre de la portada.";
+  "Psicólogo clínico en Chillán, inscrito en el Registro Nacional de Prestadores (N.° 504978). Más de 7 años en terapia cognitivo-conductual, presencial y online.";
 
 const breadcrumbItems = [
   { label: "Inicio", href: "/" },
@@ -36,8 +34,10 @@ const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
 const serviceSchema = getServiceSchema({
   serviceType: "Psicoterapia online",
   description:
-    "Acompañamiento psicológico con enfoque cognitivo-conductual, principalmente en formato online.",
+    "Acompañamiento psicológico con enfoque cognitivo-conductual, presencial en Chillán y online.",
   areaServed: "Chillán",
+  path: "/perfil",
+  online: true,
 });
 
 export async function generateMetadata(): Promise<Metadata> {

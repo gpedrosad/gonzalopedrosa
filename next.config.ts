@@ -163,6 +163,12 @@ const nextConfig: NextConfig = {
         destination: "/psicologo-obesidad-chillan",
         permanent: true,
       },
+      {
+        // Misma intención y mismos pasos que la ficha Isapre (auditoría 2026-12-09).
+        source: "/psicologo-reembolso-isapre-chillan",
+        destination: "/psicologo-isapre-chillan",
+        permanent: true,
+      },
     ];
   },
   // Headers de seguridad (CSP se maneja en middleware.ts con nonce)

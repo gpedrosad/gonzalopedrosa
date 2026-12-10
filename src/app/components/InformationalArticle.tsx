@@ -102,7 +102,6 @@ export function InformationalArticle({
     headline: page.h1,
     description: page.description,
     path,
-    datePublished: updated,
     dateModified: updated,
   });
 

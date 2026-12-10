@@ -56,6 +56,8 @@ export default function PsicologoAdiccionesChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-adicciones-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_adicciones_chillanFAQs}
         serviceType="Psicología Adicciones"

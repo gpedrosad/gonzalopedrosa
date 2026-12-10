@@ -49,34 +49,34 @@ const breadcrumbItems = getClusterBreadcrumb(
 
 const terapiaOnlineFAQs = [
   {
-    question: "¿Qué es la terapia online y la psicoterapia online?",
+    question: "¿Cómo empiezo la terapia online?",
     answer:
-      "En esta página son la misma videollamada para cualquier región de Chile: una hora, un enlace y un lugar privado. Terapias online, terapia psicológica online y terapia con psicólogo online nombran ese formato. No es un chat ni una urgencia. La consulta presencial está en Chillán. El proceso, la hora y si puede servir están en tres preguntas distintas.",
+      "Escríbeme por WhatsApp o desde la página de agendar, cuéntame en pocas palabras el motivo de consulta y acordamos un horario. Antes de la hora te envío el enlace de la videollamada. Respondo dentro de 24 horas hábiles.",
   },
   {
-    question: "¿Terapias online y terapia psicológica online son lo mismo?",
+    question: "¿Qué necesito para la videollamada?",
     answer:
-      "En esta página, sí, igual que la psicoterapia online. Terapias online, terapia psicológica online y psicoterapia online buscan la videollamada en Chile, no una sede en otra ciudad. El paso a paso de la hora, cómo funciona el proceso y si puede servir están en tres preguntas distintas.",
+      "Un computador, tablet o celular con cámara y micrófono, una conexión estable y un espacio privado, con puerta, donde nadie más escuche. Si la casa es ruidosa, unos audífonos ayudan.",
   },
   {
-    question: "¿Qué es la terapia con psicólogo online?",
+    question: "¿Cuánto dura y cuánto cuesta una sesión online?",
     answer:
-      "Cuando la búsqueda dice terapia psicólogo online, en esta página es la misma videollamada: un psicólogo, una hora y un enlace, para cualquier región de Chile. No es un directorio de sedes ni un chat.",
+      "La sesión dura 50 minutos y cuesta $35.000, el mismo valor que la sesión presencial en Chillán. Trabajo con terapia cognitivo-conductual.",
   },
   {
     question: "¿El reembolso Isapre aplica a la terapia online?",
     answer:
-      "Las fichas ya publicadas dicen que la boleta sirve para la videollamada y para la sala, sin convenio directo. El porcentaje lo define tu plan. El detalle, sin un precio, está en la pregunta de reembolso Isapre en la terapia online.",
+      "Sí. La boleta sirve para la videollamada y para la sala, sin convenio directo con la Isapre. El porcentaje y el tope los define tu plan, así que conviene confirmarlos en tu Isapre.",
   },
   {
-    question: "¿Dónde está el detalle, sin mezclar las preguntas?",
+    question: "¿Puedo combinar la videollamada con sesiones presenciales?",
     answer:
-      "Cómo funciona el proceso está en la pregunta de la terapia psicológica online. Cómo es la hora, paso a paso, está en la pregunta de la sesión. Si puede servir, con la evidencia y sus límites, está en la pregunta de si la terapia online funciona.",
+      "Sí. Si puedes ir a la consulta del centro de Chillán, puedes alternar sesiones presenciales y por videollamada. El valor es el mismo.",
   },
   {
-    question: "¿Puedo combinar la videollamada con una sala en Chillán?",
+    question: "¿La terapia online es un chat o sirve para una urgencia?",
     answer:
-      "Sí se pueden alternar, si hay una sala a la que puedas ir. La ficha local es la de psicólogo online en Chillán. Esta página explica el formato para cualquier región y no reserva una hora.",
+      "No. Es una sesión por videollamada, con una hora acordada y un psicólogo clínico al otro lado. No es un chat ni un servicio de urgencia.",
   },
 ];
 
@@ -90,7 +90,7 @@ const serviceSchema = {
   provider: { "@id": `${SITE_URL}/#persona` },
   areaServed: { "@type": "Country", name: "Chile" },
   description:
-    "Terapia online y psicoterapia online en Chile: videollamada para cualquier región. La atención local está en Chillán.",
+    "Psicoterapia por videollamada para cualquier región de Chile, con un psicólogo clínico. Sesiones de 50 minutos.",
 };
 
 export default function TerapiaOnlinePage() {
@@ -147,11 +147,11 @@ export default function TerapiaOnlinePage() {
           }}
         >
           <p style={{ fontSize: "0.8125rem", color: "#444", lineHeight: 1.6, margin: 0 }}>
-            Página de Chile, para cualquier región. La consulta local está en{" "}
+            Videollamada para cualquier región de Chile · TCC · Boleta Isapre ·
+            También{" "}
             <Link href="/psicologo-online-chillan" style={{ color: "#000", textDecoration: "underline" }}>
-              psicólogo online en Chillán
+              presencial en Chillán
             </Link>
-            .
           </p>
         </section>
 
@@ -175,15 +175,13 @@ export default function TerapiaOnlinePage() {
             lineHeight: 1.6,
           }}
         >
-          Terapia online y psicoterapia online, en Chile, son la misma
-          videollamada para cualquier región: una hora, un enlace y un lugar
-          privado. Terapias online, terapia psicológica online y terapia con
-          psicólogo online nombran ese formato en esta página. No es un chat ni
-          una urgencia. Cómo funciona el proceso, cómo es la hora y si puede
-          servir tienen pregunta propia, más abajo. La consulta presencial, y
-          la ficha local, están en{" "}
+          Terapia psicológica por videollamada para cualquier región de Chile,
+          con un psicólogo clínico que trabaja con terapia cognitivo-conductual.
+          Sesiones de 50 minutos a $35.000 y boleta para reembolso Isapre. No
+          es un chat ni un servicio de urgencia. Si vives en Chillán o cerca,
+          también puedes venir a la{" "}
           <Link href="/psicologo-online-chillan" style={{ color: "#000", textDecoration: "underline" }}>
-            psicólogo online en Chillán
+            consulta presencial en Chillán
           </Link>
           .
         </p>
@@ -249,11 +247,10 @@ export default function TerapiaOnlinePage() {
               lineHeight: 1.3,
             }}
           >
-            Tres preguntas, tres páginas
+            Antes de tu primera sesión
           </h2>
           <p style={{ color: "#444", lineHeight: 1.7, margin: "0 0 0.75rem" }}>
-            Esta página no repite el proceso, la hora ni la evidencia. Cada
-            búsqueda tiene su ficha:
+            Si quieres saber más antes de reservar:
           </p>
           <ul style={{ margin: 0, paddingLeft: "1.2rem", color: "#444", lineHeight: 1.7 }}>
             <li>
@@ -290,8 +287,7 @@ export default function TerapiaOnlinePage() {
             Guías para decidir con calma
           </h2>
           <p style={{ color: "#444", lineHeight: 1.7, margin: "0 0 0.75rem" }}>
-            Tres lecturas cortas sobre el formato online, sin repetir el proceso
-            ni la evidencia de las preguntas de arriba:
+            Tres lecturas cortas sobre el formato online:
           </p>
           <ul style={{ margin: 0, paddingLeft: "1.2rem", color: "#444", lineHeight: 1.7 }}>
             <li>
@@ -325,17 +321,18 @@ export default function TerapiaOnlinePage() {
               lineHeight: 1.3,
             }}
           >
-            La sala en Chillán es otra ficha
+            Cuándo conviene la consulta presencial
           </h2>
           <p style={{ color: "#444", lineHeight: 1.7, margin: 0 }}>
-            La videollamada de esta página es para quien está en Chile, con
-            horario compatible y un lugar donde nadie más escuche. La consulta
-            presencial está en Chillán. Si puedes ir a esa sala y quieres
-            comparar, está en{" "}
+            La videollamada funciona si tienes un horario compatible, una
+            conexión estable y un lugar donde nadie más escuche. Si te cuesta
+            conseguir ese espacio, o vives en Chillán o cerca, la sesión
+            presencial en el centro de la ciudad puede ser más cómoda. Para
+            comparar con calma, revisa{" "}
             <Link href="/terapia-online-vs-presencial-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               terapia online y presencial
             </Link>
-            . Esta página no abre sedes en otras ciudades.
+            .
           </p>
         </section>
 
@@ -362,7 +359,7 @@ export default function TerapiaOnlinePage() {
               Reembolso Isapre en la terapia online
             </Link>
             {" "}
-            ordena la boleta y el plan. No copia un precio.
+            explica qué revisar en tu plan y cómo pedir el reembolso.
           </p>
         </section>
 

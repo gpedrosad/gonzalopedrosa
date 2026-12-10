@@ -166,13 +166,13 @@ const Profile: React.FC = () => {
   const profileData: ProfileData = {
     name: "Gonzalo Pedrosa",
     description:
-      "Acompañamiento para organizar ideas y tomar decisiones con claridad. Espacio cercano, privado y en formato online.",
+      "Acompañamiento para organizar ideas y tomar decisiones con claridad, en un espacio cercano y privado. Atiendo presencial en Chillán y online.",
     topics: ["Hábitos y organización", "Límites"],
     photo: "/yo.png",
     services: [
       {
         id: "service1",
-        name: "Sesión online",
+        name: "Sesión presencial u online",
         priceCLP: 35000,
         duration: 50,
         selected_slots: {

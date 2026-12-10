@@ -18,19 +18,20 @@ import {
   getWebPageSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Terapia de pareja en Chillán: espacio para los dos, sin tomar bandos. Se mira el ciclo de la pelea, los celos o la distancia, también si están casados.";
+  "Terapia de pareja para discusiones que se repiten, distancia, celos o una crisis de confianza. Sin tomar bandos. Presencial en Chillán o por videollamada.";
 
 export const metadata: Metadata = {
-  title: "Terapia de pareja en Chillán: qué es y cómo funciona",
+  title: "Terapia de pareja en Chillán y online | Psicólogo",
   description,
   alternates: {
     canonical: "/terapia-de-pareja-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Terapia de pareja en Chillán: qué es y cómo funciona",
+    title: "Terapia de pareja en Chillán y online | Psicólogo",
     description,
     url: `${SITE_URL}/terapia-de-pareja-chillan`,
     type: "website",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terapia de pareja en Chillán: qué es y cómo funciona",
+    title: "Terapia de pareja en Chillán y online | Psicólogo",
     description: getTwitterDescription(description),
   },
 };
@@ -94,7 +95,7 @@ const parejaFAQs = [
 const faqSchema = getPageFAQSchema(parejaFAQs);
 const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
 const webPageSchema = getWebPageSchema({
-  name: "Terapia de pareja en Chillán: qué es y cómo funciona",
+  name: "Terapia de pareja en Chillán y online | Psicólogo",
   description,
   path: "/terapia-de-pareja-chillan",
 });
@@ -103,7 +104,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Acompañamiento psicológico para parejas en Chillán o por videollamada, con foco en comunicación y resolución de conflictos.",
   areaServed: "Chillán",
-  url: `${SITE_URL}/terapia-de-pareja-chillan`,
+  path: "/terapia-de-pareja-chillan",
+  online: true,
 });
 
 export default function TerapiaParejaChillanPage() {
@@ -173,7 +175,7 @@ export default function TerapiaParejaChillanPage() {
           lineHeight: 1.1,
         }}
       >
-        Terapia de pareja en Chillán: qué es y cómo funciona
+        Terapia de pareja en Chillán y online
       </h1>
 
       <p
@@ -697,7 +699,7 @@ export default function TerapiaParejaChillanPage() {
             Agendar en el sitio →
           </Link>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("terapia de pareja")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

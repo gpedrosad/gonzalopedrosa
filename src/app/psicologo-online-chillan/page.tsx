@@ -20,17 +20,17 @@ import {
 } from "@/lib/schemas";
 
 const description =
-  "Psicólogo online en Chillán: consulta y videollamada con sala en esta ciudad. La terapia online para cualquier región de Chile está en otra página.";
+  "Sesiones por videollamada con un psicólogo clínico de Chillán, o en la consulta del centro si lo prefieres. 50 minutos a $35.000 con boleta Isapre.";
 
 export const metadata: Metadata = {
-  title: "Psicólogo online en Chillán: consulta y videollamada",
+  title: "Psicólogo online en Chillán | Videollamada o sala",
   description,
   alternates: {
     canonical: "/psicologo-online-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Psicólogo online en Chillán: consulta y videollamada",
+    title: "Psicólogo online en Chillán | Videollamada o sala",
     description,
     url: `${SITE_URL}/psicologo-online-chillan`,
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Psicólogo online en Chillán: consulta y videollamada",
+    title: "Psicólogo online en Chillán | Videollamada o sala",
     description: getTwitterDescription(description),
   },
 };
@@ -50,9 +50,9 @@ const breadcrumbItems = getClusterBreadcrumb(
 
 const onlineFAQs = [
   {
-    question: "¿Dónde se compara la videollamada con la sala?",
+    question: "¿En qué se diferencia la videollamada de la sesión presencial?",
     answer:
-      "En la página de terapia online y presencial. Terapia online en Chile, para cualquier región, está en la página informativa. Esta ficha es la atención en Chillán. No promete un resultado ni un plazo.",
+      "La sesión dura lo mismo, cuesta lo mismo y tiene el mismo secreto profesional. Cambian el traslado y el lugar: por videollamada necesitas un espacio privado donde nadie más escuche. Las dos modalidades se pueden alternar.",
   },
   {
     question: "¿Qué pasa si falla internet?",
@@ -81,8 +81,10 @@ const webPageSchema = getWebPageSchema({
 const serviceSchema = getServiceSchema({
   serviceType: "Psicoterapia online",
   description:
-    "Atención psicológica en Chillán, presencial y por videollamada. La terapia online para cualquier región de Chile está en otra página.",
-  url: `${SITE_URL}/psicologo-online-chillan`,
+    "Atención psicológica en Chillán, presencial y por videollamada.",
+  areaServed: "Chillán",
+  path: "/psicologo-online-chillan",
+  online: true,
 });
 
 export default function PsicologoOnlineChillanPage() {
@@ -149,7 +151,7 @@ export default function PsicologoOnlineChillanPage() {
           }}
         >
           <p style={{ fontSize: "0.8125rem", color: "#444", lineHeight: 1.6, margin: 0 }}>
-            ★ 4,8 · +7 años experiencia · TCC · Boleta Isapre · $35.000 / 50 min
+            +7 años experiencia · TCC · Boleta Isapre · $35.000 / 50 min
           </p>
         </section>
 
@@ -173,25 +175,14 @@ export default function PsicologoOnlineChillanPage() {
             lineHeight: 1.6,
           }}
         >
-          Esta es la página de atención en Chillán: consulta presencial y
-          videollamada con sala en esta ciudad. Si buscas{" "}
+          Atiendo por videollamada desde Chillán y también en la consulta del
+          centro de la ciudad. La sesión dura 50 minutos y cuesta $35.000, igual
+          en las dos modalidades, con boleta para reembolso Isapre. Si vives en
+          otra región, puedes hacer toda la{" "}
           <Link href="/terapia-online" style={{ color: "#000", textDecoration: "underline" }}>
             terapia online en Chile
           </Link>
-          , psicólogo online o terapia psicológica online para cualquier región,
-          esa es la página. Cómo es la hora está en{" "}
-          <Link href="/preguntas/como-es-una-sesion-de-psicologia-online" style={{ color: "#000", textDecoration: "underline" }}>
-            cómo es una sesión de psicología online
-          </Link>
-          . Cómo funciona el proceso está en{" "}
-          <Link href="/preguntas/como-funciona-la-terapia-psicologica-online" style={{ color: "#000", textDecoration: "underline" }}>
-            cómo funciona la terapia psicológica online
-          </Link>
-          . Si la duda es si el formato sirve, está en{" "}
-          <Link href="/preguntas/la-terapia-online-funciona" style={{ color: "#000", textDecoration: "underline" }}>
-            ¿la terapia online funciona?
-          </Link>
-          .
+          {" "}desde donde estés.
         </p>
 
         <div
@@ -325,19 +316,15 @@ export default function PsicologoOnlineChillanPage() {
             ))}
           </ul>
           <p style={{ color: "#444", lineHeight: 1.7, margin: "1rem 0 0" }}>
-            El detalle de la hora (enlace, duración y lugar privado) está en{" "}
+            Si es tu primera vez por videollamada, revisa{" "}
             <Link href="/preguntas/como-es-una-sesion-de-psicologia-online" style={{ color: "#000", textDecoration: "underline" }}>
               cómo es una sesión de psicología online
-            </Link>
-            . El proceso está en{" "}
+            </Link>{" "}
+            (enlace, duración y lugar privado) y{" "}
             <Link href="/preguntas/como-funciona-la-terapia-psicologica-online" style={{ color: "#000", textDecoration: "underline" }}>
               cómo funciona la terapia psicológica online
-            </Link>
-            . El formato, en{" "}
-            <Link href="/terapia-online" style={{ color: "#000", textDecoration: "underline" }}>
-              terapia online en Chile
-            </Link>
-            .
+            </Link>{" "}
+            de una semana a la siguiente.
           </p>
         </section>
 
@@ -359,7 +346,7 @@ export default function PsicologoOnlineChillanPage() {
               "Desde tu hogar u oficina, sin desplazamientos",
               "Mayor flexibilidad de horarios",
               "La videollamada se coordina desde Chillán",
-              "La evidencia de si sirve está en otra página",
+              "Puedes alternar videollamada y sesiones presenciales",
               "Total privacidad y confidencialidad",
               "Compatible con reembolso Isapre",
             ].map((item, i) => (
@@ -429,7 +416,7 @@ export default function PsicologoOnlineChillanPage() {
             intenso, la videollamada pide un lugar seguro; la sala en Chillán
             puede sentirse más contenida si prefieres salir de la casa. El
             secreto profesional es el mismo y las dos modalidades se pueden
-            alternar. La comparación está en{" "}
+            alternar. Si quieres ver las diferencias en detalle, revisa{" "}
             <Link href="/terapia-online-vs-presencial-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               terapia online y presencial
             </Link>
@@ -453,9 +440,10 @@ export default function PsicologoOnlineChillanPage() {
           <p style={{ color: "#444", lineHeight: 1.7, margin: 0 }}>
             El valor publicado es $35.000 por 50 minutos, el mismo en
             videollamada y en la consulta de Chillán, con boleta para reembolso
-            Isapre. El pago, la primera sesión y la cancelación están en{" "}
+            Isapre. Las formas de pago, la primera sesión y la política de
+            cancelación están en{" "}
             <Link href="/consulta-psicologica-precio-chillan" style={{ color: "#000", textDecoration: "underline" }}>
-              la ficha de precio
+              precio de la consulta psicológica
             </Link>
             .
           </p>
@@ -475,8 +463,9 @@ export default function PsicologoOnlineChillanPage() {
             Temas de la consulta en Chillán
           </h2>
           <p style={{ color: "#444", lineHeight: 1.7, marginBottom: "1rem" }}>
-            Cada tema de esta consulta tiene ficha propia. Si la duda es si la
-            videollamada puede servir, está en{" "}
+            Estos son algunos de los temas que trabajo, en sala o por
+            videollamada. Si te preguntas si la videollamada puede servir en tu
+            caso, lee{" "}
             <Link href="/preguntas/la-terapia-online-funciona" style={{ color: "#000", textDecoration: "underline" }}>
               ¿la terapia online funciona?
             </Link>
@@ -560,7 +549,7 @@ export default function PsicologoOnlineChillanPage() {
                     <>
                       {" "}
                       <Link
-                        href="/psicologo-reembolso-isapre-chillan"
+                        href="/psicologo-isapre-chillan"
                         style={{ color: "#000", textDecoration: "underline" }}
                       >
                         Reembolso Isapre

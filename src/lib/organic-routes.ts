@@ -115,11 +115,6 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
   },
   { route: "/tratamiento-toc-chillan",
     lastModified: "2026-11-10", changeFrequency: "monthly", priority: 0.8 },
-  {
-    route: "/psicologo-reembolso-isapre-chillan",
-    changeFrequency: "monthly",
-    priority: 0.8,
-  },
   { route: "/psicologo-particular-chillan", changeFrequency: "monthly", priority: 0.8 },
   {
     route: "/psicologo-online-chillan",

@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
 import { RelatedReading } from "@/app/components/RelatedReading";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Psicólogo Duelo en Chillán, Chile | Gonzalo Pedrosa",
@@ -57,6 +58,8 @@ export default function PsicologoDueloChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-duelo-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_duelo_chillanFAQs}
         serviceType="Psicología Duelo"
@@ -417,7 +420,7 @@ export default function PsicologoDueloChillanPage() {
           El acompañamiento profesional puede ayudarte a procesar tu pérdida.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("duelo")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

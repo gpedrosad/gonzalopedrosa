@@ -6,6 +6,7 @@ import { ANXIETY_CLUSTER, getClusterBreadcrumb } from "@/lib/intent-clusters";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Fobia social en Chillán: qué la separa de la timidez",
@@ -55,6 +56,8 @@ export default function PsicologoFobiaSocialChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-fobia-social-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_fobia_social_chillanFAQs}
         serviceType="Psicología Fobia Social"
@@ -443,7 +446,7 @@ export default function PsicologoFobiaSocialChillanPage() {
           La exposición va de a poco y con tu acuerdo.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("fobia social")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Psicólogo Sentimiento de Culpa en Chillán | Gonzalo Pedrosa",
@@ -56,6 +57,7 @@ export default function PsicologoSentimientoCulpaChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-sentimiento-culpa-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_sentimiento_culpa_chillanFAQs}
         serviceType="Psicología Sentimiento Culpa"
@@ -170,7 +172,7 @@ export default function PsicologoSentimientoCulpaChillanPage() {
         <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
           Mereces vivir en paz contigo mismo/a.
         </p>
-        <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
+        <a href={waHref("sentimiento de culpa")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
           Agendar sesión →
         </a>
       </section>

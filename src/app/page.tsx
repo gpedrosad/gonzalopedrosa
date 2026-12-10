@@ -8,7 +8,6 @@ import {
   SITE_URL,
   getServiceSchema,
   getPageFAQSchema,
-  getBreadcrumbSchema,
   getHomeEntityWebPageSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
@@ -62,6 +61,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Atención psicológica con enfoque cognitivo-conductual en Chillán, presencial y online.",
   areaServed: "Chillán",
+  path: "/",
+  online: true,
 });
 
 const testimonios = [
@@ -135,27 +136,11 @@ export default function HomePage() {
             style={{
               fontSize: "1.125rem",
               color: "#666",
-              marginBottom: "0.5rem",
+              marginBottom: "1.5rem",
             }}
           >
             Terapia cognitivo-conductual · Presencial y online
           </p>
-
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: "0.5rem",
-              marginBottom: "1.5rem",
-            }}
-          >
-            <span style={{ color: "#fbbf24", fontSize: "1.125rem" }}>★</span>
-            <span style={{ fontWeight: 600 }}>4.8</span>
-            <span style={{ color: "#999", fontSize: "0.875rem" }}>
-              · 124 reseñas
-            </span>
-          </div>
         </section>
         <section
           style={{
@@ -457,7 +442,7 @@ export default function HomePage() {
               cómo es una sesión de psicología online
             </Link>
             . La boleta para reembolso Isapre se explica en{" "}
-            <Link href="/psicologo-reembolso-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
+            <Link href="/psicologo-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               cómo pedir el reembolso
             </Link>
             . Qué se conversa la primera vez está en{" "}
@@ -575,10 +560,6 @@ export default function HomePage() {
       <JsonLd
         id="home-webpage"
         data={getHomeEntityWebPageSchema({ name: "Gonzalo Pedrosa", description }) as Record<string, unknown>}
-      />
-      <JsonLd
-        id="breadcrumb"
-        data={getBreadcrumbSchema([{ label: "Inicio", href: "/" }]) as Record<string, unknown>}
       />
       <JsonLd id="service" data={serviceSchema} />
       <JsonLd id="faq-schema" data={faqSchema as Record<string, unknown>} />

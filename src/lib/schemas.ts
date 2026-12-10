@@ -7,6 +7,7 @@ import {
   HEALTH_PROVIDER_REGISTRY_NAME,
   toCanonicalUrl,
 } from "@/lib/site-config";
+import { getContentPublished } from "@/lib/content-published";
 
 export const SITE_URL = "https://www.gonzalopedrosa.cl";
 
@@ -18,58 +19,78 @@ const CHILLAN_ADDRESS = {
 } as const;
 
 /**
+ * Sitio web. Sirve de `isPartOf` para páginas y artículos.
+ */
+export const websiteSchema = {
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  url: `${SITE_URL}/`,
+  name: "Gonzalo Pedrosa, psicólogo clínico",
+  inLanguage: "es-CL",
+  publisher: { "@id": `${SITE_URL}/#servicio` },
+} as const;
+
+/**
  * Persona real del sitio: nombre, registro RNPI y atención en Chillán.
- * Psychologist es el tipo de schema.org para el oficio. Sin sameAs: el repo no
- * publica un perfil social ni una ficha personal del registro, solo la portada.
+ * schema.org no tiene un tipo `Psychologist`: el oficio va en `hasOccupation`.
+ * Sin sameAs: el repo no publica un perfil social ni una ficha personal del
+ * registro, solo la portada.
  */
 export const personSchema = {
-  "@type": ["Person", "Psychologist"],
+  "@type": "Person",
   "@id": `${SITE_URL}/#persona`,
   name: "Gonzalo Pedrosa",
-  jobTitle: "Psicólogo Clínico",
-  description: `Psicólogo clínico en Chillán, con más de ${CLINICAL_STATS.yearsExperience} años de experiencia. ${HEALTH_PROVIDER_REGISTRY_NAME}.`,
+  jobTitle: "Psicólogo clínico",
+  hasOccupation: {
+    "@type": "Occupation",
+    name: "Psicólogo clínico",
+    occupationLocation: { "@type": "City", name: "Chillán" },
+  },
+  description: `Psicólogo clínico en Chillán, con más de ${CLINICAL_STATS.yearsExperience} años de experiencia en terapia cognitivo-conductual, presencial y online. ${HEALTH_PROVIDER_REGISTRY_NAME}.`,
   image: `${SITE_URL}/yo.png`,
-  url: `${SITE_URL}/`,
-  telephone: "+56968257817",
-  address: CHILLAN_ADDRESS,
+  url: `${SITE_URL}/perfil`,
+  worksFor: { "@id": `${SITE_URL}/#servicio` },
   identifier: healthProviderIdentifierSchema,
   knowsAbout: [
     "Ansiedad",
     "Depresión",
-    "Terapia Cognitivo-Conductual",
+    "Terapia cognitivo-conductual",
     "Crisis de pánico",
+    "TOC",
+    "EMDR",
     "Estrés",
   ],
+  knowsLanguage: "es",
 } as const;
 
 /**
- * LocalBusiness + ProfessionalService.
+ * Consulta psicológica (MedicalBusiness, subtipo de LocalBusiness).
+ * `ProfessionalService` está deprecado en schema.org.
  * Sin geopin ni sameAs: no hay calle ni perfil social publicados en el repo.
+ * Sin aggregateRating: Google no muestra estrellas de reseñas sobre el propio
+ * negocio y el sitio no enlaza la fuente de la cifra. Si se confirma una ficha
+ * real (p. ej. Google Business Profile), agregar `sameAs: ["<URL>"]` acá.
  */
 export const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ProfessionalService"],
+  "@type": "MedicalBusiness",
   "@id": `${SITE_URL}/#servicio`,
   name: "Gonzalo Pedrosa - Psicólogo",
   image: `${SITE_URL}/yo.png`,
   url: `${SITE_URL}/`,
   telephone: "+56968257817",
   priceRange: "$35.000",
+  currenciesAccepted: "CLP",
+  paymentAccepted: "Transferencia bancaria, efectivo, tarjeta de débito o crédito",
   address: CHILLAN_ADDRESS,
   identifier: healthProviderIdentifierSchema,
-  provider: { "@id": `${SITE_URL}/#persona` },
+  founder: { "@id": `${SITE_URL}/#persona` },
   areaServed: [
     {
       "@type": "City",
       name: "Chillán",
-      "@id": "https://www.wikidata.org/wiki/Q203727",
+      sameAs: "https://www.wikidata.org/wiki/Q203727",
     },
     { "@type": "Country", name: "Chile" },
-  ],
-  serviceType: [
-    "Psicoterapia individual",
-    "Terapia online",
-    "Terapia cognitivo-conductual",
   ],
   description:
     "Atención psicológica profesional para ansiedad, depresión, estrés y más. Sesiones online y presenciales en Chillán.",
@@ -83,25 +104,20 @@ export const localBusinessSchema = {
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Servicios de Psicología",
+    name: "Atención psicológica",
     itemListElement: [
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Sesión individual",
+          name: `Sesión de psicoterapia individual (${CLINICAL_STATS.sessionMinutes} minutos)`,
+          serviceType: "Psicoterapia cognitivo-conductual",
           description: `Sesión de psicoterapia de ${CLINICAL_STATS.sessionMinutes} minutos, online o presencial`,
         },
         price: String(CLINICAL_STATS.sessionPriceClp),
         priceCurrency: "CLP",
       },
     ],
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: CLINICAL_STATS.ratingValue,
-    reviewCount: String(CLINICAL_STATS.reviewCount),
-    bestRating: "5",
   },
 };
 
@@ -127,95 +143,58 @@ export function getBreadcrumbSchema(items: BreadcrumbItem[]) {
 }
 
 /**
- * Genera Service Schema para servicios específicos
+ * Service de una página de servicio. El prestador es el negocio
+ * (`/#servicio`, MedicalBusiness del layout), no la persona.
+ * Con `path`, el nodo lleva `url` y un `@id` propio (`<url>#service`; no
+ * `#servicio`, para no confundirlo con el del negocio en la portada).
  */
 export function getServiceSchema(params: {
   serviceType: string;
   description: string;
-  areaServed?: string;
+  /** Nombre del servicio. Por defecto, `serviceType`. */
+  name?: string;
+  /** Ruta de la página, p. ej. "/psicologo-ansiedad-chillan". */
+  path?: string;
+  /** URL absoluta. Se mantiene por compatibilidad: preferir `path`. */
   url?: string;
+  /** Ciudad de la atención presencial ("Chile" = todo el país). */
+  areaServed?: string;
+  /** true: el servicio también se ofrece por videollamada a todo Chile. */
+  online?: boolean;
 }) {
+  const url = params.path ? toCanonicalUrl(params.path) : params.url;
+  // "Chile" no es una ciudad: se trata como el país (todo el territorio).
+  const city =
+    params.areaServed && params.areaServed !== "Chile"
+      ? { "@type": "City", name: params.areaServed }
+      : undefined;
+  const country = { "@type": "Country", name: "Chile" };
+  const areaServed = city
+    ? params.online
+      ? [city, country]
+      : city
+    : country;
+
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": url ? `${url}#service` : undefined,
+    name: params.name ?? params.serviceType,
     serviceType: params.serviceType,
-    url: params.url,
+    url,
     provider: {
-      "@id": `${SITE_URL}/#persona`,
+      "@id": `${SITE_URL}/#servicio`,
     },
-    areaServed: params.areaServed
-      ? {
-          "@type": "City",
-          name: params.areaServed,
-        }
-      : {
-          "@type": "Country",
-          name: "Chile",
-        },
+    areaServed,
     description: params.description,
     offers: {
       "@type": "Offer",
       price: String(CLINICAL_STATS.sessionPriceClp),
       priceCurrency: "CLP",
+      url: toCanonicalUrl("/agendar"),
     },
   };
 }
-
-/**
- * FAQs expandidas - Base común para todas las páginas
- */
-export const baseFAQs = [
-  {
-    question: "¿Cuánto cuesta cada sesión?",
-    answer:
-      "$35.000 por sesión de 50 minutos. Emito boleta para reembolso Isapre, donde puedes recuperar entre el 50-80% según tu plan.",
-  },
-  {
-    question: "¿Ofreces atención online?",
-    answer:
-      "Sí, ofrezco terapia online por videollamada con la misma efectividad que presencial. Puedes elegir la modalidad que prefieras.",
-  },
-  {
-    question: "¿Cuál es tu enfoque terapéutico?",
-    answer:
-      "Trabajo principalmente con Terapia Cognitivo-Conductual (TCC), el tratamiento con mayor respaldo científico para la mayoría de los trastornos psicológicos.",
-  },
-  {
-    question: "¿Es confidencial la terapia?",
-    answer:
-      "Sí. Todo lo conversado está protegido por secreto profesional, salvo excepciones legales que se explican al inicio del proceso.",
-  },
-  {
-    question: "¿Qué pasa si no puedo asistir a una sesión?",
-    answer:
-      "Puedes reagendar con 24 horas de anticipación sin costo. Las cancelaciones con menos de 24 horas tienen un cargo del 50%.",
-  },
-  {
-    question: "¿Trabajas con adolescentes?",
-    answer:
-      "Sí, trabajo con adolescentes desde 14 años y adultos de todas las edades. Para menores de 14 años, puedo derivar a colegas especializados.",
-  },
-  {
-    question: "¿Cuál es tu formación académica?",
-    answer:
-      `Psicólogo titulado con especialización en Terapia Cognitivo-Conductual y más de ${CLINICAL_STATS.yearsExperience} años de experiencia en atención clínica.`,
-  },
-  {
-    question: "¿Cómo agendo una sesión?",
-    answer:
-      "Puedes escribirme por WhatsApp al +56 9 6825 7817 o agendar directamente en el sitio. Respondo en menos de 24 horas.",
-  },
-  {
-    question: "¿Ofreces horarios flexibles?",
-    answer:
-      "Sí, tengo disponibilidad de lunes a viernes de 9:00 a 19:00, y algunos sábados con cita previa. Puedo ajustarme a tu horario.",
-  },
-  {
-    question: "¿Emites boleta para Isapre?",
-    answer:
-      "Sí, emito boleta electrónica que puedes presentar a tu Isapre para reembolso. El proceso es simple y te guío en los pasos.",
-  },
-];
 
 /**
  * Genera FAQPage Schema solo con las FAQs visibles en la página (mejor para rich results).
@@ -250,7 +229,7 @@ export function getWebPageSchema(params: {
     name: params.name,
     description: params.description,
     url: `${SITE_URL}${params.path}`,
-    isPartOf: { "@id": `${SITE_URL}/#servicio` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#persona` },
     inLanguage: "es-CL",
   };
@@ -289,46 +268,56 @@ export function getProfilePageSchema(params: { name: string; description: string
   };
 }
 
-/** Artículo informativo. No incluye oferta de sesión. */
+/**
+ * Artículo informativo (guías y preguntas). Única función para las 3
+ * plantillas: `GuiaArticle`, `QuestionGuide` e `InformationalArticle`.
+ * No incluye oferta de sesión.
+ *
+ * `datePublished` es la primera publicación (`CONTENT_PUBLISHED`, sacada del
+ * historial git) y no cambia con cada edición. `dateModified` es la fecha
+ * `updated` del contenido; nunca queda antes de la publicación.
+ */
 export function getArticleSchema(params: {
   headline: string;
   description: string;
   path: string;
-  datePublished: string;
-  dateModified: string;
+  /** Fecha `updated` del contenido (YYYY-MM-DD). */
+  dateModified?: string;
+  /** Solo si se quiere forzar; por defecto sale de `CONTENT_PUBLISHED`. */
+  datePublished?: string;
 }) {
+  const url = toCanonicalUrl(params.path);
+  const published =
+    params.datePublished ?? getContentPublished(params.path) ?? params.dateModified;
+  const modified =
+    params.dateModified && (!published || params.dateModified > published)
+      ? params.dateModified
+      : published;
+
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${url}#article`,
     headline: params.headline,
     description: params.description,
     inLanguage: "es-CL",
-    datePublished: params.datePublished,
-    dateModified: params.dateModified,
+    datePublished: published,
+    dateModified: modified,
     image: `${SITE_URL}/og.png`,
-    author: { "@id": `${SITE_URL}/#persona` },
-    publisher: { "@id": `${SITE_URL}/#persona` },
-    mainEntityOfPage: `${SITE_URL}${params.path}`,
-  };
-}
-
-/**
- * Genera FAQPage Schema con FAQs personalizadas + base
- */
-export function getFAQSchema(customFAQs: Array<{ question: string; answer: string }>) {
-  const allFAQs = [...customFAQs, ...baseFAQs];
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: allFAQs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
+    author: {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#persona`,
+      name: personSchema.name,
+      url: personSchema.url,
+    },
+    publisher: {
+      "@type": "MedicalBusiness",
+      "@id": `${SITE_URL}/#servicio`,
+      name: localBusinessSchema.name,
+      url: localBusinessSchema.url,
+    },
+    mainEntityOfPage: url,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
   };
 }
 

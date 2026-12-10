@@ -27,6 +27,20 @@ export const healthProviderIdentifierSchema = {
 
 export const CONTENT_LASTMOD = "2026-08-23";
 
+/** WhatsApp de contacto de las páginas orgánicas (las de /ads tienen el suyo). */
+export const WHATSAPP_NUMBER = "56968257817";
+
+/**
+ * Enlace a WhatsApp con mensaje prellenado. El tema dice desde qué página
+ * escribe la persona. Sin tema (o en temas sensibles) va un mensaje neutro.
+ */
+export const waHref = (tema?: string): string => {
+  const text = tema
+    ? `Hola, vi tu página sobre ${tema} y quiero agendar una hora`
+    : "Hola, quiero agendar una hora";
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+};
+
 export const toCanonicalUrl = (path: string): string => {
   if (!path || path === "/") {
     return CANONICAL_ORIGIN;

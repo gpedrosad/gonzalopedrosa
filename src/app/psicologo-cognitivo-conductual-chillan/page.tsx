@@ -60,6 +60,8 @@ export default function PsicologoCognitivoConductualChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-cognitivo-conductual-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_cognitivo_conductual_chillanFAQs}
         serviceType="Psicología Cognitivo Conductual"

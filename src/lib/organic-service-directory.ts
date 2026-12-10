@@ -99,7 +99,6 @@ export const ORGANIC_SERVICE_GROUPS = [
     links: [
       ["/psicologo-particular-chillan", "Consulta psicológica particular"],
       ["/psicologo-isapre-chillan", "Atención y boleta para Isapre"],
-      ["/psicologo-reembolso-isapre-chillan", "Cómo solicitar reembolso Isapre"],
       ["/mejor-psicologo-chillan-opiniones", "Opiniones y criterios para elegir psicólogo"],
     ],
   },

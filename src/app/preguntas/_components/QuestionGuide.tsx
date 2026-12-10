@@ -68,20 +68,17 @@ export function QuestionGuide({ guide }: { guide: Guide }) {
   return (
     <>
       <JsonLd id="breadcrumb" data={getBreadcrumbSchema(breadcrumbItems) as Record<string, unknown>} />
-      {guide.updated ? (
-        <JsonLd
-          id="article"
-          data={
-            getArticleSchema({
-              headline: guide.h1,
-              description: guide.description,
-              path: guide.path,
-              datePublished: guide.updated,
-              dateModified: guide.updated,
-            }) as Record<string, unknown>
-          }
-        />
-      ) : null}
+      <JsonLd
+        id="article"
+        data={
+          getArticleSchema({
+            headline: guide.h1,
+            description: guide.description,
+            path: guide.path,
+            dateModified: guide.updated,
+          }) as Record<string, unknown>
+        }
+      />
       <JsonLd
         id="faq-schema"
         data={

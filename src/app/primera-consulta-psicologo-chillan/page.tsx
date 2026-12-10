@@ -10,6 +10,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const title = "Qué pasa en la primera consulta psicológica en Chillán";
 const description =
@@ -71,6 +72,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Evaluación inicial y acuerdo terapéutico en sesión de 50 minutos, presencial en Chillán o por videollamada, con enfoque cognitivo-conductual.",
   areaServed: "Chillán",
+  path: "/primera-consulta-psicologo-chillan",
+  online: true,
 });
 
 export default function PrimeraConsultaPsicologoChillanPage() {
@@ -248,7 +251,7 @@ export default function PrimeraConsultaPsicologoChillanPage() {
             </p>
             <p style={{ fontSize: "0.875rem", color: "#666", lineHeight: 1.6 }}>
               Primera consulta al mismo valor que las siguientes. Emito boleta para{" "}
-              <Link href="/psicologo-reembolso-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
+              <Link href="/psicologo-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
                 reembolso Isapre
               </Link>
               . Detalle en{" "}
@@ -409,7 +412,7 @@ export default function PrimeraConsultaPsicologoChillanPage() {
               Agendar en el sitio →
             </Link>
             <a
-              href="https://wa.me/56968257817"
+              href={waHref("la primera consulta")}
               target="_blank"
               rel="noopener noreferrer"
               style={{

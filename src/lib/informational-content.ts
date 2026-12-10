@@ -124,7 +124,7 @@ export const GUIDE_HUB = {
   title: "Guías de salud mental para entender lo que te pasa",
   h1: "Guías para cuidar la salud mental",
   description:
-    "Lecturas sobre duelo, pareja, alcohol, ansiedad, TEPT, EMDR, apego, burnout y sueño. Explican el tema. No reemplazan una atención profesional.",
+    "Lecturas sobre duelo, pareja, alcohol, ansiedad, TEPT, EMDR, apego, burnout y sueño: qué es cada tema, cómo se nota y cuándo conviene pedir ayuda.",
 };
 
 export const QUESTION_HUB = {
@@ -132,7 +132,7 @@ export const QUESTION_HUB = {
   title: "Preguntas sobre terapia, ansiedad, duelo y burnout",
   h1: "Preguntas frecuentes sobre terapia",
   description:
-    "Respuestas sobre sesión online, ansiedad, autoestima, estrés, duelo, TEPT y EMDR. Cada ficha explica una pregunta. No reemplazan una consulta.",
+    "Respuestas breves sobre la sesión online, ansiedad, autoestima, estrés, duelo, TEPT y EMDR: qué es cada cosa, cómo se nota y cuándo consultar.",
 };
 
 const EMDR_PRODUCT = {
@@ -730,7 +730,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     title: "Regulación emocional: qué es y qué puedes practicar",
     h1: "Qué es la regulación emocional",
     description:
-      "Regular una emoción no es borrarla. Es notar qué sientes y elegir una acción que no te deje peor. Una guía breve para el día a día, sin prometer milagros.",
+      "Regular una emoción no es borrarla. Es notar qué sientes y elegir una acción que no te deje peor. Tres palancas y cómo practicarlas en el día a día.",
     answer:
       "Regular una emoción es influir en cómo la sientes y en qué haces con ella. No es dejar de sentir rabia, miedo o pena. Es que esa emoción no sea la única que decide el mensaje que envías, la comida que tomas o la noche que te quedas despierto.",
     sections: [
@@ -1747,7 +1747,7 @@ const QUESTION_PAGES: InfoPage[] = [
     title: "Autoestima baja: qué es, señales y cuándo consultar",
     h1: "Señales de autoestima baja",
     description:
-      "La autoestima baja se nota al evitar, compararte y descartar un logro. No es un test ni un diagnóstico. Una lista de señales no te pone un nombre.",
+      "La autoestima baja se nota al evitar, compararte y descartar un logro. Cómo se reconoce, de dónde suele venir, qué hacer esta semana y cuándo consultar.",
     answer:
       "La autoestima baja es un modo repetido de leerte como menos capaz o menos digno de cuidado. No es un defecto de carácter ni un test de internet. Las señales se notan en lo que haces: evitas, te disculpas de más, te comparas y descartas un logro apenas aparece. Una lista no diagnostica.",
     sections: [
@@ -1984,7 +1984,7 @@ const QUESTION_PAGES: InfoPage[] = [
     title: "Cómo saber si tengo depresión: señales, no un test",
     h1: "Cómo saber si tengo depresión",
     description:
-      "Cómo saber si lo que sientes se parece a depresión: ánimo, interés y energía durante semanas. No es un test. El duelo se distingue en otra pregunta.",
+      "Cómo saber si lo que sientes se parece a depresión: ánimo, interés y energía bajos durante semanas, qué no alcanza para llamarlo así y cuándo consultar.",
     answer:
       "No hay un test en esta página que te diga si tienes depresión. Lo que se mira es si el ánimo, el interés o la energía vienen bajos la mayor parte de los días, durante semanas, y si eso ya cambia el sueño, la comida, la pega o los vínculos. Un mal día, o una pena pegada a una pérdida, no alcanza para poner el nombre.",
     sections: [
@@ -2060,7 +2060,7 @@ const QUESTION_PAGES: InfoPage[] = [
     title: "Trauma psicológico: qué es y en qué difiere del TEPT",
     h1: "Qué es un trauma psicológico",
     description:
-      "Un trauma psicológico es la marca de un hecho que la alarma no archivó. No todo momento difícil es trauma, y no todo trauma es un TEPT. Esta página no diagnostica.",
+      "Un trauma psicológico es la marca de un hecho que la alarma no archivó. En qué se diferencia del TEPT, cómo se reconoce y cuándo conviene consultar.",
     answer:
       "Un trauma psicológico es la marca que deja un hecho que superó lo que podías integrar en ese momento: una amenaza, violencia, un accidente, o haber visto que otra persona estaba en peligro. El hecho ya pasó y la alarma, la imagen o la vergüenza siguen. No todo momento difícil es un trauma, y no todo trauma es un trastorno de estrés postraumático.",
     sections: [
@@ -2567,7 +2567,7 @@ const QUESTION_PAGES: InfoPage[] = [
       {
         heading: "Qué no dice esta pregunta",
         paragraphs: [
-          "No copia un precio. No inventa una norma nacional ni un convenio que las fichas no tengan. Si buscas los pasos tal como quedaron escritos en la ficha local, están en [reembolso Isapre en Chillán](/psicologo-reembolso-isapre-chillan). El mapa del formato sigue en [terapia online](/terapia-online).",
+          "No copia un precio. No inventa una norma nacional ni un convenio que las fichas no tengan. Los pasos de la boleta y el reembolso en la consulta local están en [psicólogo con Isapre en Chillán](/psicologo-isapre-chillan). El mapa del formato sigue en [terapia online](/terapia-online).",
         ],
       },
     ],
@@ -2597,15 +2597,11 @@ const QUESTION_PAGES: InfoPage[] = [
       { href: "/terapia-online", label: "Terapia online" },
       { href: "/preguntas/como-funciona-la-terapia-psicologica-online", label: "¿Cómo funciona la terapia psicológica online?" },
       { href: "/preguntas/como-es-una-sesion-de-psicologia-online", label: "¿Cómo es una sesión de psicología online?" },
-      { href: "/psicologo-reembolso-isapre-chillan", label: "Ficha local: reembolso Isapre en Chillán" },
+      { href: "/psicologo-isapre-chillan", label: "Ficha local: psicólogo con Isapre en Chillán" },
     ],
     sources: [
       {
-        label: "Ficha de este sitio: reembolso Isapre en Chillán, con la boleta, los pasos y el rango según el plan",
-        href: "/psicologo-reembolso-isapre-chillan",
-      },
-      {
-        label: "Ficha de este sitio: psicólogo con Isapre en Chillán, sin convenio directo",
+        label: "Ficha de este sitio: psicólogo con Isapre en Chillán, con la boleta, los pasos y sin convenio directo",
         href: "/psicologo-isapre-chillan",
       },
     ],

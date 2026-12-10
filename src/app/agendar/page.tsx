@@ -12,19 +12,20 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Qué se coordina al pedir hora con un psicólogo en Chillán: presencial u online, el motivo y un horario. Explica el orden y no promete un cupo.";
+  "Pide tu hora por WhatsApp: presencial en el centro de Chillán o por videollamada. Sesión de 50 min a $35.000 con boleta Isapre. Respondo en 24 h hábiles.";
 
 export const metadata: Metadata = {
-  title: "Agendar con un psicólogo en Chillán: qué se coordina",
+  title: "Agendar hora con psicólogo en Chillán u online",
   description,
   alternates: {
     canonical: "/agendar",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Agendar con un psicólogo en Chillán: qué se coordina",
+    title: "Agendar hora con psicólogo en Chillán u online",
     description,
     url: `${SITE_URL}/agendar`,
     type: "website",
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agendar con un psicólogo en Chillán: qué se coordina",
+    title: "Agendar hora con psicólogo en Chillán u online",
     description: getTwitterDescription(description),
   },
 };
@@ -62,6 +63,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Reserva de sesiones individuales de 50 minutos, presenciales en Chillán o por videollamada.",
   areaServed: "Chillán",
+  path: "/agendar",
+  online: true,
 });
 
 export default function AgendarPage() {
@@ -111,7 +114,7 @@ export default function AgendarPage() {
                 lineHeight: 1.1,
               }}
             >
-              Agenda tu sesión
+              Agenda tu hora
             </h1>
             <p style={{ color: "#666", fontSize: "0.9375rem" }}>
               Gonzalo Pedrosa · Psicólogo · Chillán
@@ -128,7 +131,7 @@ export default function AgendarPage() {
           }}
         >
           <p style={{ fontSize: "0.8125rem", color: "#444", lineHeight: 1.6, margin: 0 }}>
-            ★ 4,8 · TCC · Boleta Isapre · Presencial o{" "}
+            TCC · Boleta Isapre · Presencial o{" "}
             <Link href="/psicologo-online-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               psicólogo online
             </Link>
@@ -157,7 +160,7 @@ export default function AgendarPage() {
           }}
         >
           <a
-            href="https://wa.me/56968257817"
+            href={waHref()}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -214,7 +217,7 @@ export default function AgendarPage() {
             }}
           >
             <a
-              href="https://wa.me/56968257817"
+              href={waHref()}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -413,7 +416,7 @@ export default function AgendarPage() {
             ¿Prefieres escribir ahora?
           </h2>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref()}
             target="_blank"
             rel="noopener noreferrer"
             style={{

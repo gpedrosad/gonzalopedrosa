@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
 import { RelatedReading } from "@/app/components/RelatedReading";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Estrés laboral y burnout en Chillán: en qué se diferencian",
@@ -58,6 +59,8 @@ export default function PsicologoEstresLaboralChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-estres-laboral-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_estres_laboral_chillanFAQs}
         serviceType="Psicología Estres Laboral"
@@ -441,7 +444,7 @@ export default function PsicologoEstresLaboralChillanPage() {
           El trabajo no debería costarte la salud.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("estrés laboral")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

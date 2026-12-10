@@ -60,6 +60,8 @@ export default function PsicologoAdultoChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-adulto-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_adulto_chillanFAQs}
         serviceType="Psicología Adulto"

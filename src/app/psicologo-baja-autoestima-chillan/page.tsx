@@ -5,9 +5,10 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { RelatedReading } from "@/app/components/RelatedReading";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Autoestima baja, perfeccionismo y síndrome del impostor en Chillán: crítica dura, miedo a equivocarte y logros que se sienten prestados. No es un test ni un plazo.";
+  "Autoestima baja, perfeccionismo y síndrome del impostor en Chillán: crítica dura, miedo a equivocarte y logros que se sienten prestados. Cómo se trabaja en terapia.";
 
 export const metadata: Metadata = {
   title: "Baja autoestima en Chillán: señales, exigencia e impostor",
@@ -59,6 +60,7 @@ export default function PsicologoBajaAutoestimaChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-baja-autoestima-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_baja_autoestima_chillanFAQs}
         serviceType="Psicología Baja Autoestima"
@@ -448,7 +450,7 @@ export default function PsicologoBajaAutoestimaChillanPage() {
           Da el primer paso hacia una mejor relación contigo.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("autoestima")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

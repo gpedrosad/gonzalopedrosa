@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { RelatedReading } from "@/app/components/RelatedReading";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
   "Si la relación terminó, si tu estado depende del otro o si hay control y miedo, no es el mismo momento. En Chillán se explican los tres, con el Fono Familia 149.";
@@ -69,6 +70,7 @@ export default function PsicologoRupturaAmorosaChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-ruptura-amorosa-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_ruptura_amorosa_chillanFAQs}
         serviceType="Psicología Ruptura Amorosa"
@@ -374,7 +376,7 @@ export default function PsicologoRupturaAmorosaChillanPage() {
           El dolor de una ruptura es real. Permítete recibir ayuda.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("ruptura amorosa")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

@@ -14,6 +14,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
   "Terapia online vs presencial en Chillán: ventajas, límites y para quién conviene cada modalidad. Psicólogo con TCC. Agenda sesión presencial u online.";
@@ -76,6 +77,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Orientación sobre modalidades de atención: videollamada o consulta en Chillán, con Terapia Cognitivo-Conductual y misma tarifa en ambas.",
   areaServed: "Chillán",
+  path: "/terapia-online-vs-presencial-chillan",
+  online: true,
 });
 
 const filasComparacion = [
@@ -155,7 +158,7 @@ export default function TerapiaOnlineVsPresencialChillanPage() {
           }}
         >
           <p style={{ fontSize: "0.8125rem", color: "#444", lineHeight: 1.6, margin: 0 }}>
-            ★ 4,8 · TCC · Boleta Isapre · Misma tarifa online y presencial
+            TCC · Boleta Isapre · Misma tarifa online y presencial
           </p>
         </section>
 
@@ -400,7 +403,7 @@ export default function TerapiaOnlineVsPresencialChillanPage() {
             o por WhatsApp.
           </p>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("terapia online o presencial")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

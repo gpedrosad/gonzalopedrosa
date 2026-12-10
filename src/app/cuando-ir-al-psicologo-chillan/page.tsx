@@ -9,6 +9,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
   "Señales para ir al psicólogo en Chillán: malestar que no cede, sueño o trabajo. Orientación con TCC y opción de agendar la primera sesión.";
@@ -71,6 +72,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Información y primera evaluación para personas que dudan si es momento de iniciar psicoterapia. Enfoque cognitivo-conductual en Chillán y online.",
   areaServed: "Chillán",
+  path: "/cuando-ir-al-psicologo-chillan",
+  online: true,
 });
 
 export default function CuandoIrAlPsicologoChillanPage() {
@@ -127,7 +130,7 @@ export default function CuandoIrAlPsicologoChillanPage() {
           }}
         >
           <p style={{ fontSize: "0.8125rem", color: "#444", lineHeight: 1.6, margin: 0 }}>
-            ★ 4,8 · TCC · Confidencial · Presencial Chillán o{" "}
+            TCC · Confidencial · Presencial Chillán o{" "}
             <Link href="/psicologo-online-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               online
             </Link>
@@ -381,7 +384,7 @@ export default function CuandoIrAlPsicologoChillanPage() {
             .
           </p>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("cuándo ir al psicólogo")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

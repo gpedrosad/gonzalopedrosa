@@ -5,7 +5,7 @@ import Script from "next/script";
 import "./globals.css";
 import { DeferredAnalytics } from "@/app/components/DeferredAnalytics";
 import { OrganicReadFooter } from "@/app/components/OrganicReadFooter";
-import { localBusinessSchema, personSchema } from "@/lib/schemas";
+import { localBusinessSchema, personSchema, websiteSchema } from "@/lib/schemas";
 import { CANONICAL_ORIGIN } from "@/lib/site-config";
 
 const geistSans = Geist({
@@ -19,7 +19,7 @@ const GTM_ID = "GTM-N3DXMKTR";
 
 const layoutLdGraph = {
   "@context": "https://schema.org",
-  "@graph": [personSchema, localBusinessSchema],
+  "@graph": [websiteSchema, personSchema, localBusinessSchema],
 };
 
 /**

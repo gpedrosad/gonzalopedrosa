@@ -55,6 +55,8 @@ export default function AyudaPsicologicaUrgenteChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/ayuda-psicologica-urgente-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={ayuda_psicologica_urgente_chillanFAQs}
         serviceType="Ayuda Psicológica Urgente"

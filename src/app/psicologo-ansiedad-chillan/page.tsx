@@ -12,19 +12,20 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Qué es la ansiedad, qué síntomas se notan en el cuerpo y la mente, y cómo se aborda con terapia cognitivo-conductual. Texto general: no diagnostica.";
+  "Terapia cognitivo-conductual para ansiedad, pánico y preocupación constante. Presencial en Chillán u online, 50 min a $35.000 con boleta Isapre.";
 
 export const metadata: Metadata = {
-  title: "Ansiedad en Chillán: qué es, síntomas y tratamiento",
+  title: "Psicólogo para la ansiedad en Chillán | TCC y online",
   description,
   alternates: {
     canonical: "/psicologo-ansiedad-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Ansiedad en Chillán: qué es, síntomas y tratamiento",
+    title: "Psicólogo para la ansiedad en Chillán | TCC y online",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-ansiedad-chillan",
     type: "website",
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ansiedad en Chillán: qué es, síntomas y tratamiento",
+    title: "Psicólogo para la ansiedad en Chillán | TCC y online",
     description: getTwitterDescription(description),
   },
 };
@@ -73,6 +74,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Tratamiento profesional para trastornos de ansiedad con enfoque cognitivo-conductual. Sesiones presenciales y online.",
   areaServed: "Chillán",
+  path: "/psicologo-ansiedad-chillan",
+  online: true,
 });
 
 export default function PsicologoAnsiedadChillanPage() {
@@ -144,7 +147,7 @@ export default function PsicologoAnsiedadChillanPage() {
           lineHeight: 1.1,
         }}
       >
-        Ansiedad en Chillán: qué es, síntomas y cómo se trata
+        Psicólogo para la ansiedad en Chillán
       </h1>
 
       <p
@@ -464,7 +467,7 @@ export default function PsicologoAnsiedadChillanPage() {
           </p>
           <p style={{ fontSize: "0.875rem", color: "#666", marginBottom: "0.5rem" }}>
             Transferencia o efectivo · Emito boleta para{" "}
-            <Link href="/psicologo-reembolso-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
+            <Link href="/psicologo-isapre-chillan" style={{ color: "#000", textDecoration: "underline" }}>
               reembolso Isapre
             </Link>
           </p>
@@ -567,7 +570,7 @@ export default function PsicologoAnsiedadChillanPage() {
             Agendar en el sitio →
           </Link>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("ansiedad")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

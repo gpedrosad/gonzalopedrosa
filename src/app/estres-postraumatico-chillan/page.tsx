@@ -5,9 +5,10 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
 import { RelatedReading } from "@/app/components/RelatedReading";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Estrés postraumático en Chillán: reexperimentación, evitación y alerta, sin un diagnóstico. La guía explica el TEPT. Esta ficha es la atención local.";
+  "Atención para el TEPT en Chillán: recuerdos que vuelven, evitación y alerta constante. Evaluación y terapia enfocada en el trauma, con EMDR, TCC o ambas.";
 
 export const metadata: Metadata = {
   title: "Estrés postraumático en Chillán: las señales del TEPT",
@@ -59,6 +60,7 @@ export default function EstresPostraumaticoChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/estres-postraumatico-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={estres_postraumatico_chillanFAQs}
         serviceType="Estres Postraumatico"
@@ -231,7 +233,7 @@ export default function EstresPostraumaticoChillanPage() {
         <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
           No tienes que seguir viviendo atrapado/a en el pasado.
         </p>
-        <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
+        <a href={waHref("estrés postraumático")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
           Agendar sesión →
         </a>
       </section>

@@ -56,6 +56,8 @@ export default function HoraPsicologoChillanHoyPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/hora-psicologo-chillan-hoy"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={hora_psicologo_chillan_hoyFAQs}
         serviceType="Hora Psicólogo Chillan Hoy"
@@ -179,7 +181,7 @@ export default function HoraPsicologoChillanHoyPage() {
         >
           Respuesta en minutos por{" "}
           <a
-            href="https://wa.me/56968257817"
+            href="https://wa.me/56968257817?text=Hola%2C%20necesito%20una%20hora%20para%20hoy%20o%20lo%20antes%20posible"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: "rgba(255,255,255,0.7)", textDecoration: "underline" }}
@@ -354,7 +356,7 @@ export default function HoraPsicologoChillanHoyPage() {
             >
               La disponibilidad varía cada día. Escríbeme por{" "}
               <a
-                href="https://wa.me/56968257817"
+                href="https://wa.me/56968257817?text=Hola%2C%20necesito%20una%20hora%20para%20hoy%20o%20lo%20antes%20posible"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: "#000", textDecoration: "underline" }}

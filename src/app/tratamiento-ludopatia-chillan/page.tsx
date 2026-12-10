@@ -4,26 +4,29 @@ import Link from "next/link";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
+
+const description =
+  "Psicólogo para la adicción al juego y a las apuestas online, por videollamada a todo Chile o presencial en Chillán. Terapia cognitivo-conductual, 50 min.";
 
 export const metadata: Metadata = {
-  title: "Tratamiento Ludopatía en Chillán | Psicólogo Gonzalo Pedrosa",
-  description:
-    "Tratamiento para ludopatía y adicción al juego en Chillán. Terapia especializada para recuperar el control y tu bienestar.",
+  title: "Tratamiento de la ludopatía online | Psicólogo",
+  description,
   alternates: {
     canonical: "/tratamiento-ludopatia-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Tratamiento Ludopatía en Chillán | Psicólogo Gonzalo Pedrosa",
-    description: "Tratamiento para ludopatía y adicción al juego en Chillán. Terapia especializada para recuperar el control y tu bienestar.",
+    title: "Tratamiento de la ludopatía online | Psicólogo",
+    description,
     url: "https://www.gonzalopedrosa.cl/tratamiento-ludopatia-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tratamiento Ludopatía en Chillán | Psicólogo Gonzalo Pedrosa",
-    description: getTwitterDescription("Tratamiento para ludopatía y adicción al juego en Chillán. Terapia especializada para recuperar el control y tu bienestar."),
+    title: "Tratamiento de la ludopatía online | Psicólogo",
+    description: getTwitterDescription(description),
   },
 };
 
@@ -56,6 +59,8 @@ export default function TratamientoLudopatiaChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/tratamiento-ludopatia-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={tratamiento_ludopatia_chillanFAQs}
         serviceType="Tratamiento Ludopatia"
@@ -72,7 +77,7 @@ export default function TratamientoLudopatiaChillanPage() {
       </div>
 
       <h1 style={{ fontSize: "2.5rem", fontWeight: 700, letterSpacing: "-0.03em", marginBottom: "1rem", lineHeight: 1.1 }}>
-        Tratamiento Ludopatía en Chillán
+        Tratamiento de la ludopatía, online y en Chillán
       </h1>
 
       <p style={{ fontSize: "1.125rem", color: "#666", marginBottom: "3rem", lineHeight: 1.6 }}>
@@ -176,7 +181,7 @@ export default function TratamientoLudopatiaChillanPage() {
         <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
           El primer paso es pedir ayuda. El resto lo trabajamos juntos.
         </p>
-        <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
+        <a href={waHref("ludopatía")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
           Agendar sesión →
         </a>
       </section>

@@ -1,11 +1,12 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { CANONICAL_HOST, toCanonicalUrl } from "@/lib/site-config";
+import { CANONICAL_HOST } from "@/lib/site-config";
 
 /**
  * Middleware que:
  * 1. Redirige a www si la petición viene sin www
  * 2. Setea CSP relajada para permitir GTM/GA/Ads.
+ * No agrega `Link: rel="canonical"` (ver más abajo).
  *
  * NOTA CSP: Los wildcards como *.doubleclick.net NO cubren subdominios anidados
  * (ej: googleads.g.doubleclick.net). Por eso se agregan explícitamente.
@@ -57,25 +58,10 @@ export function middleware(request: NextRequest) {
   const response = NextResponse.next();
   response.headers.set("Content-Security-Policy", cspDirectives);
 
-  const pathname = request.nextUrl.pathname;
-  const redirectedPaths = new Set([
-    "/index",
-    "/index.html",
-    "/psicologo-hombres-chillan",
-    "/psicologo-especialista-ansiedad-chillan",
-  ]);
-  const isDocument = !redirectedPaths.has(pathname) &&
-    !pathname.startsWith("/api/") &&
-    pathname !== "/robots.txt" &&
-    pathname !== "/sitemap.xml" &&
-    pathname !== "/llms.txt";
-  if (isDocument) {
-    const canonicalPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
-    response.headers.append(
-      "Link",
-      `<${toCanonicalUrl(canonicalPath)}>; rel="canonical"`,
-    );
-  }
+  // Sin header `Link: rel="canonical"` en las respuestas normales: el
+  // middleware no conoce el status final, así que lo mandaba también en 404 y
+  // en páginas noindex (/ads). Cada página indexable ya declara su canonical
+  // en el HTML (`alternates.canonical`).
 
   return response;
 }

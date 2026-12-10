@@ -61,6 +61,7 @@ export function WhatsAppButton({
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
+      data-wa-tracked=""
       className={`inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium rounded-full cursor-pointer transition-all duration-150 ${className}`}
     >
       <IoLogoWhatsapp className="w-5 h-5" />

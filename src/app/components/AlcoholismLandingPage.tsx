@@ -91,6 +91,8 @@ export function AlcoholismLandingPage({
     serviceType: page.serviceType,
     description: page.description,
     areaServed: "Chillán",
+    path: page.slug,
+    online: true,
   });
   const whatsappHref = buildWhatsAppHref(page.whatsappMessage);
 

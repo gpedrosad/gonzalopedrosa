@@ -51,6 +51,7 @@ export default function EmdrAutoadministradoPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/emdr-autoadministrado"
         breadcrumbItems={breadcrumbItems}
         faqs={emdr_autoadministradoFAQs}
         serviceType="EMDR Autoadministrado"

@@ -10,6 +10,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const title = "Terapia EMDR en Chillán: especialista en TEPT, qué es";
 const description =
@@ -50,17 +51,17 @@ const emdrFAQs = [
   {
     question: "¿El ejercicio bilateral del sitio es una sesión de EMDR?",
     answer:
-      "No. Es un recurso gratuito para un malestar leve. No procesa un abuso, un accidente ni un TEPT. La pregunta sobre el ejercicio y la terapia marca ese límite.",
+      "No. Es un recurso gratuito para un malestar leve. No procesa un abuso, un accidente ni un TEPT.",
   },
   {
     question: "¿Cuántas sesiones de EMDR se necesitan?",
     answer:
-      "No hay un número que sirva para todos. Un recuerdo único y un trauma complejo no se abordan igual. Esta página no promete un plazo.",
+      "No hay un número que sirva para todos. Un recuerdo único y un trauma complejo no se abordan igual. No puedo prometerte un plazo.",
   },
   {
     question: "¿Se puede hacer EMDR online?",
     answer:
-      "La atención de esta página existe en Chillán y por videollamada. La modalidad se conversa. El ejercicio gratuito no es esa sesión.",
+      "Sí. Atiendo con EMDR en Chillán y por videollamada, y la modalidad se conversa según el caso. El ejercicio gratuito del sitio no es una sesión de EMDR.",
   },
 ];
 
@@ -71,6 +72,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Tratamiento EMDR para trauma y estrés postraumático en Chillán o por videollamada.",
   areaServed: "Chillán",
+  path: "/terapia-emdr-chillan",
+  online: true,
 });
 
 export default function TerapiaEmdrChillanPage() {
@@ -144,7 +147,7 @@ export default function TerapiaEmdrChillanPage() {
         <Link href="/psicologo-online-chillan" style={{ color: "#000", textDecoration: "underline" }}>
           online
         </Link>
-        . Esta página es la de atención. No reemplaza la guía que explica el cuadro.
+        .
       </p>
 
       <section
@@ -160,29 +163,28 @@ export default function TerapiaEmdrChillanPage() {
           Trauma y TEPT
         </p>
         <p style={{ color: "#444", fontSize: "0.875rem", lineHeight: 1.6 }}>
-          EMDR es una de las técnicas que uso para trauma. Qué es el trastorno
-          de estrés postraumático, y qué suele buscar quien escribe especialista
-          en TEPT, está en la{" "}
+          EMDR es una de las técnicas que uso para trauma. Si quieres leer
+          antes de consultar,{" "}
           <Link href="/guias/que-es-el-tept" style={{ color: "#000", textDecoration: "underline" }}>
             qué es el TEPT
-          </Link>
-          . Las fases del método están en{" "}
+          </Link>{" "}
+          explica el trastorno de estrés postraumático,{" "}
           <Link href="/guias/que-es-el-emdr" style={{ color: "#000", textDecoration: "underline" }}>
             qué es la terapia EMDR
-          </Link>
-          . Qué es un trauma psicológico, antes del nombre TEPT, está en{" "}
+          </Link>{" "}
+          describe las fases del método y{" "}
           <Link href="/preguntas/que-es-un-trauma-psicologico" style={{ color: "#000", textDecoration: "underline" }}>
             qué es un trauma psicológico
-          </Link>
-          . El ejercicio gratuito de estimulación bilateral es para un malestar leve y no procesa un trauma: está en{" "}
-          <Link href="/emdr-autoadministrado" style={{ color: "#000", textDecoration: "underline" }}>
-            el ejercicio de estimulación bilateral
           </Link>{" "}
-          y sus límites en{" "}
+          aclara qué cuenta como trauma. El{" "}
+          <Link href="/emdr-autoadministrado" style={{ color: "#000", textDecoration: "underline" }}>
+            ejercicio de estimulación bilateral
+          </Link>{" "}
+          del sitio es para un malestar leve y no procesa un trauma (
           <Link href="/preguntas/emdr-autoadministrado-y-terapia" style={{ color: "#000", textDecoration: "underline" }}>
             límites del ejercicio bilateral
           </Link>
-          . La ficha local sigue en{" "}
+          ). Para la atención del estrés postraumático, revisa también{" "}
           <Link href="/estres-postraumatico-chillan" style={{ color: "#000", textDecoration: "underline" }}>
             estrés postraumático en Chillán
           </Link>
@@ -203,17 +205,17 @@ export default function TerapiaEmdrChillanPage() {
           Especialista en estrés postraumático
         </h2>
         <p style={{ color: "#444", lineHeight: 1.7, margin: 0 }}>
-          Si la frase que escribiste es especialista en estrés postraumático, es
-          la misma búsqueda que especialista en TEPT: alguien que evalúe un
-          recuerdo que sigue activo. Qué hace en ese trabajo está en{" "}
+          Un especialista en estrés postraumático evalúa si un recuerdo sigue
+          activo y qué terapia centrada en el trauma conviene. Si quieres saber
+          más, lee{" "}
           <Link href="/preguntas/que-hace-un-especialista-en-estres-postraumatico" style={{ color: "#000", textDecoration: "underline" }}>
-            esta pregunta
+            qué hace un especialista en estrés postraumático
           </Link>
-          . Qué es el cuadro está en la{" "}
+          {" "}y la{" "}
           <Link href="/guias/que-es-el-tept" style={{ color: "#000", textDecoration: "underline" }}>
             guía de TEPT
           </Link>
-          . Esta página sigue siendo la de atención con EMDR en Chillán.
+          .
         </p>
       </section>
 
@@ -273,15 +275,15 @@ export default function TerapiaEmdrChillanPage() {
           nombra, para adultos con TEPT, terapias centradas en el trauma, entre
           ellas la cognitivo-conductual y el EMDR, cuando las aplica personal de
           salud capacitado. Que una guía lo nombre no dice cuántas horas te
-          corresponden ni un resultado. El detalle de las fases está en{" "}
+          corresponden ni un resultado. Las fases se explican en{" "}
           <Link href="/guias/que-es-el-emdr" style={{ color: "#000", textDecoration: "underline" }}>
             qué es el EMDR
           </Link>
-          . El cuadro está en la{" "}
+          ; el cuadro, en la{" "}
           <Link href="/guias/que-es-el-tept" style={{ color: "#000", textDecoration: "underline" }}>
             guía de TEPT
           </Link>
-          . Qué cuenta como trauma, antes del nombre del trastorno, está en{" "}
+          , y qué cuenta como trauma, en{" "}
           <Link href="/preguntas/que-es-un-trauma-psicologico" style={{ color: "#000", textDecoration: "underline" }}>
             qué es un trauma psicológico
           </Link>
@@ -294,7 +296,7 @@ export default function TerapiaEmdrChillanPage() {
           </Link>{" "}
           gratuito para emoción cotidiana o estrés leve. No es una sesión de
           EMDR y no se usa para reprocesar un abuso, un accidente o un TEPT. Ese
-          límite está en{" "}
+          límite se explica en{" "}
           <Link href="/preguntas/emdr-autoadministrado-y-terapia" style={{ color: "#000", textDecoration: "underline" }}>
             la pregunta del ejercicio y la terapia
           </Link>
@@ -463,8 +465,8 @@ export default function TerapiaEmdrChillanPage() {
             >
               Es una psicoterapia para un recuerdo que sigue activo. La
               estimulación bilateral es una parte, no el procedimiento completo.
-              Las fases están en la guía de qué es el EMDR. Esta página no
-              promete un resultado.
+              Las fases se explican en la guía de qué es el EMDR. No puedo
+              prometerte un resultado.
             </p>
           </details>
 
@@ -511,7 +513,7 @@ export default function TerapiaEmdrChillanPage() {
               }}
             >
               No hay un número que sirva para todos. Un recuerdo único y un
-              trauma complejo no se abordan igual. Esta página no promete un
+              trauma complejo no se abordan igual. No puedo prometerte un
               plazo.
             </p>
           </details>
@@ -596,7 +598,7 @@ export default function TerapiaEmdrChillanPage() {
             Agendar en el sitio →
           </Link>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("terapia EMDR")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

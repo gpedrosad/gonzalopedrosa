@@ -4,26 +4,29 @@ import Link from "next/link";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
+
+const description =
+  "Emito boleta electrónica después de cada sesión para que pidas reembolso en tu Isapre: cómo funciona, qué revisar en tu plan y si la terapia online aplica.";
 
 export const metadata: Metadata = {
-  title: "Psicólogo con Isapre en Chillán | Reembolso y boleta",
-  description:
-    "Psicólogo en Chillán con boleta para reembolso Isapre. Consulta cobertura con tu plan de salud. Atención presencial y online. Ansiedad, depresión, estrés.",
+  title: "Psicólogo con reembolso Isapre en Chillán y online",
+  description,
   alternates: {
     canonical: "/psicologo-isapre-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Psicólogo con Isapre en Chillán | Reembolso y boleta",
-    description: "Psicólogo en Chillán con boleta para reembolso Isapre. Consulta cobertura con tu plan de salud. Atención presencial y online. Ansiedad, depresión, estrés.",
+    title: "Psicólogo con reembolso Isapre en Chillán y online",
+    description,
     url: "https://www.gonzalopedrosa.cl/psicologo-isapre-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Psicólogo con Isapre en Chillán | Reembolso y boleta",
-    description: getTwitterDescription("Psicólogo en Chillán con boleta para reembolso Isapre. Consulta cobertura con tu plan de salud. Atención presencial y online. Ansiedad, depresión, est"),
+    title: "Psicólogo con reembolso Isapre en Chillán y online",
+    description: getTwitterDescription(description),
   },
 };
 
@@ -45,6 +48,11 @@ const psicologo_isapre_chillanFAQs = [
     answer:
       "Sí, la terapia online genera la misma boleta y puede reembolsarse igual que la presencial.",
   },
+  {
+    question: "¿Necesito orden médica?",
+    answer:
+      "No. Para atención psicológica particular no necesitas orden médica ni derivación. Puedes agendar directamente.",
+  },
 ];
 
 const breadcrumbItems = [
@@ -56,6 +64,8 @@ export default function PsicologoIsapreChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-isapre-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_isapre_chillanFAQs}
         serviceType="Psicología Isapre"
@@ -117,7 +127,7 @@ export default function PsicologoIsapreChillanPage() {
           lineHeight: 1.1,
         }}
       >
-        Psicólogo Isapre en Chillán
+        Psicólogo con reembolso Isapre en Chillán
       </h1>
 
       <p
@@ -382,6 +392,29 @@ export default function PsicologoIsapreChillanPage() {
               presencial.
             </p>
           </details>
+
+          <details
+            style={{
+              padding: "1rem",
+              border: "1px solid #eaeaea",
+              borderRadius: "12px",
+            }}
+          >
+            <summary style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}>
+              ¿Necesito orden médica?
+            </summary>
+            <p
+              style={{
+                marginTop: "0.75rem",
+                color: "#666",
+                lineHeight: 1.6,
+                fontSize: "0.9375rem",
+              }}
+            >
+              No. Para atención psicológica particular no necesitas orden médica
+              ni derivación. Puedes agendar directamente.
+            </p>
+          </details>
         </div>
       </section>
 
@@ -462,7 +495,7 @@ export default function PsicologoIsapreChillanPage() {
           Aprovecha la cobertura de tu plan de salud.
         </p>
         <a
-          href="https://wa.me/56968257817"
+          href={waHref("reembolso Isapre")}
           target="_blank"
           rel="noopener noreferrer"
           style={{

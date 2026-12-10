@@ -9,19 +9,20 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Consulta psicológica en Chillán: $35.000 por 50 min, online o presencial. Boleta Isapre, pago y cancelación. Agenda sin compromiso.";
+  "La sesión cuesta $35.000 (50 min), igual presencial u online, incluida la primera. Boleta para reembolso Isapre, formas de pago y política de cancelación.";
 
 export const metadata: Metadata = {
-  title: "Precio de la consulta psicológica en Chillán | $35.000",
+  title: "Precio consulta psicológica en Chillán: $35.000",
   description,
   alternates: {
     canonical: "/consulta-psicologica-precio-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Consulta psicológica precio Chillán | Gonzalo Pedrosa",
+    title: "Precio consulta psicológica en Chillán: $35.000",
     description,
     url: "https://www.gonzalopedrosa.cl/consulta-psicologica-precio-chillan",
     type: "website",
@@ -29,10 +30,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Consulta psicológica precio Chillán",
-    description: getTwitterDescription(
-      "Sesión $35.000 en Chillán u online. Boleta Isapre, pago claro y política de cancelación. Reserva en el sitio."
-    ),
+    title: "Precio consulta psicológica en Chillán: $35.000",
+    description: getTwitterDescription(description),
   },
 };
 
@@ -76,6 +75,8 @@ const serviceSchema = getServiceSchema({
   description:
     "Sesión individual de psicología clínica de 50 minutos en Chillán o por videollamada, con boleta para reembolso Isapre.",
   areaServed: "Chillán",
+  path: "/consulta-psicologica-precio-chillan",
+  online: true,
 });
 
 export default function ConsultaPsicologicaPrecioChillanPage() {
@@ -132,7 +133,7 @@ export default function ConsultaPsicologicaPrecioChillanPage() {
           lineHeight: 1.1,
         }}
       >
-        Consulta psicológica precio en Chillán
+        Precio de la consulta psicológica en Chillán
       </h1>
 
       <p
@@ -319,7 +320,7 @@ export default function ConsultaPsicologicaPrecioChillanPage() {
           Si tienes Isapre, puedes recuperar entre el 50-80% del valor según tu
           plan. Emito boleta el mismo día. Más detalles en{" "}
           <Link
-            href="/psicologo-reembolso-isapre-chillan"
+            href="/psicologo-isapre-chillan"
             style={{ color: "#166534", textDecoration: "underline" }}
           >
             reembolso Isapre
@@ -509,7 +510,7 @@ export default function ConsultaPsicologicaPrecioChillanPage() {
             Agendar en el sitio →
           </Link>
           <a
-            href="https://wa.me/56968257817"
+            href={waHref("el precio de la consulta")}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -538,7 +539,7 @@ export default function ConsultaPsicologicaPrecioChillanPage() {
         </p>
         <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
           {[
-            { label: "Reembolso Isapre", href: "/psicologo-reembolso-isapre-chillan" },
+            { label: "Reembolso Isapre", href: "/psicologo-isapre-chillan" },
             { label: "Particular", href: "/psicologo-particular-chillan" },
             { label: "Online", href: "/psicologo-online-chillan" },
             { label: "Agendar", href: "/agendar" },

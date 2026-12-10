@@ -60,6 +60,8 @@ export default function PsicologoCrisisPanicoChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-crisis-de-panico-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_crisis_de_panico_chillanFAQs}
         serviceType="Psicología Crisis De Panico"

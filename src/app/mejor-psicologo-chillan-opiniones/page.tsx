@@ -9,6 +9,7 @@ import {
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 const description =
   "¿Buscas el mejor psicólogo en Chillán? Opiniones, enfoque TCC, precios y cómo elegir con criterio. Revisa el perfil y agenda una primera sesión.";
@@ -60,6 +61,8 @@ const serviceSchema = getServiceSchema({
   serviceType: "Consulta psicológica",
   description: "Atención psicológica en Chillán con enfoque cognitivo-conductual y más de 7 años de experiencia clínica.",
   areaServed: "Chillán",
+  path: "/mejor-psicologo-chillan-opiniones",
+  online: true,
 });
 
 export default function MejorPsicologoChillanOpinionesPage() {
@@ -201,7 +204,7 @@ export default function MejorPsicologoChillanOpinionesPage() {
           <Link href="/agendar" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
             Agendar en el sitio →
           </Link>
-          <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.875rem", textDecoration: "underline" }}>
+          <a href={waHref()} target="_blank" rel="noopener noreferrer" style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.875rem", textDecoration: "underline" }}>
             O escribir por WhatsApp
           </a>
         </div>
@@ -212,7 +215,7 @@ export default function MejorPsicologoChillanOpinionesPage() {
         <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
           {[
             { label: "Precios", href: "/consulta-psicologica-precio-chillan" },
-            { label: "Reembolso Isapre", href: "/psicologo-reembolso-isapre-chillan" },
+            { label: "Reembolso Isapre", href: "/psicologo-isapre-chillan" },
             { label: "Online", href: "/psicologo-online-chillan" },
             { label: "TCC", href: "/psicologo-cognitivo-conductual-chillan" },
           ].map((item, i) => (

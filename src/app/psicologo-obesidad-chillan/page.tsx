@@ -5,19 +5,20 @@ import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
 import { RelatedReading } from "@/app/components/RelatedReading";
+import { waHref } from "@/lib/site-config";
 
 const description =
-  "Psicólogo especialista en obesidad en Chillán: alimentación emocional y hábitos. La evaluación para manga o bypass, con el informe, está en esta misma página.";
+  "Evaluación psicológica para manga gástrica o bypass, con informe para el equipo quirúrgico, y apoyo en obesidad y alimentación emocional. En Chillán.";
 
 export const metadata: Metadata = {
-  title: "Psicólogo especialista en obesidad | Chillán",
+  title: "Psicólogo especialista en obesidad y evaluación bariátrica",
   description,
   alternates: {
     canonical: "/psicologo-obesidad-chillan",
   },
   openGraph: {
     locale: "es_CL",
-    title: "Psicólogo especialista en obesidad | Chillán",
+    title: "Psicólogo especialista en obesidad y evaluación bariátrica",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-obesidad-chillan",
     type: "website",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Psicólogo Obesidad Chillán",
+    title: "Psicólogo especialista en obesidad y evaluación bariátrica",
     description: getTwitterDescription(description),
   },
 };
@@ -74,6 +75,7 @@ export default function PsicologoObesidadChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-obesidad-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_obesidad_chillanFAQs}
         serviceType="Psicología Obesidad"
@@ -92,7 +94,7 @@ export default function PsicologoObesidadChillanPage() {
       <p style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "0.75rem" }}>Chillán, Chile</p>
 
       <h1 style={{ fontSize: "2.5rem", fontWeight: 700, letterSpacing: "-0.03em", marginBottom: "1rem", lineHeight: 1.1 }}>
-        Psicólogo especialista en obesidad en Chillán
+        Psicólogo especialista en obesidad y evaluación bariátrica en Chillán
       </h1>
 
       <p style={{ fontSize: "1.125rem", color: "#666", marginBottom: "3rem", lineHeight: 1.6 }}>
@@ -307,7 +309,7 @@ export default function PsicologoObesidadChillanPage() {
         <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
           Esta vez puede ser diferente.
         </p>
-        <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
+        <a href={waHref("obesidad")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
           Agendar sesión →
         </a>
       </section>

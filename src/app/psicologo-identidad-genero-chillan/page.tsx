@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { OrganicSeoScripts } from "@/app/components/OrganicSeoScripts";
 import { getTwitterDescription } from "@/lib/schemas";
+import { waHref } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Psicólogo Identidad de Género en Chillán | Gonzalo Pedrosa",
@@ -56,6 +57,7 @@ export default function PsicologoIdentidadGeneroChillanPage() {
   return (
     <>
       <OrganicSeoScripts
+        path="/psicologo-identidad-genero-chillan"
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_identidad_genero_chillanFAQs}
         serviceType="Psicología Identidad Genero"
@@ -157,7 +159,7 @@ export default function PsicologoIdentidadGeneroChillanPage() {
         <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
           Tal como eres.
         </p>
-        <a href="https://wa.me/56968257817" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
+        <a href={waHref()} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.75rem 1.5rem", backgroundColor: "#fff", color: "#000", borderRadius: "9999px", textDecoration: "none", fontWeight: 500, fontSize: "0.875rem" }}>
           Agendar sesión →
         </a>
       </section>
