@@ -5,6 +5,8 @@ import { INFORMATIONAL_PAGES, informationalPath } from "@/lib/informational-cont
 import { ORGANIC_SITEMAP_ENTRIES, type OrganicSitemapEntry } from "@/lib/organic-routes";
 import { CONTENT_LASTMOD, toCanonicalUrl } from "@/lib/site-config";
 
+export const dynamic = "force-static";
+
 const defaultEntry = (route: string): OrganicSitemapEntry => ({
   route,
   changeFrequency: "monthly",
