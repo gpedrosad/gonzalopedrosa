@@ -5,8 +5,8 @@
 
 import type { BreadcrumbItem } from "@/lib/schemas";
 
-/** Enlaces transaccionales "Online" → landing orgánica de psicólogo online. */
-export const ORGANIC_ONLINE_TRANSACTIONAL_HREF = "/psicologo-online-chillan";
+/** Enlaces transaccionales "Online" → hub nacional de terapia online. */
+export const ORGANIC_ONLINE_TRANSACTIONAL_HREF = "/terapia-online";
 
 export function slugToBreadcrumbLabel(slug: string): string {
   const withoutSuffix = slug.replace(/-chillan$/, "");

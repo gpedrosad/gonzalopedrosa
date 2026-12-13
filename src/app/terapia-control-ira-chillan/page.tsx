@@ -57,6 +57,7 @@ export default function TerapiaControlIraChillanPage() {
     <>
       <OrganicSeoScripts
         path="/terapia-control-ira-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={terapia_control_ira_chillanFAQs}
         serviceType="Terapia Control de Ira"

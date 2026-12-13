@@ -58,6 +58,7 @@ export default function InformePsicologicoChillanPage() {
     <>
       <OrganicSeoScripts
         path="/informe-psicologico-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={informe_psicologico_chillanFAQs}
         serviceType="Informe Psicologico"

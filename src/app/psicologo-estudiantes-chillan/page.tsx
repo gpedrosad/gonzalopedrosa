@@ -68,6 +68,7 @@ export default function PsicologoEstudiantesChillanPage() {
     <>
       <OrganicSeoScripts
         path="/psicologo-estudiantes-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_estudiantes_chillanFAQs}
         serviceType="Psicología Estudiantes"
