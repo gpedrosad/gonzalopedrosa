@@ -1,15 +1,7 @@
 // src/app/components/Feed.tsx
-"use client";
-
 import React from "react";
 import { AiFillStar } from "react-icons/ai";
 import { MdVerified } from "react-icons/md";
-import {
-  motion,
-  AnimatePresence,
-  useReducedMotion,
-  type Variants,
-} from "framer-motion";
 
 interface Entry {
   id: string;
@@ -19,11 +11,11 @@ interface Entry {
   author: string;
 }
 
-/** Formatea fecha local sencilla */
+/** Formatea fecha fija en es-CL (UTC) para evitar diferencias entre SSR y cliente */
 function formatDate(iso: string) {
   try {
     const d = new Date(iso);
-    return d.toLocaleDateString();
+    return d.toLocaleDateString("es-CL", { timeZone: "UTC" });
   } catch {
     return "";
   }
@@ -153,21 +145,6 @@ const Feed: React.FC = () => {
     );
   };
 
-  // Animación suave (sin condicionar contenido a UA/interacción)
-  const reduceMotion = useReducedMotion();
-  const listVariants: Variants = {
-    hidden: { opacity: 0, y: reduceMotion ? 0 : 24 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { staggerChildren: 0.12, delayChildren: 0.12 },
-    },
-  };
-  const itemVariants: Variants = {
-    hidden: { opacity: 0, y: reduceMotion ? 0 : 18 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.32, ease: "easeOut" as const } },
-  };
-
   return (
     <div className="mx-auto p-4 m-8">
       {/* Encabezado / Resumen neutral */}
@@ -190,28 +167,26 @@ const Feed: React.FC = () => {
       </div>
 
       {/* Lista */}
-      <AnimatePresence initial={false}>
-        <motion.div className="space-y-8" variants={listVariants} initial="hidden" animate="visible">
-          {entries.map((e) => (
-            <motion.div key={e.id} className="border-b border-gray-200 pb-4" variants={itemVariants}>
-              <div className="flex flex-col items-start space-y-1">
-                <span className="font-semibold flex-1 text-lg">{e.author}</span>
-                <div className="flex items-center justify-between w-full">
-                  <div className="flex items-center text-[#FFB703] space-x-1">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <AiFillStar key={i} size={20} className={i < e.score ? "" : "opacity-40"} />
-                    ))}
-                    <span className="text-gray-500 text-sm ml-2">・{formatDate(e.created_at)}</span>
-                  </div>
+      <div className="space-y-8">
+        {entries.map((e) => (
+          <div key={e.id} className="border-b border-gray-200 pb-4">
+            <div className="flex flex-col items-start space-y-1">
+              <span className="font-semibold flex-1 text-lg">{e.author}</span>
+              <div className="flex items-center justify-between w-full">
+                <div className="flex items-center text-[#FFB703] space-x-1">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <AiFillStar key={i} size={20} className={i < e.score ? "" : "opacity-40"} />
+                  ))}
+                  <span className="text-gray-500 text-sm ml-2">・{formatDate(e.created_at)}</span>
                 </div>
               </div>
-              {e.body && (
-                <p className="text-gray-600 mt-2 whitespace-pre-line">{e.body}</p>
-              )}
-            </motion.div>
-          ))}
-        </motion.div>
-      </AnimatePresence>
+            </div>
+            {e.body && (
+              <p className="text-gray-600 mt-2 whitespace-pre-line">{e.body}</p>
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 };

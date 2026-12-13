@@ -77,6 +77,7 @@ export default function ProfilePage() {
       <JsonLd id="breadcrumb" data={breadcrumbSchema as Record<string, unknown>} />
       <JsonLd id="service" data={serviceSchema as Record<string, unknown>} />
       <JsonLd id="faq-schema" data={faqSchema as Record<string, unknown>} />
+      <main>
       <div
         style={{
           maxWidth: 640,
@@ -192,6 +193,7 @@ export default function ProfilePage() {
           ))}
         </div>
       </section>
+      </main>
     </>
   );
 }

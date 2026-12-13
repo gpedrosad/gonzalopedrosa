@@ -2,13 +2,11 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { AiFillStar, AiOutlineStar } from "react-icons/ai";
-import dynamic from "next/dynamic";
+import Feed from "./Feed";
 import SobreMi from "./SobreMi";
 import { CLINICAL_STATS } from "@/lib/site-config";
-
-// Lazy de Feed (performance)
-const Feed = dynamic(() => import("./Feed"), { ssr: false });
 
 /* ────────────────────────────────────────────────────────────────────────────
    Pixel/CAPI helpers
@@ -243,20 +241,6 @@ const Profile: React.FC = () => {
     });
   };
 
-  // Carga perezosa de Feed: tras scroll (por performance)
-  const [showFeed, setShowFeed] = React.useState(false);
-  React.useEffect(() => {
-    if (!interacted) return;
-    const onScroll = () => {
-      if (window.scrollY > 480) {
-        setShowFeed(true);
-        window.removeEventListener("scroll", onScroll);
-      }
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [interacted]);
-
   return (
     <div className="flex flex-col items-center h-full w-full">
       <div className="w-full bg-white rounded-lg shadow-lg p-10 md:p-16">
@@ -362,8 +346,8 @@ const Profile: React.FC = () => {
                   </div>
                 </div>
 
-                <button
-                  type="button"
+                <Link
+                  href="/agendar"
                   onClick={() => handleAgendarClick("inline")}
                   className="flex w-full bg-[#023047] text-white font-semibold py-3 px-4 rounded-lg hover:bg-[#03506f] active:scale-95 transition-all duration-200 justify-center items-center space-x-2"
                   data-cta="agendar-inline"
@@ -383,7 +367,7 @@ const Profile: React.FC = () => {
                     />
                   </svg>
                   <span>Agendar sesión</span>
-                </button>
+                </Link>
               </div>
             </div>
           ))}
@@ -392,8 +376,7 @@ const Profile: React.FC = () => {
 
       <div className="h-24 md:hidden" aria-hidden />
 
-      {/* Feed: carga perezosa tras scroll */}
-      {showFeed && <Feed />}
+      <Feed />
 
       <hr className="w-full border-gray-300 mt-12 mb-8" />
 
@@ -410,8 +393,8 @@ const Profile: React.FC = () => {
                 {formatMoney(primaryService.priceCLP)} {currency}
               </span>
             </div>
-            <button
-              type="button"
+            <Link
+              href="/agendar"
               onClick={() => handleAgendarClick("sticky")}
               className="ml-auto inline-flex items-center justify-center rounded-xl bg-[#023047] text-white px-5 py-3 font-semibold shadow-sm hover:bg-[#03506f] active:scale-95 transition"
               data-cta="agendar-sticky"
@@ -431,7 +414,7 @@ const Profile: React.FC = () => {
                 />
               </svg>
               Agendar sesión
-            </button>
+            </Link>
           </div>
         </div>
       )}

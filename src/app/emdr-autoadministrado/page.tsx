@@ -80,7 +80,7 @@ export default function EmdrAutoadministradoPage() {
       <JsonLd id="breadcrumb" data={breadcrumbSchema as Record<string, unknown>} />
       <JsonLd id="web-application" data={webApplicationSchema as Record<string, unknown>} />
       <JsonLd id="faq-schema" data={faqSchema as Record<string, unknown>} />
-      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4">
+      <main className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4">
         <div className="max-w-4xl mx-auto">
           <Breadcrumb items={breadcrumbItems} />
           <header className="text-center mb-12">
@@ -219,7 +219,7 @@ export default function EmdrAutoadministradoPage() {
             </p>
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

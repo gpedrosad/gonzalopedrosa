@@ -34,7 +34,7 @@ const breadcrumbItems = [
 
 export default function EjercicioEmdrPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white py-8 px-4">
+    <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white py-8 px-4">
       <JsonLd id="breadcrumb" data={getBreadcrumbSchema(breadcrumbItems) as Record<string, unknown>} />
       <div className="max-w-6xl mx-auto">
         <Breadcrumb items={breadcrumbItems} />
@@ -76,6 +76,6 @@ export default function EjercicioEmdrPage() {
           </ol>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
