@@ -147,6 +147,24 @@ export default function AyudaPsicologicaUrgenteChillanPage() {
         </p>
       </section>
 
+      <section style={{ marginBottom: "3rem" }}>
+        <h2 style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "1rem" }}>
+          Preguntas frecuentes
+        </h2>
+        <div style={{ display: "grid", gap: "0.5rem" }}>
+          {ayuda_psicologica_urgente_chillanFAQs.map((faq) => (
+            <details key={faq.question} style={{ padding: "1rem", border: "1px solid #eaeaea", borderRadius: "12px" }}>
+              <summary style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}>
+                {faq.question}
+              </summary>
+              <p style={{ marginTop: "0.75rem", color: "#666", lineHeight: 1.6, fontSize: "0.9375rem" }}>
+                {faq.answer}
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       <section style={{ padding: "2rem", backgroundColor: "#000", borderRadius: "16px", marginBottom: "3rem", textAlign: "center" }}>
         <h2 style={{ fontSize: "1.25rem", fontWeight: 600, marginBottom: "0.75rem", color: "#fff" }}>
           ¿Necesitas hablar?

@@ -163,6 +163,27 @@ export default function EmdrAutoadministradoPage() {
             </p>
           </section>
 
+          <section className="bg-white rounded-2xl shadow-lg p-8 mb-8">
+            <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+              Preguntas frecuentes
+            </h2>
+            <div className="space-y-3">
+              {emdr_autoadministradoFAQs.map((faq) => (
+                <details
+                  key={faq.question}
+                  className="rounded-xl border border-gray-200 p-4"
+                >
+                  <summary className="cursor-pointer font-medium text-gray-900">
+                    {faq.question}
+                  </summary>
+                  <p className="mt-3 text-gray-700 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </section>
+
           <RelatedReading currentPath="/emdr-autoadministrado" />
           <div className="text-center mt-12">
             <Link

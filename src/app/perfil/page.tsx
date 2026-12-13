@@ -142,6 +142,56 @@ export default function ProfilePage() {
         </section>
       </div>
       <Profile />
+      <section
+        style={{
+          maxWidth: 640,
+          margin: "0 auto",
+          padding: "0 1.5rem 3rem",
+          fontFamily:
+            'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+        }}
+      >
+        <h2
+          style={{
+            fontSize: "0.75rem",
+            fontWeight: 600,
+            textTransform: "uppercase",
+            letterSpacing: "0.1em",
+            color: "#999",
+            marginBottom: "1rem",
+          }}
+        >
+          Preguntas frecuentes
+        </h2>
+        <div style={{ display: "grid", gap: "0.5rem" }}>
+          {perfilFAQs.map((faq) => (
+            <details
+              key={faq.question}
+              style={{
+                padding: "1rem",
+                border: "1px solid #eaeaea",
+                borderRadius: "12px",
+              }}
+            >
+              <summary
+                style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}
+              >
+                {faq.question}
+              </summary>
+              <p
+                style={{
+                  marginTop: "0.75rem",
+                  color: "#666",
+                  lineHeight: 1.6,
+                  fontSize: "0.9375rem",
+                }}
+              >
+                {faq.answer}
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
     </>
   );
 }
