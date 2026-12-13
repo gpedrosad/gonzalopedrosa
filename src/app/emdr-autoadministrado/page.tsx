@@ -1,8 +1,13 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/app/components/Breadcrumb';
-import { OrganicSeoScripts } from '@/app/components/OrganicSeoScripts';
-import { getTwitterDescription } from '@/lib/schemas';
+import { JsonLd } from '@/app/components/JsonLd';
+import {
+  SITE_URL,
+  getBreadcrumbSchema,
+  getPageFAQSchema,
+  getTwitterDescription,
+} from '@/lib/schemas';
 import { RelatedReading } from "@/app/components/RelatedReading";
 
 export const metadata: Metadata = {
@@ -47,17 +52,34 @@ const breadcrumbItems = [
   { label: "EMDR Autoadministrado Chillán" },
 ];
 
+const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
+const faqSchema = getPageFAQSchema(emdr_autoadministradoFAQs);
+const webApplicationSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": `${SITE_URL}/emdr-autoadministrado#webapp`,
+  name: "EMDR autoadministrado online",
+  url: `${SITE_URL}/emdr-autoadministrado`,
+  description:
+    "Herramienta educativa de EMDR autoadministrado con estimulación bilateral visual. No reemplaza terapia profesional.",
+  applicationCategory: "HealthApplication",
+  operatingSystem: "Any",
+  inLanguage: "es-CL",
+  isAccessibleForFree: true,
+  provider: { "@id": `${SITE_URL}/#servicio` },
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "CLP",
+  },
+};
+
 export default function EmdrAutoadministradoPage() {
   return (
     <>
-      <OrganicSeoScripts
-        path="/emdr-autoadministrado"
-        breadcrumbItems={breadcrumbItems}
-        faqs={emdr_autoadministradoFAQs}
-        serviceType="EMDR Autoadministrado"
-        serviceDescription="Herramienta educativa de EMDR autoadministrado con estimulación bilateral visual. No reemplaza terapia profesional."
-        areaServed="Chile"
-      />
+      <JsonLd id="breadcrumb" data={breadcrumbSchema as Record<string, unknown>} />
+      <JsonLd id="web-application" data={webApplicationSchema as Record<string, unknown>} />
+      <JsonLd id="faq-schema" data={faqSchema as Record<string, unknown>} />
       <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4">
         <div className="max-w-4xl mx-auto">
           <Breadcrumb items={breadcrumbItems} />

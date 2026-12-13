@@ -13,6 +13,7 @@ import {
 import {
   SITE_URL,
   getBreadcrumbSchema,
+  getServiceSchema,
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
@@ -82,16 +83,13 @@ const terapiaOnlineFAQs = [
 
 const faqSchema = getPageFAQSchema(terapiaOnlineFAQs);
 const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
+const serviceSchema = getServiceSchema({
   serviceType: "Terapia online y psicoterapia online en Chile",
-  url: `${SITE_URL}/terapia-online`,
-  provider: { "@id": `${SITE_URL}/#persona` },
-  areaServed: { "@type": "Country", name: "Chile" },
+  path: "/terapia-online",
+  areaServed: "Chile",
   description:
     "Psicoterapia por videollamada para cualquier región de Chile, con un psicólogo clínico. Sesiones de 50 minutos.",
-};
+});
 
 export default function TerapiaOnlinePage() {
   return (
