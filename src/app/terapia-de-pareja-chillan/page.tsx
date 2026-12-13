@@ -144,7 +144,7 @@ export default function TerapiaParejaChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

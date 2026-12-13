@@ -102,7 +102,7 @@ export default function AgendarPage() {
               borderRadius: "9999px",
               objectFit: "cover",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <h1

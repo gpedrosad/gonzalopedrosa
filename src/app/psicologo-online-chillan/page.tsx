@@ -123,7 +123,7 @@ export default function PsicologoOnlineChillanPage() {
               borderRadius: "9999px",
               objectFit: "cover",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <p

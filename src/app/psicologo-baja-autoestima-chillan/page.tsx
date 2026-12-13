@@ -94,7 +94,7 @@ export default function PsicologoBajaAutoestimaChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

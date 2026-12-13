@@ -140,7 +140,7 @@ export default function HoraPsicologoChillanHoyPage() {
               objectFit: "cover",
               border: "2px solid rgba(255,255,255,0.2)",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <p style={{ fontWeight: 600, color: "#fff" }}>Gonzalo Pedrosa</p>

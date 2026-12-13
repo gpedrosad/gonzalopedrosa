@@ -124,7 +124,7 @@ export function AlcoholismLandingPage({
                 height={64}
             sizes="64px"
                 className="rounded-full border border-stone-200 object-cover"
-              loading="lazy"
+              priority
         />
               <div>
                 <p className="text-base font-semibold text-stone-900">

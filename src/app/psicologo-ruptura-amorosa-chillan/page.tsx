@@ -101,7 +101,7 @@ export default function PsicologoRupturaAmorosaChillanPage() {
           height={56}
             sizes="56px"
           style={{ borderRadius: "9999px", objectFit: "cover" }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

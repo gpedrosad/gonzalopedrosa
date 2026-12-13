@@ -126,7 +126,7 @@ export default function TerapiaOnlinePage() {
               borderRadius: "9999px",
               objectFit: "cover",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <p style={{ fontWeight: 500, color: "#000" }}>Gonzalo Pedrosa</p>

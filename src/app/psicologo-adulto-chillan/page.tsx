@@ -95,7 +95,7 @@ export default function PsicologoAdultoChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p
