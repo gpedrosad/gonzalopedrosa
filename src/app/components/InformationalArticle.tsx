@@ -66,6 +66,8 @@ export function informationalMetadata(cluster: InfoPage["cluster"], slug: string
       description: page.description,
       url: `https://www.gonzalopedrosa.cl${path}`,
       type: "article",
+      locale: "es_CL",
+      siteName: "Gonzalo Pedrosa - Psicólogo",
       images: [OG_IMAGE],
     },
     twitter: {
@@ -113,7 +115,7 @@ export function InformationalArticle({
       <main style={pageStyle}>
         <Breadcrumb items={breadcrumbItems} />
         <div style={{ display: "flex", alignItems: "center", gap: "0.875rem", margin: "1.25rem 0 1.5rem" }}>
-          <OrganicPortrait />
+          <OrganicPortrait priority />
           <div>
             <p style={{ fontWeight: 600, margin: 0 }}>Gonzalo Pedrosa</p>
             <p style={{ margin: 0, color: "#666", fontSize: "0.875rem" }}>

@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Crisis Vital en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo especializado en crisis vitales en Chillán. Acompañamiento en momentos de cambio, pérdida o transiciones difíciles de la vida.",
     url: "https://www.gonzalopedrosa.cl/psicologo-crisis-vital-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Crisis Vital en Chillán",
     description: getTwitterDescription("Psicólogo especializado en crisis vitales en Chillán. Acompañamiento en momentos de cambio, pérdida o transiciones difíciles de la vida."),
+    images: ["/og.png"],
   },
 };
 
@@ -66,7 +68,7 @@ export default function PsicologoCrisisVitalChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={56} height={56} sizes="56px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={56} height={56} sizes="56px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "0.125rem" }}>Chillán, Chile</p>
           <p style={{ fontWeight: 500, color: "#000" }}>Gonzalo Pedrosa</p>

@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Soledad y Aislamiento en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para soledad y aislamiento social en Chillán. Terapia para reconectar contigo mismo y con otros, superando el aislamiento.",
     url: "https://www.gonzalopedrosa.cl/psicologo-soledad-aislamiento-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Soledad y Aislamiento en Chillán",
     description: getTwitterDescription("Psicólogo para soledad y aislamiento social en Chillán. Terapia para reconectar contigo mismo y con otros, superando el aislamiento."),
+    images: ["/og.png"],
   },
 };
 
@@ -66,7 +68,7 @@ export default function PsicologoSoledadAislamientoChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>

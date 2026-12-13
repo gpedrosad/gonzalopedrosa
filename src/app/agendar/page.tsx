@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Agendar hora con psicólogo en Chillán u online",
     description,
     url: `${SITE_URL}/agendar`,
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Agendar hora con psicólogo en Chillán u online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -102,7 +104,7 @@ export default function AgendarPage() {
               borderRadius: "9999px",
               objectFit: "cover",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <h1
@@ -392,6 +394,49 @@ export default function AgendarPage() {
               >
                 {item.label}
               </Link>
+            ))}
+          </div>
+        </section>
+
+        <section style={{ marginBottom: "3rem" }}>
+          <h2
+            style={{
+              fontSize: "0.75rem",
+              fontWeight: 600,
+              textTransform: "uppercase",
+              letterSpacing: "0.1em",
+              color: "#999",
+              marginBottom: "1rem",
+            }}
+          >
+            Preguntas frecuentes
+          </h2>
+          <div style={{ display: "grid", gap: "0.5rem" }}>
+            {agendarFAQs.map((faq) => (
+              <details
+                key={faq.question}
+                style={{
+                  padding: "1rem",
+                  border: "1px solid #eaeaea",
+                  borderRadius: "12px",
+                }}
+              >
+                <summary
+                  style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}
+                >
+                  {faq.question}
+                </summary>
+                <p
+                  style={{
+                    marginTop: "0.75rem",
+                    color: "#666",
+                    lineHeight: 1.6,
+                    fontSize: "0.9375rem",
+                  }}
+                >
+                  {faq.answer}
+                </p>
+              </details>
             ))}
           </div>
         </section>

@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para adultos en Chillán: temas de consulta",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-adulto-chillan",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo para adultos en Chillán: temas de consulta",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -95,7 +97,7 @@ export default function PsicologoAdultoChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

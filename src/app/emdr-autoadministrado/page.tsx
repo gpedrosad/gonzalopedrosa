@@ -1,8 +1,13 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/app/components/Breadcrumb';
-import { OrganicSeoScripts } from '@/app/components/OrganicSeoScripts';
-import { getTwitterDescription } from '@/lib/schemas';
+import { JsonLd } from '@/app/components/JsonLd';
+import {
+  SITE_URL,
+  getBreadcrumbSchema,
+  getPageFAQSchema,
+  getTwitterDescription,
+} from '@/lib/schemas';
 import { RelatedReading } from "@/app/components/RelatedReading";
 
 export const metadata: Metadata = {
@@ -13,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: 'EMDR autoadministrado online | Estimulación bilateral visual',
     description: 'Herramienta de EMDR autoadministrado con estimulación bilateral visual. Ejercicio guiado para procesar emociones de forma segura.',
     url: 'https://www.gonzalopedrosa.cl/emdr-autoadministrado',
@@ -25,6 +31,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       'Ejercicio guiado de estimulación bilateral visual. Complemento educativo; no reemplaza terapia EMDR profesional.'
     ),
+    images: ["/og.png"],
   },
 };
 
@@ -47,18 +54,35 @@ const breadcrumbItems = [
   { label: "EMDR Autoadministrado Chillán" },
 ];
 
+const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
+const faqSchema = getPageFAQSchema(emdr_autoadministradoFAQs);
+const webApplicationSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": `${SITE_URL}/emdr-autoadministrado#webapp`,
+  name: "EMDR autoadministrado online",
+  url: `${SITE_URL}/emdr-autoadministrado`,
+  description:
+    "Herramienta educativa de EMDR autoadministrado con estimulación bilateral visual. No reemplaza terapia profesional.",
+  applicationCategory: "HealthApplication",
+  operatingSystem: "Any",
+  inLanguage: "es-CL",
+  isAccessibleForFree: true,
+  provider: { "@id": `${SITE_URL}/#servicio` },
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "CLP",
+  },
+};
+
 export default function EmdrAutoadministradoPage() {
   return (
     <>
-      <OrganicSeoScripts
-        path="/emdr-autoadministrado"
-        breadcrumbItems={breadcrumbItems}
-        faqs={emdr_autoadministradoFAQs}
-        serviceType="EMDR Autoadministrado"
-        serviceDescription="Herramienta educativa de EMDR autoadministrado con estimulación bilateral visual. No reemplaza terapia profesional."
-        areaServed="Chile"
-      />
-      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4">
+      <JsonLd id="breadcrumb" data={breadcrumbSchema as Record<string, unknown>} />
+      <JsonLd id="web-application" data={webApplicationSchema as Record<string, unknown>} />
+      <JsonLd id="faq-schema" data={faqSchema as Record<string, unknown>} />
+      <main className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4">
         <div className="max-w-4xl mx-auto">
           <Breadcrumb items={breadcrumbItems} />
           <header className="text-center mb-12">
@@ -163,6 +187,27 @@ export default function EmdrAutoadministradoPage() {
             </p>
           </section>
 
+          <section className="bg-white rounded-2xl shadow-lg p-8 mb-8">
+            <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+              Preguntas frecuentes
+            </h2>
+            <div className="space-y-3">
+              {emdr_autoadministradoFAQs.map((faq) => (
+                <details
+                  key={faq.question}
+                  className="rounded-xl border border-gray-200 p-4"
+                >
+                  <summary className="cursor-pointer font-medium text-gray-900">
+                    {faq.question}
+                  </summary>
+                  <p className="mt-3 text-gray-700 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </section>
+
           <RelatedReading currentPath="/emdr-autoadministrado" />
           <div className="text-center mt-12">
             <Link
@@ -176,7 +221,7 @@ export default function EmdrAutoadministradoPage() {
             </p>
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

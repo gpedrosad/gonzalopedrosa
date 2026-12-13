@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Precio consulta psicológica en Chillán: $35.000",
     description,
     url: "https://www.gonzalopedrosa.cl/consulta-psicologica-precio-chillan",
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Precio consulta psicológica en Chillán: $35.000",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -114,7 +116,7 @@ export default function ConsultaPsicologicaPrecioChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>

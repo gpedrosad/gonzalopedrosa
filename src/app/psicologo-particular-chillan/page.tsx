@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Particular en Chillán, Chile | Gonzalo Pedrosa",
     description: "Psicólogo particular en Chillán con atención personalizada. Sin esperas, horarios flexibles y confidencialidad total. Sesiones presenciales y online.",
     url: "https://www.gonzalopedrosa.cl/psicologo-particular-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Particular en Chillán, Chile",
     description: getTwitterDescription("Psicólogo particular en Chillán con atención personalizada. Sin esperas, horarios flexibles y confidencialidad total. Sesiones presenciales y online."),
+    images: ["/og.png"],
   },
 };
 
@@ -97,7 +99,7 @@ export default function PsicologoParticularChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

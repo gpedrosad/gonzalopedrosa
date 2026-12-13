@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Mejor psicólogo Chillán opiniones | Gonzalo Pedrosa",
     description,
     url: "https://www.gonzalopedrosa.cl/mejor-psicologo-chillan-opiniones",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       "Cómo elegir psicólogo en Chillán: formación, TCC y experiencia real. Agenda primera sesión $35.000."
     ),
+    images: ["/og.png"],
   },
 };
 
@@ -74,7 +76,7 @@ export default function MejorPsicologoChillanOpinionesPage() {
     <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
         <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={56} height={56} sizes="56px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={56} height={56} sizes="56px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "0.125rem" }}>Chillán, Chile</p>
           <p style={{ fontWeight: 500, color: "#000" }}>Gonzalo Pedrosa</p>
@@ -189,6 +191,24 @@ export default function MejorPsicologoChillanOpinionesPage() {
             <Link key={i} href={item.href} style={{ color: "#444", fontSize: "0.875rem", textDecoration: "none", padding: "0.5rem 1rem", backgroundColor: "#fafafa", borderRadius: "9999px" }}>
               {item.label}
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section style={{ marginBottom: "3rem" }}>
+        <h2 style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "1rem" }}>
+          Preguntas frecuentes
+        </h2>
+        <div style={{ display: "grid", gap: "0.5rem" }}>
+          {opinionesFAQs.map((faq) => (
+            <details key={faq.question} style={{ padding: "1rem", border: "1px solid #eaeaea", borderRadius: "12px" }}>
+              <summary style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}>
+                {faq.question}
+              </summary>
+              <p style={{ marginTop: "0.75rem", color: "#666", lineHeight: 1.6, fontSize: "0.9375rem" }}>
+                {faq.answer}
+              </p>
+            </details>
           ))}
         </div>
       </section>

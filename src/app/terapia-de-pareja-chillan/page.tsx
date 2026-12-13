@@ -31,6 +31,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia de pareja en Chillán y online | Psicólogo",
     description,
     url: `${SITE_URL}/terapia-de-pareja-chillan`,
@@ -41,6 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terapia de pareja en Chillán y online | Psicólogo",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -144,7 +146,7 @@ export default function TerapiaParejaChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para la ansiedad en Chillán | TCC y online",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-ansiedad-chillan",
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo para la ansiedad en Chillán | TCC y online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -113,7 +115,7 @@ export default function PsicologoAnsiedadChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>

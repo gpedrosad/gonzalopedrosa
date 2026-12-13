@@ -430,12 +430,6 @@ export default function LinksPage() {
   };
 
   return (
-    <>
-      <head>
-        <meta name="robots" content="noindex, nofollow" />
-        <title>Links - Panel de revisión</title>
-      </head>
-
       <main
         style={{
           maxWidth: 900,
@@ -594,6 +588,5 @@ export default function LinksPage() {
           </p>
         </footer>
       </main>
-    </>
   );
 }

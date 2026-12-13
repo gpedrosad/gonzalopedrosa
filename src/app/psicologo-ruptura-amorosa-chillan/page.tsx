@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Ruptura, dependencia y una relación tóxica en Chillán",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-ruptura-amorosa-chillan",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ruptura, dependencia y una relación tóxica en Chillán",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -101,7 +103,7 @@ export default function PsicologoRupturaAmorosaChillanPage() {
           height={56}
             sizes="56px"
           style={{ borderRadius: "9999px", objectFit: "cover" }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

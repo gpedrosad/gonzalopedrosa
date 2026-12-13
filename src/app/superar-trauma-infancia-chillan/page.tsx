@@ -9,14 +9,16 @@ import { waHref } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Superar el trauma de infancia en Chillán | Psicólogo",
   description:
-    "Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente.",
+    "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
   alternates: {
     canonical: "/superar-trauma-infancia-chillan",
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Superar el trauma de infancia en Chillán | Psicólogo",
-    description: "Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente.",
+    description:
+      "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
     url: "https://www.gonzalopedrosa.cl/superar-trauma-infancia-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
@@ -24,7 +26,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Superar el trauma de infancia en Chillán | Psicólogo",
-    description: getTwitterDescription("Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente."),
+    description: getTwitterDescription(
+      "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
+    ),
+    images: ["/og.png"],
   },
 };
 
@@ -66,7 +71,7 @@ export default function SuperarTraumaInfanciaChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>

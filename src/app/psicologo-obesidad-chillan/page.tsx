@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo especialista en obesidad y evaluación bariátrica",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-obesidad-chillan",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo especialista en obesidad y evaluación bariátrica",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -84,7 +86,7 @@ export default function PsicologoObesidadChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>
@@ -156,7 +158,7 @@ export default function PsicologoObesidadChillanPage() {
 
       <section style={{ marginBottom: "3rem" }}>
         <h2 style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "1rem" }}>
-          Cluster relacionado
+          Temas relacionados
         </h2>
         <p style={{ color: "#444", lineHeight: 1.7, marginBottom: "1rem", fontSize: "0.9375rem" }}>
           Si además de peso trabajas atracones, imagen corporal o preparación

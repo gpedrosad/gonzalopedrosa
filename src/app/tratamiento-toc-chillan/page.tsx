@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia ERP para el TOC: qué es y cómo se practica",
     description,
     url: `${SITE_URL}/tratamiento-toc-chillan`,
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terapia ERP para el TOC: qué es y cómo se practica",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -105,7 +107,7 @@ export default function TratamientoTocChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

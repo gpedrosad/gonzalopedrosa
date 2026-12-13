@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para crisis de pánico en Chillán | Pedrosa",
     description: "Psicólogo especializado en crisis de pánico en Chillán, Chile. Tratamiento basado en evidencia para ataques de pánico. Atención presencial y online.",
     url: "https://www.gonzalopedrosa.cl/psicologo-crisis-de-panico-chillan",
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Crisis de Pánico en Chillán, Chile",
     description: getTwitterDescription("Psicólogo especializado en crisis de pánico en Chillán, Chile. Tratamiento basado en evidencia para ataques de pánico. Atención presencial y online."),
+    images: ["/og.png"],
   },
 };
 
@@ -95,7 +97,7 @@ export default function PsicologoCrisisPanicoChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>

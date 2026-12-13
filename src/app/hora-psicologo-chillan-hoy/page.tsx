@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Hora Psicólogo Chillán Hoy | Disponibilidad Inmediata",
     description: "¿Necesitas hora con psicólogo en Chillán hoy? Consulta disponibilidad inmediata. Atención presencial y online. Respuesta rápida por WhatsApp.",
     url: "https://www.gonzalopedrosa.cl/hora-psicologo-chillan-hoy",
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Hora Psicólogo Chillán Hoy | Disponibilidad Inmediata",
     description: getTwitterDescription("¿Necesitas hora con psicólogo en Chillán hoy? Consulta disponibilidad inmediata. Atención presencial y online. Respuesta rápida por WhatsApp."),
+    images: ["/og.png"],
   },
 };
 
@@ -140,7 +142,7 @@ export default function HoraPsicologoChillanHoyPage() {
               objectFit: "cover",
               border: "2px solid rgba(255,255,255,0.2)",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <p style={{ fontWeight: 600, color: "#fff" }}>Gonzalo Pedrosa</p>

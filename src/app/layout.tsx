@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "Psicólogo en Chillán con más de 7 años de experiencia. TCC para ansiedad, depresión y estrés. Sesiones online y presenciales.",
   openGraph: {
     type: "website",
-    url: `${CANONICAL_ORIGIN}/`,
+    url: CANONICAL_ORIGIN,
     title: "Gonzalo Pedrosa | Psicólogo",
     description:
       "Psicólogo con enfoque cognitivo-conductual. Ansiedad, depresión, estrés. Sesiones online y presenciales.",

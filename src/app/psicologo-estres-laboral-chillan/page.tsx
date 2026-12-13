@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Estrés laboral y burnout en Chillán: en qué se diferencian",
     description:
       "El estrés laboral es la carga del día. El burnout es el agotamiento que el descanso ya no repone, con distancia y menos eficacia. El acoso es otro motivo.",
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Estrés laboral y burnout en Chillán: en qué se diferencian",
     description: getTwitterDescription("El estrés laboral es la carga del día. El burnout es el agotamiento que el descanso ya no repone, con distancia y menos eficacia. El acoso es otro motivo."),
+    images: ["/og.png"],
   },
 };
 
@@ -94,7 +96,7 @@ export default function PsicologoEstresLaboralChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

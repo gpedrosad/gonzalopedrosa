@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title,
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-cognitivo-conductual-chillan",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -95,7 +97,7 @@ export default function PsicologoCognitivoConductualChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>

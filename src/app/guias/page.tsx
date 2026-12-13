@@ -56,7 +56,7 @@ const itemList = {
   url,
   inLanguage: "es-CL",
   dateModified: "2026-11-07",
-  isPartOf: `${SITE_URL}/`,
+  isPartOf: { "@id": `${SITE_URL}/#website` },
   mainEntity: {
     "@type": "ItemList",
     itemListElement: guides.map((guide, index) => ({

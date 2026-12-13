@@ -8,14 +8,16 @@ import { getTwitterDescription } from "@/lib/schemas";
 export const metadata: Metadata = {
   title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
   description:
-    "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame.",
+    "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
   alternates: {
     canonical: "/ayuda-psicologica-urgente-chillan",
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
-    description: "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame.",
+    description:
+      "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
     url: "https://www.gonzalopedrosa.cl/ayuda-psicologica-urgente-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
@@ -23,7 +25,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
-    description: getTwitterDescription("Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame."),
+    description: getTwitterDescription(
+      "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
+    ),
+    images: ["/og.png"],
   },
 };
 
@@ -65,7 +70,7 @@ export default function AyudaPsicologicaUrgenteChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>
@@ -145,6 +150,24 @@ export default function AyudaPsicologicaUrgenteChillanPage() {
           cuando pueda. Para emergencias fuera de horario, usa las líneas de
           crisis arriba mencionadas.
         </p>
+      </section>
+
+      <section style={{ marginBottom: "3rem" }}>
+        <h2 style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "1rem" }}>
+          Preguntas frecuentes
+        </h2>
+        <div style={{ display: "grid", gap: "0.5rem" }}>
+          {ayuda_psicologica_urgente_chillanFAQs.map((faq) => (
+            <details key={faq.question} style={{ padding: "1rem", border: "1px solid #eaeaea", borderRadius: "12px" }}>
+              <summary style={{ cursor: "pointer", fontWeight: 500, color: "#000" }}>
+                {faq.question}
+              </summary>
+              <p style={{ marginTop: "0.75rem", color: "#666", lineHeight: 1.6, fontSize: "0.9375rem" }}>
+                {faq.answer}
+              </p>
+            </details>
+          ))}
+        </div>
       </section>
 
       <section style={{ padding: "2rem", backgroundColor: "#000", borderRadius: "16px", marginBottom: "3rem", textAlign: "center" }}>

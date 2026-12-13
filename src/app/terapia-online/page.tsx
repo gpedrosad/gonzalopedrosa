@@ -13,6 +13,7 @@ import {
 import {
   SITE_URL,
   getBreadcrumbSchema,
+  getServiceSchema,
   getPageFAQSchema,
   getTwitterDescription,
 } from "@/lib/schemas";
@@ -26,9 +27,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/terapia-online",
   },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, "max-image-preview": "large" },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia online en Chile: psicólogo online",
     description,
     url: `${SITE_URL}/terapia-online`,
@@ -39,6 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terapia online en Chile: psicólogo online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -82,16 +85,13 @@ const terapiaOnlineFAQs = [
 
 const faqSchema = getPageFAQSchema(terapiaOnlineFAQs);
 const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
+const serviceSchema = getServiceSchema({
   serviceType: "Terapia online y psicoterapia online en Chile",
-  url: `${SITE_URL}/terapia-online`,
-  provider: { "@id": `${SITE_URL}/#persona` },
-  areaServed: { "@type": "Country", name: "Chile" },
+  path: "/terapia-online",
+  areaServed: "Chile",
   description:
     "Psicoterapia por videollamada para cualquier región de Chile, con un psicólogo clínico. Sesiones de 50 minutos.",
-};
+});
 
 export default function TerapiaOnlinePage() {
   return (
@@ -128,7 +128,7 @@ export default function TerapiaOnlinePage() {
               borderRadius: "9999px",
               objectFit: "cover",
             }}
-          loading="lazy"
+          priority
         />
           <div>
             <p style={{ fontWeight: 500, color: "#000" }}>Gonzalo Pedrosa</p>

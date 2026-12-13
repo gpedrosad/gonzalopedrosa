@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para estudiantes en Chillán: estrés académico",
     description: "Psicólogo para estudiantes en Chillán: estrés académico, pruebas, procrastinación y dudas de carrera. Sin un diagnóstico ni un plazo de notas.",
     url: "https://www.gonzalopedrosa.cl/psicologo-estudiantes-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo para estudiantes en Chillán: estrés académico",
     description: getTwitterDescription("Psicólogo para estudiantes en Chillán: estrés académico, pruebas, procrastinación y dudas de carrera. Sin un diagnóstico ni un plazo de notas."),
+    images: ["/og.png"],
   },
 };
 
@@ -68,6 +70,7 @@ export default function PsicologoEstudiantesChillanPage() {
     <>
       <OrganicSeoScripts
         path="/psicologo-estudiantes-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={psicologo_estudiantes_chillanFAQs}
         serviceType="Psicología Estudiantes"
@@ -76,7 +79,7 @@ export default function PsicologoEstudiantesChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>

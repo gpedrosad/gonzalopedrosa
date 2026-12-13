@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: 'Ejercicio EMDR autoadministrado | Estimulación visual',
     description: 'Ejercicio práctico de EMDR con estimulación bilateral visual. Configura velocidad y duración de sets para tu sesión de procesamiento emocional.',
     url: `${SITE_URL}/emdr-autoadministrado/ejercicio`,
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ejercicio EMDR autoadministrado',
     description: getTwitterDescription('Ejercicio práctico de EMDR con estimulación bilateral visual. Configura velocidad y duración de sets para tu sesión de procesamiento emocional.'),
+    images: ["/og.png"],
   },
 };
 
@@ -34,7 +36,7 @@ const breadcrumbItems = [
 
 export default function EjercicioEmdrPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white py-8 px-4">
+    <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white py-8 px-4">
       <JsonLd id="breadcrumb" data={getBreadcrumbSchema(breadcrumbItems) as Record<string, unknown>} />
       <div className="max-w-6xl mx-auto">
         <Breadcrumb items={breadcrumbItems} />
@@ -76,6 +78,6 @@ export default function EjercicioEmdrPage() {
           </ol>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Fobia social en Chillán: qué la separa de la timidez",
     description: "La timidez es un rasgo: puedes seguir siendo introvertido. La fobia social te saca de reuniones, clases o filas. La exposición se acuerda y no tiene un plazo.",
     url: "https://www.gonzalopedrosa.cl/psicologo-fobia-social-chillan",
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fobia social en Chillán: qué la separa de la timidez",
     description: getTwitterDescription("La timidez es un rasgo: puedes seguir siendo introvertido. La fobia social te saca de reuniones, clases o filas. La exposición se acuerda y no tiene un plazo."),
+    images: ["/og.png"],
   },
 };
 
@@ -91,7 +93,7 @@ export default function PsicologoFobiaSocialChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p

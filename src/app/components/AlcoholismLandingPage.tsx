@@ -60,6 +60,7 @@ export function getAlcoholismPageMetadata(
       url: pageUrl,
       type: "website",
       locale: "es_CL",
+      siteName: "Gonzalo Pedrosa - Psicólogo",
       images: [
         {
           url: "/og.png",
@@ -124,7 +125,7 @@ export function AlcoholismLandingPage({
                 height={64}
             sizes="64px"
                 className="rounded-full border border-stone-200 object-cover"
-              loading="lazy"
+              priority
         />
               <div>
                 <p className="text-base font-semibold text-stone-900">

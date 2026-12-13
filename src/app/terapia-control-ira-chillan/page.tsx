@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia Control de Ira en Chillán | Gonzalo Pedrosa",
     description: "Aprende a manejar la rabia y la impulsividad de forma efectiva con terapia profesional.",
     url: "https://www.gonzalopedrosa.cl/terapia-control-ira-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Control de Ira en Chillán",
     description: getTwitterDescription("Maneja la rabia y las reacciones explosivas con terapia."),
+    images: ["/og.png"],
   },
 };
 
@@ -57,6 +59,7 @@ export default function TerapiaControlIraChillanPage() {
     <>
       <OrganicSeoScripts
         path="/terapia-control-ira-chillan"
+        online
         breadcrumbItems={breadcrumbItems}
         faqs={terapia_control_ira_chillanFAQs}
         serviceType="Terapia Control de Ira"
@@ -65,7 +68,7 @@ export default function TerapiaControlIraChillanPage() {
       <main style={{ maxWidth: 640, margin: "0 auto", padding: "4rem 1.5rem", fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}>
       <Breadcrumb items={breadcrumbItems} />
       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} loading="lazy" />
+        <Image src="/yo.png" alt="Retrato de Gonzalo Pedrosa, psicólogo clínico" width={64} height={64} sizes="64px" style={{ borderRadius: "9999px", objectFit: "cover" }} priority />
         <div>
           <p style={{ fontWeight: 600, marginBottom: "0.125rem" }}>Gonzalo Pedrosa</p>
           <p style={{ fontSize: "0.875rem", color: "#666" }}>Psicólogo Clínico · +7 años de experiencia</p>

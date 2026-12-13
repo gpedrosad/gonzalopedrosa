@@ -3,6 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/app/components/JsonLd";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
 import { getArticleSchema, getBreadcrumbSchema, getPageFAQSchema } from "@/lib/schemas";
+import { getContentPublished } from "@/lib/content-published";
 import type { Guide } from "../_content/guides";
 
 const LINK_RE = /\[([^\]]+)\]\((\/[^)\s]+)\)/g;
@@ -59,6 +60,7 @@ const h2Style = {
 
 export function QuestionGuide({ guide }: { guide: Guide }) {
   const parent = guide.crumbParent ?? { label: "Preguntas", href: "/preguntas" };
+  const updated = guide.updated ?? getContentPublished(guide.path);
   const breadcrumbItems = [
     { label: "Inicio", href: "/" },
     { label: parent.label, href: parent.href },
@@ -81,12 +83,7 @@ export function QuestionGuide({ guide }: { guide: Guide }) {
       />
       <JsonLd
         id="faq-schema"
-        data={
-          getPageFAQSchema([{ question: guide.h1, answer: guide.lead }, ...guide.faqs]) as Record<
-            string,
-            unknown
-          >
-        }
+        data={getPageFAQSchema(guide.faqs) as Record<string, unknown>}
       />
       <main style={mainStyle}>
         <Breadcrumb items={breadcrumbItems} />
@@ -109,11 +106,24 @@ export function QuestionGuide({ guide }: { guide: Guide }) {
               fontWeight: 700,
               letterSpacing: "-0.03em",
               lineHeight: 1.15,
-              margin: "0 0 1rem",
+              margin: "0 0 0.75rem",
             }}
           >
             {guide.h1}
           </h1>
+          <p
+            style={{
+              fontSize: "0.95rem",
+              color: "#666",
+              margin: "0 0 1.25rem",
+            }}
+          >
+            Por{" "}
+            <Link href="/perfil" style={{ color: "#111", textDecoration: "underline" }}>
+              Gonzalo Pedrosa
+            </Link>
+            , psicólogo clínico{updated ? ` · Actualizado el ${updated}` : ""}
+          </p>
           <p
             style={{
               fontSize: "1.125rem",

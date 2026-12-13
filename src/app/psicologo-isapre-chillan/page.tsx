@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo con reembolso Isapre en Chillán y online",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-isapre-chillan",
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo con reembolso Isapre en Chillán y online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 
@@ -99,7 +101,7 @@ export default function PsicologoIsapreChillanPage() {
             borderRadius: "9999px",
             objectFit: "cover",
           }}
-        loading="lazy"
+        priority
         />
         <div>
           <p
