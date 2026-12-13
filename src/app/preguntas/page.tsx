@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/app/components/JsonLd";
 import { Breadcrumb } from "@/app/components/Breadcrumb";
-import { getBreadcrumbSchema, getPageFAQSchema } from "@/lib/schemas";
+import { SITE_URL, getBreadcrumbSchema, getPageFAQSchema } from "@/lib/schemas";
 import { toCanonicalUrl } from "@/lib/site-config";
 import { guides } from "./_content/guides";
 import {
@@ -85,9 +85,40 @@ const blurbs: Record<string, string> = {
 
 const extraQuestions = pagesByCluster("preguntas");
 
+const collectionItems = [
+  ...guides.map((guide) => ({
+    name: guide.h1,
+    url: toCanonicalUrl(guide.path),
+  })),
+  ...extraQuestions.map((page) => ({
+    name: page.h1,
+    url: toCanonicalUrl(informationalPath(page)),
+  })),
+];
+
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: title,
+  description,
+  url,
+  inLanguage: "es-CL",
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: collectionItems.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: item.url,
+    })),
+  },
+};
+
 export default function PreguntasIndexPage() {
   return (
     <>
+      <JsonLd id="collection" data={collectionSchema} />
       <JsonLd id="breadcrumb" data={getBreadcrumbSchema(breadcrumbItems) as Record<string, unknown>} />
       <JsonLd id="faq-schema" data={getPageFAQSchema(faqs) as Record<string, unknown>} />
       <main

@@ -316,7 +316,7 @@ export function getArticleSchema(params: {
       name: localBusinessSchema.name,
       url: localBusinessSchema.url,
     },
-    mainEntityOfPage: url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
     isPartOf: { "@id": `${SITE_URL}/#website` },
   };
 }
