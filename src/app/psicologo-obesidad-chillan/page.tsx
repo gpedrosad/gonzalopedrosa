@@ -156,7 +156,7 @@ export default function PsicologoObesidadChillanPage() {
 
       <section style={{ marginBottom: "3rem" }}>
         <h2 style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: "#999", marginBottom: "1rem" }}>
-          Cluster relacionado
+          Temas relacionados
         </h2>
         <p style={{ color: "#444", lineHeight: 1.7, marginBottom: "1rem", fontSize: "0.9375rem" }}>
           Si además de peso trabajas atracones, imagen corporal o preparación

@@ -184,8 +184,8 @@ export default function PreguntasIndexPage() {
         </p>
         <p style={{ fontSize: "1.0625rem", lineHeight: 1.75, color: "#333", margin: "0 0 1rem" }}>
           Hay temas que este índice no cubre, como informes, certificados o el valor de una sesión. Esos
-          contenidos ya viven en otras rutas del sitio. Si tu búsqueda es un nombre de comuna más un problema,
-          entra a la página de ese problema. Si tu búsqueda es una pregunta, empieza por esta lista.
+          contenidos ya viven en otras rutas del sitio. Si buscas atención por un motivo específico,
+          entra a la página de ese servicio. Si tu búsqueda es una pregunta, empieza por esta lista.
         </p>
         <p style={{ fontSize: "1.0625rem", lineHeight: 1.75, color: "#333", margin: "0 0 1rem" }}>
           La lectura también tiene un límite de cuidado. Si hay riesgo para ti o para otra persona, deja la guía
