@@ -9,14 +9,16 @@ import { waHref } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Superar el trauma de infancia en Chillán | Psicólogo",
   description:
-    "Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente.",
+    "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
   alternates: {
     canonical: "/superar-trauma-infancia-chillan",
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Superar el trauma de infancia en Chillán | Psicólogo",
-    description: "Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente.",
+    description:
+      "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
     url: "https://www.gonzalopedrosa.cl/superar-trauma-infancia-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
@@ -24,7 +26,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Superar el trauma de infancia en Chillán | Psicólogo",
-    description: getTwitterDescription("Psicólogo para superar traumas de infancia en Chillán. Terapia para sanar heridas del pasado que afectan tu presente."),
+    description: getTwitterDescription(
+      "Psicólogo clínico para superar traumas de infancia en Chillán. Terapia para procesar heridas del pasado de forma segura y vivir mejor el presente.",
+    ),
+    images: ["/og.png"],
   },
 };
 

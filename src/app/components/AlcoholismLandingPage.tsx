@@ -60,6 +60,7 @@ export function getAlcoholismPageMetadata(
       url: pageUrl,
       type: "website",
       locale: "es_CL",
+      siteName: "Gonzalo Pedrosa - Psicólogo",
       images: [
         {
           url: "/og.png",

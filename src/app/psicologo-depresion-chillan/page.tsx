@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para la depresión en Chillán | TCC y online",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-depresion-chillan",
@@ -33,6 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo para la depresión en Chillán | TCC y online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 

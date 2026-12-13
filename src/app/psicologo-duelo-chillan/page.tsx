@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Duelo en Chillán, Chile | Gonzalo Pedrosa",
     description: "Psicólogo especializado en duelo y pérdidas en Chillán, Chile. Acompañamiento profesional para procesar el dolor. Sesiones presenciales y online.",
     url: "https://www.gonzalopedrosa.cl/psicologo-duelo-chillan",
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Duelo en Chillán, Chile",
     description: getTwitterDescription("Psicólogo especializado en duelo y pérdidas en Chillán, Chile. Acompañamiento profesional para procesar el dolor. Sesiones presenciales y online."),
+    images: ["/og.png"],
   },
 };
 

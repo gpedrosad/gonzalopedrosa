@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: 'Ejercicio EMDR autoadministrado | Estimulación visual',
     description: 'Ejercicio práctico de EMDR con estimulación bilateral visual. Configura velocidad y duración de sets para tu sesión de procesamiento emocional.',
     url: `${SITE_URL}/emdr-autoadministrado/ejercicio`,
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ejercicio EMDR autoadministrado',
     description: getTwitterDescription('Ejercicio práctico de EMDR con estimulación bilateral visual. Configura velocidad y duración de sets para tu sesión de procesamiento emocional.'),
+    images: ["/og.png"],
   },
 };
 

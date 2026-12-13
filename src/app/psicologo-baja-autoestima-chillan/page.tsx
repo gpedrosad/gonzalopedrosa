@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Baja autoestima en Chillán: señales, exigencia e impostor",
     description,
     url: "https://www.gonzalopedrosa.cl/psicologo-baja-autoestima-chillan",
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Baja autoestima en Chillán: señales, exigencia e impostor",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 

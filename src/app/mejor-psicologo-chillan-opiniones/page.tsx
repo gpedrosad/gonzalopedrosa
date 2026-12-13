@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Mejor psicólogo Chillán opiniones | Gonzalo Pedrosa",
     description,
     url: "https://www.gonzalopedrosa.cl/mejor-psicologo-chillan-opiniones",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       "Cómo elegir psicólogo en Chillán: formación, TCC y experiencia real. Agenda primera sesión $35.000."
     ),
+    images: ["/og.png"],
   },
 };
 

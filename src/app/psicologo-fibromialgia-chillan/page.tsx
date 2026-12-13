@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Fibromialgia en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo especializado en fibromialgia en Chillán. Terapia para manejo del dolor crónico, fatiga y aspectos emocionales de la enfermedad.",
     url: "https://www.gonzalopedrosa.cl/psicologo-fibromialgia-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Fibromialgia en Chillán",
     description: getTwitterDescription("Psicólogo especializado en fibromialgia en Chillán. Terapia para manejo del dolor crónico, fatiga y aspectos emocionales de la enfermedad."),
+    images: ["/og.png"],
   },
 };
 

@@ -66,6 +66,8 @@ export function informationalMetadata(cluster: InfoPage["cluster"], slug: string
       description: page.description,
       url: `https://www.gonzalopedrosa.cl${path}`,
       type: "article",
+      locale: "es_CL",
+      siteName: "Gonzalo Pedrosa - Psicólogo",
       images: [OG_IMAGE],
     },
     twitter: {

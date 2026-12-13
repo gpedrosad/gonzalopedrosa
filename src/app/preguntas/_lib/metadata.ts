@@ -31,6 +31,6 @@ export function questionMetadata(guide: Pick<Guide, "path" | "title" | "descript
       description: guide.description,
       images: ["/og.png"],
     },
-    robots: { index: true, follow: true },
+    robots: { index: true, follow: true, "max-image-preview": "large" },
   };
 }

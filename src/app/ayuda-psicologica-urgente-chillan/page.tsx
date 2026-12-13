@@ -8,14 +8,16 @@ import { getTwitterDescription } from "@/lib/schemas";
 export const metadata: Metadata = {
   title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
   description:
-    "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame.",
+    "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
   alternates: {
     canonical: "/ayuda-psicologica-urgente-chillan",
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
-    description: "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame.",
+    description:
+      "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
     url: "https://www.gonzalopedrosa.cl/ayuda-psicologica-urgente-chillan",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Retrato de Gonzalo Pedrosa, psicólogo clínico" }],
@@ -23,7 +25,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ayuda psicológica urgente en Chillán | Gonzalo Pedrosa",
-    description: getTwitterDescription("Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame."),
+    description: getTwitterDescription(
+      "Ayuda psicológica urgente en Chillán. Si estás en crisis emocional y necesitas hablar con un profesional, contáctame. Atención presencial u online.",
+    ),
+    images: ["/og.png"],
   },
 };
 

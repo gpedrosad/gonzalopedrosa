@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Orientación a Padres en Chillán | Psicólogo Gonzalo Pedrosa",
     description: "Orientación psicológica para padres en Chillán. Apoyo profesional para crianza, conducta de hijos, comunicación familiar y desafíos parentales.",
     url: "https://www.gonzalopedrosa.cl/orientacion-padres-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Orientación a Padres en Chillán | Psicólogo Gonzalo Pedrosa",
     description: getTwitterDescription("Orientación psicológica para padres en Chillán. Apoyo profesional para crianza, conducta de hijos, comunicación familiar y desafíos parentales."),
+    images: ["/og.png"],
   },
 };
 

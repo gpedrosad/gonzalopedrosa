@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Hipocondría en Chillán | Gonzalo Pedrosa",
     description: "Tratamiento especializado para ansiedad por la salud. Terapia cognitivo-conductual efectiva para hipocondría.",
     url: "https://www.gonzalopedrosa.cl/psicologo-hipocondria-chillan",
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Hipocondría en Chillán",
     description: getTwitterDescription("Tratamiento efectivo para ansiedad por la salud con TCC."),
+    images: ["/og.png"],
   },
 };
 

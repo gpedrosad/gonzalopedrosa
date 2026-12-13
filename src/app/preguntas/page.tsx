@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     description,
     images: [OG_IMAGE.url],
   },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, "max-image-preview": "large" },
 };
 
 const blurbs: Record<string, string> = {

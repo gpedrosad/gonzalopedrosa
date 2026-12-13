@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Autolesiones en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para autolesiones en Chillán. Tratamiento confidencial y sin juicios para dejar de hacerte daño y encontrar otras formas de alivio.",
     url: "https://www.gonzalopedrosa.cl/psicologo-autolesiones-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Autolesiones en Chillán",
     description: getTwitterDescription("Psicólogo para autolesiones en Chillán. Tratamiento confidencial y sin juicios para dejar de hacerte daño y encontrar otras formas de alivio."),
+    images: ["/og.png"],
   },
 };
 

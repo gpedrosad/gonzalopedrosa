@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Cuándo ir al psicólogo en Chillán | Gonzalo Pedrosa",
     description,
     url: "https://www.gonzalopedrosa.cl/cuando-ir-al-psicologo-chillan",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       "Reconoce si es momento de pedir ayuda psicológica. Chillán y online. Agenda cuando te sientas listo."
     ),
+    images: ["/og.png"],
   },
 };
 

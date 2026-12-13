@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia online vs presencial en Chillán | Gonzalo Pedrosa",
     description,
     url: "https://www.gonzalopedrosa.cl/terapia-online-vs-presencial-chillan",
@@ -39,6 +40,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       "Compara modalidades con criterios claros. Misma calidad clínica; eliges según tu contexto. Chillán y videollamada."
     ),
+    images: ["/og.png"],
   },
 };
 

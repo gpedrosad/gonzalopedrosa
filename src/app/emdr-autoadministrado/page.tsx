@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: 'EMDR autoadministrado online | Estimulación bilateral visual',
     description: 'Herramienta de EMDR autoadministrado con estimulación bilateral visual. Ejercicio guiado para procesar emociones de forma segura.',
     url: 'https://www.gonzalopedrosa.cl/emdr-autoadministrado',
@@ -30,6 +31,7 @@ export const metadata: Metadata = {
     description: getTwitterDescription(
       'Ejercicio guiado de estimulación bilateral visual. Complemento educativo; no reemplaza terapia EMDR profesional.'
     ),
+    images: ["/og.png"],
   },
 };
 

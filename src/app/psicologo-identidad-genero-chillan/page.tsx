@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Identidad de Género en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo afirmativo para identidad de género en Chillán. Acompañamiento profesional y respetuoso en tu proceso de exploración o transición.",
     url: "https://www.gonzalopedrosa.cl/psicologo-identidad-genero-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Identidad de Género en Chillán",
     description: getTwitterDescription("Psicólogo afirmativo para identidad de género en Chillán. Acompañamiento profesional y respetuoso en tu proceso de exploración o transición."),
+    images: ["/og.png"],
   },
 };
 

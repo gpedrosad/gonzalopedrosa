@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Falta de Deseo Sexual en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para problemas de deseo sexual en Chillán. Terapia confidencial para abordar la disminución del deseo y mejorar tu vida íntima.",
     url: "https://www.gonzalopedrosa.cl/psicologo-falta-deseo-sexual-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Falta de Deseo Sexual en Chillán",
     description: getTwitterDescription("Psicólogo para problemas de deseo sexual en Chillán. Terapia confidencial para abordar la disminución del deseo y mejorar tu vida íntima."),
+    images: ["/og.png"],
   },
 };
 

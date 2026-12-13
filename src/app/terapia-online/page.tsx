@@ -27,9 +27,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/terapia-online",
   },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, "max-image-preview": "large" },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Terapia online en Chile: psicólogo online",
     description,
     url: `${SITE_URL}/terapia-online`,
@@ -40,6 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terapia online en Chile: psicólogo online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 

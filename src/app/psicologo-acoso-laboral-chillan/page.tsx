@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Acoso Laboral en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para víctimas de acoso laboral (mobbing) en Chillán. Apoyo psicológico para superar el trauma y recuperar tu bienestar.",
     url: "https://www.gonzalopedrosa.cl/psicologo-acoso-laboral-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Acoso Laboral en Chillán",
     description: getTwitterDescription("Psicólogo para víctimas de acoso laboral (mobbing) en Chillán. Apoyo psicológico para superar el trauma y recuperar tu bienestar."),
+    images: ["/og.png"],
   },
 };
 

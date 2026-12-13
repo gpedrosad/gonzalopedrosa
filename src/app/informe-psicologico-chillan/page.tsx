@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Informe Psicológico en Chillán | Psicólogo Gonzalo Pedrosa",
     description: "Informes psicológicos profesionales en Chillán. Evaluación para cirugías, trámites legales, laborales y otros fines. Entrega rápida.",
     url: "https://www.gonzalopedrosa.cl/informe-psicologico-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Informe Psicológico en Chillán | Psicólogo Gonzalo Pedrosa",
     description: getTwitterDescription("Informes psicológicos profesionales en Chillán. Evaluación para cirugías, trámites legales, laborales y otros fines. Entrega rápida."),
+    images: ["/og.png"],
   },
 };
 

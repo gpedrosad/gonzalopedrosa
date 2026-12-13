@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Tratamiento TLP en Chillán | Psicólogo Gonzalo Pedrosa",
     description: "Tratamiento para Trastorno Límite de Personalidad (TLP) en Chillán. Terapia especializada para regular emociones y mejorar relaciones.",
     url: "https://www.gonzalopedrosa.cl/tratamiento-tlp-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tratamiento TLP en Chillán | Psicólogo Gonzalo Pedrosa",
     description: getTwitterDescription("Tratamiento para Trastorno Límite de Personalidad (TLP) en Chillán. Terapia especializada para regular emociones y mejorar relaciones."),
+    images: ["/og.png"],
   },
 };
 

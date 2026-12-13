@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Soledad y Aislamiento en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para soledad y aislamiento social en Chillán. Terapia para reconectar contigo mismo y con otros, superando el aislamiento.",
     url: "https://www.gonzalopedrosa.cl/psicologo-soledad-aislamiento-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Soledad y Aislamiento en Chillán",
     description: getTwitterDescription("Psicólogo para soledad y aislamiento social en Chillán. Terapia para reconectar contigo mismo y con otros, superando el aislamiento."),
+    images: ["/og.png"],
   },
 };
 

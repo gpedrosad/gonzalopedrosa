@@ -48,7 +48,8 @@ export async function generateMetadata(): Promise<Metadata> {
       canonical: "/perfil",
     },
     openGraph: {
-    locale: "es_CL",
+      locale: "es_CL",
+      siteName: "Gonzalo Pedrosa - Psicólogo",
       title,
       description,
       url: `${SITE_URL}/perfil`,
@@ -59,10 +60,12 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title,
       description: getTwitterDescription(description),
+      images: ["/og.png"],
     },
     robots: {
       index: true,
       follow: true,
+      "max-image-preview": "large",
     },
   };
 }

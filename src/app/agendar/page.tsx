@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Agendar hora con psicólogo en Chillán u online",
     description,
     url: `${SITE_URL}/agendar`,
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Agendar hora con psicólogo en Chillán u online",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 

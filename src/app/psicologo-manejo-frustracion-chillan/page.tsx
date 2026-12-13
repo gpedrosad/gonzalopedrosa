@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Manejo de Frustración en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para manejo de frustración en Chillán. Aprende a tolerar la frustración, regular emociones y responder mejor ante lo que no puedes controlar.",
     url: "https://www.gonzalopedrosa.cl/psicologo-manejo-frustracion-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Manejo de Frustración en Chillán",
     description: getTwitterDescription("Psicólogo para manejo de frustración en Chillán. Aprende a tolerar la frustración, regular emociones y responder mejor ante lo que no puedes controlar"),
+    images: ["/og.png"],
   },
 };
 

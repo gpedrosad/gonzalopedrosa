@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo Sentimiento de Culpa en Chillán | Gonzalo Pedrosa",
     description: "Psicólogo para trabajar sentimientos de culpa en Chillán. Terapia para liberarte de la culpa excesiva y vivir con más paz interior.",
     url: "https://www.gonzalopedrosa.cl/psicologo-sentimiento-culpa-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo Sentimiento de Culpa en Chillán",
     description: getTwitterDescription("Psicólogo para trabajar sentimientos de culpa en Chillán. Terapia para liberarte de la culpa excesiva y vivir con más paz interior."),
+    images: ["/og.png"],
   },
 };
 

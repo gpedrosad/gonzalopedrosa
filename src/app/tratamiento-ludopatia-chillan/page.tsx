@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Tratamiento de la ludopatía online | Psicólogo",
     description,
     url: "https://www.gonzalopedrosa.cl/tratamiento-ludopatia-chillan",
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tratamiento de la ludopatía online | Psicólogo",
     description: getTwitterDescription(description),
+    images: ["/og.png"],
   },
 };
 

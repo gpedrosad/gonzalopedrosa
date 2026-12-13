@@ -150,7 +150,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     title: "Qué es el EMDR en psicología: fases y para qué se usa",
     h1: "Qué es el EMDR",
     description:
-      "Qué es el EMDR: una psicoterapia para recuerdos que siguen activos, con evaluación, preparación y cierre. El movimiento de ojos es una parte, no todo el método.",
+      "Qué es el EMDR: psicoterapia para recuerdos que siguen activos, con evaluación, preparación y cierre. El movimiento de ojos es solo una parte del método.",
     answer:
       "EMDR significa desensibilización y reprocesamiento por movimientos oculares. En psicología es una psicoterapia para recuerdos que siguen disparando miedo, vergüenza o imágenes como si estuvieran pasando ahora. La estimulación bilateral (ojos, sonidos o golpes suaves alternados) es una parte del procedimiento, no la terapia entera.",
     sections: [
@@ -577,7 +577,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     title: "Higiene del sueño: qué es, hábitos y cuándo consultar",
     h1: "Qué es la higiene del sueño",
     description:
-      "La higiene del sueño junta horario, luz y cafeína para asociar la noche con dormir. No trata el insomnio por sí sola. Si llevas semanas sin dormir, no alcanza.",
+      "La higiene del sueño reúne horario, luz y cafeína para asociar la noche con dormir. No trata el insomnio por sí sola si llevas semanas sin dormir.",
     answer:
       "La higiene del sueño es un conjunto de hábitos que facilitan que el cuerpo asocie la noche con dormir: horario parejo, luz de día, cafeína más temprano y cama reservada al sueño. No es un tratamiento del insomnio. Si llevas semanas sin dormir pese a hacerlo bien, los hábitos ya no son toda la respuesta.",
     sections: [
@@ -659,7 +659,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     title: "Emoción y comida: cuando comes por malestar",
     h1: "Cuando comes para calmar una emoción",
     description:
-      "Comer para bajar la angustia es una estrategia, no un defecto. Aprende a distinguir hambre, alivio y culpa sin dietas ni metas de peso. No es un plan alimentario.",
+      "Comer para bajar la angustia es una estrategia, no un defecto. Distingue hambre, alivio y culpa sin dietas ni metas de peso. No es un plan alimentario.",
     answer:
       "Comer para calmarte es una forma de regular una emoción: ansiedad, aburrimiento, rabia o vacío. Funciona un rato porque distrae y porque ciertos alimentos activan una sensación de alivio. El problema no es moral. El problema es cuando esa queda como la única vía y después llega la culpa, que vuelve a pedir alivio.",
     sections: [

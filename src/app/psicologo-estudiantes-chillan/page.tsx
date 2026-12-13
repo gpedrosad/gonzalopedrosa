@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Psicólogo para estudiantes en Chillán: estrés académico",
     description: "Psicólogo para estudiantes en Chillán: estrés académico, pruebas, procrastinación y dudas de carrera. Sin un diagnóstico ni un plazo de notas.",
     url: "https://www.gonzalopedrosa.cl/psicologo-estudiantes-chillan",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Psicólogo para estudiantes en Chillán: estrés académico",
     description: getTwitterDescription("Psicólogo para estudiantes en Chillán: estrés académico, pruebas, procrastinación y dudas de carrera. Sin un diagnóstico ni un plazo de notas."),
+    images: ["/og.png"],
   },
 };
 

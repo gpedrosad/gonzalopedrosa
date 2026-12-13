@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "es_CL",
+    siteName: "Gonzalo Pedrosa - Psicólogo",
     title: "Trastornos alimenticios en Chillán: anorexia y bulimia",
     description: "Anorexia, bulimia, atracón y otras relaciones con la comida en Chillán. Señales de alerta y cuándo sumar nutrición o psiquiatría. No es una dieta.",
     url: "https://www.gonzalopedrosa.cl/psicologo-trastornos-alimenticios-chillan",
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Trastornos alimenticios en Chillán: anorexia y bulimia",
     description: getTwitterDescription("Anorexia, bulimia, atracón y otras relaciones con la comida en Chillán. Señales de alerta y cuándo sumar nutrición o psiquiatría. No es una dieta."),
+    images: ["/og.png"],
   },
 };
 
