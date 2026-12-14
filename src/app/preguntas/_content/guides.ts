@@ -443,7 +443,7 @@ export const guides: Guide[] = [
       "¿Cada cuánto se va al psicólogo? Al inicio suele ser una vez por semana y después se puede espaciar. Qué considerar para decidir el ritmo en tu caso.",
     breadcrumbLabel: "Frecuencia de sesiones",
     h1: "¿Cada cuánto ir al psicólogo?",
-    updated: "2026-11-21",
+    updated: "2026-12-14",
     lead: frequencyLead,
     sections: [
       {
@@ -470,6 +470,34 @@ export const guides: Guide[] = [
           "Revisa el ritmo cada cierto tiempo, con hechos: qué practicaste, qué mejoró y qué sigue igual. La frecuencia es un acuerdo vivo. Se ajusta cuando cambia el problema, no por costumbre ni por culpa.",
         ],
       },
+      {
+        heading: "Cuántas veces se va al psicólogo al mes",
+        paragraphs: [
+          "Llevado al calendario, el mismo proceso puede verse distinto de un mes a otro. Al inicio, cada semana del mes tiene su hora, idealmente el mismo día y a la misma hora para que se vuelva parte de la rutina. Si después se pasa a cada dos semanas, el mes alterna semanas con sesión y semanas para practicar por tu cuenta. Más adelante, una sesión al mes funciona como seguimiento.",
+          "Lo que no se puede adelantar es la cantidad total de sesiones. Depende de lo que traes, de cómo avanza el trabajo y de los cambios de ritmo que se acuerden en el camino, así que una cifra cerrada al partir sería una apuesta. Lo que suele influir en el largo del proceso está explicado en [cuánto dura una terapia psicológica](/preguntas/cuanto-dura-una-terapia-psicologica).",
+        ],
+        bullets: [
+          "Inicio: una sesión en cada semana del mes.",
+          "Cuando el malestar baja y ya usas lo aprendido: una semana con sesión y otra sin cita, para probar lo conversado.",
+          "Crisis corta: más de un encuentro en algunas semanas, por un tramo breve, y luego vuelta al ritmo acordado.",
+          "Seguimiento: una sesión al mes para revisar que el cambio se mantenga.",
+        ],
+      },
+      {
+        heading: "Señales para conversar un cambio de frecuencia",
+        paragraphs: [
+          "La frecuencia no se cambia por tu cuenta, faltando o pidiendo horas sueltas. Se conversa en sesión con quien te atiende, mirando qué pasó en las últimas semanas y qué necesitas ahora. Estas señales sirven como punto de partida para esa conversación.",
+          "Si hay riesgo para tu vida o la de otra persona, eso no espera a la próxima sesión, sea semanal o mensual. Busca ayuda urgente en un servicio de urgencia y avisa a alguien cercano que pueda acompañarte en ese momento.",
+        ],
+        bullets: [
+          "Para pedir sesiones más seguido: el malestar sube y se mantiene varios días, aunque estés haciendo lo acordado.",
+          "Para pedir sesiones más seguido: aparece un hecho nuevo y difícil, como una pérdida, un quiebre o un cambio brusco en el trabajo.",
+          "Para pedir sesiones más seguido: vuelves a evitar lo que ya habías empezado a enfrentar.",
+          "Para espaciar: resuelves situaciones parecidas con lo que practicaste, sin esperar la sesión para decidir qué hacer.",
+          "Para espaciar: tus rutinas de sueño, trabajo y vínculos se mantienen estables desde hace un tiempo.",
+          "Para espaciar: llegas a la sesión más a revisar avances que a ordenar urgencias.",
+        ],
+      },
     ],
     related: [
       { href: "/primera-consulta-psicologo-chillan", label: "Qué ocurre en la primera consulta" },
@@ -477,6 +505,7 @@ export const guides: Guide[] = [
       { href: "/terapia-online", label: "Terapia online" },
       { href: "/preguntas/como-es-una-sesion-de-psicologia-online", label: "Cómo es una sesión de psicología online" },
       { href: "/preguntas/cuanto-dura-una-terapia-psicologica", label: "¿Cuánto dura una terapia psicológica?" },
+      { href: "/preguntas/como-funciona-la-terapia-psicologica-online", label: "Cómo funciona la terapia psicológica online" },
     ],
     faqs: [
       {
@@ -488,6 +517,21 @@ export const guides: Guide[] = [
         question: "¿Qué hago si no puedo todas las semanas?",
         answer:
           "Dilo al partir. Un acuerdo realista, aunque sea un poco más espaciado, funciona mejor que faltar a un plan semanal que no puedes pagar ni en tiempo ni en energía.",
+      },
+      {
+        question: "¿Cada cuánto son las citas con el psicólogo?",
+        answer:
+          "Al comienzo lo más habitual es una cita por semana. Cuando el malestar baja y ya usas lo aprendido, se puede pasar a cada dos semanas, y más adelante a un seguimiento mensual. El ritmo se acuerda con quien te atiende según el problema, el riesgo y tu vida práctica.",
+      },
+      {
+        question: "¿Cuántas veces se va al psicólogo?",
+        answer:
+          "No hay un número fijo de sesiones que se pueda anunciar al partir. Depende de lo que traes, de cómo avanza el trabajo y de los ajustes de frecuencia que se hagan en el camino. Lo que sí se puede hacer es revisar cada cierto tiempo qué cambió y qué falta.",
+      },
+      {
+        question: "¿La terapia online cambia la frecuencia?",
+        answer:
+          "En general no: el ritmo se decide con los mismos criterios, mirando el problema, el riesgo y tu agenda. Lo que cambia es la logística, porque no hay traslado y necesitas un lugar privado y una conexión estable. A veces eso facilita sostener un horario semanal que de otro modo costaría cumplir.",
       },
     ],
   },

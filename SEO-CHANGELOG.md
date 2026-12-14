@@ -2,6 +2,25 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-14 — Contenido nuevo: profundización de la pregunta sobre frecuencia de sesiones
+
+### `/preguntas/cada-cuanto-ir-al-psicologo`
+- Contexto (28 d hasta 2026-12-12): 93 impresiones, 1 clic, posición media 10,0, impresiones creciendo x2,3.
+- Queries reales (90 d) que motivan la ampliación:
+  - «cada cuanto ir al psicologo»: 23 impr, pos 21,3
+  - «cada cuanto son las citas con el psicologo»: 3 impr, pos 12,0
+  - «cada cuánto se va al psicólogo»: 3 impr, pos 16,7
+  - «cuando ir al psicologo»: 2 impr, pos 23,0
+  - «cuantas veces se va al psicologo»: 2 impr, pos 9,0
+  - «cada cuanto es recomendable ir al psicologo»: 1 impr, pos 11,0
+- `updated` pasa de 2026-11-21 a 2026-12-14. Sin cambios en slug, path, title, description, breadcrumbLabel, h1, lead ni textos existentes.
+- Nueva sección «Cuántas veces se va al psicólogo al mes»: traduce el ritmo que ya describe la página (semanal al inicio, cada dos semanas después, más seguido en una crisis corta, mensual como seguimiento) a cómo se ve en un mes, con bullets. Aclara que la cantidad total de sesiones no se puede adelantar y enlaza a `/preguntas/cuanto-dura-una-terapia-psicologica` (un solo enlace dentro de la sección). Apunta a «cuantas veces se va al psicologo» y «cada cuánto se va al psicólogo».
+- Nueva sección «Señales para conversar un cambio de frecuencia»: bullets con señales para pedir sesiones más seguido o para espaciar, acuerdo con quien te atiende y aviso de que el riesgo para la vida propia o ajena no espera a la próxima sesión (ayuda urgente, sin números).
+- 3 FAQs nuevas: «¿Cada cuánto son las citas con el psicólogo?» (query real, 3 impr, pos 12,0), «¿Cuántas veces se va al psicólogo?» (2 impr, pos 9,0) y «¿La terapia online cambia la frecuencia?».
+- Related nuevo (informativo): `/preguntas/como-funciona-la-terapia-psicologica-online`. Sin páginas nuevas de Chillán ni copy comercial.
+
+Medir: 2026-12-28 (14 d) y 2027-01-11 (28 d)
+
 ## 2026-12-06 — Contenido nuevo: bloque de definición de EMDR en la ficha del ejercicio autoadministrado (sin página nueva)
 
 ### Tarea 1 — Nueva página: SKIP
