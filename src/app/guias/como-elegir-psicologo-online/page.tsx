@@ -39,9 +39,19 @@ export default function GuiaComoElegirPsicologoOnlinePage() {
           answer:
             "Sí. La primera conversación también sirve para ver si hay sintonía, y si no la hay, buscar otro profesional es una decisión legítima. Puedes decirlo de forma simple y pedir un cierre ordenado del proceso. Cambiar no significa que la terapia haya fallado.",
         },
+        {
+          question: "¿De qué depende el valor de un psicólogo online?",
+          answer:
+            "Depende principalmente de cuánto dura la sesión, de la formación y experiencia del profesional en tu motivo de consulta, de la frecuencia con que se reúnen y de si emite boleta que puedas usar para pedir reembolso a tu plan de salud. Por eso comparar solo el valor por sesión dice poco. Antes de la primera hora, pregunta el valor y la política de cancelación.",
+        },
+        {
+          question: "¿Es segura una sesión de psicoterapia online?",
+          answer:
+            "Puede serlo, pero la seguridad depende de varias partes: la plataforma que se usa, cómo el profesional maneja la información y las condiciones en que tú te conectas. Si quieres revisar esos puntos en detalle, la guía sobre si la terapia online es segura los aborda por separado.",
+        },
       ]}
-      updatedIso="2026-10-31"
-      updatedLabel="31 de octubre de 2026"
+      updatedIso="2026-12-16"
+      updatedLabel="16 de diciembre de 2026"
       relatedSite={[
         {
           href: "/terapia-online",
@@ -245,6 +255,104 @@ export default function GuiaComoElegirPsicologoOnlinePage() {
         hacerte detenerte y buscar otra alternativa. Un profesional puede ser
         directo, incluso incómodo, y eso no es una alerta: la alerta es la falta
         de transparencia.
+      </p>
+
+      <h2>De qué depende el valor de una sesión online</h2>
+      <p>
+        El valor de una sesión con un psicólogo online varía bastante entre
+        profesionales, y comparar solo el número que aparece en un sitio dice
+        poco. Hay algunos factores que explican esas diferencias y que conviene
+        mirar en conjunto, no por separado.
+      </p>
+      <ul>
+        <li>
+          Duración de la sesión: no todas las horas duran lo mismo, y a veces la
+          primera entrevista tiene una extensión distinta a la de las
+          siguientes. Comparar valores sin saber cuánto dura cada sesión lleva a
+          conclusiones equivocadas.
+        </li>
+        <li>
+          Formación y experiencia en tu motivo de consulta: alguien con
+          formación específica en lo que te trae puede tener un valor distinto
+          al de alguien con una práctica más general. Lo importante es que esa
+          experiencia sea pertinente para lo que te pasa, no que la lista de
+          cursos sea larga.
+        </li>
+        <li>
+          Frecuencia: lo que gastas en un proceso depende de cuántas sesiones
+          tienes al mes, no solo del valor de una. Un proceso semanal y uno
+          quincenal, con el mismo valor por sesión, significan gastos muy
+          distintos.
+        </li>
+        <li>
+          Boleta para reembolso: si el profesional emite boleta, según tu plan
+          de salud podrías recuperar una parte de lo pagado, y eso cambia lo que
+          finalmente sale de tu bolsillo. Cómo se hace ese trámite está en la
+          guía sobre{" "}
+          <Link href="/preguntas/reembolso-isapre-terapia-online">
+            reembolso de terapia online con tu plan de salud
+          </Link>
+          .
+        </li>
+      </ul>
+      <p>
+        Un valor más alto no garantiza un mejor proceso, y uno más bajo no
+        significa necesariamente menos seriedad. Lo práctico es preguntar el
+        valor por sesión y la política de cancelación antes de la primera hora:
+        con cuánta anticipación hay que avisar si necesitas mover una sesión y
+        qué pasa si faltas sin aviso. Tener eso claro desde el inicio te permite
+        comparar alternativas con la misma información y evita malentendidos
+        más adelante.
+      </p>
+
+      <h2>Qué pasa cuando pides hora con un psicólogo online</h2>
+      <p>
+        Pedir hora suele ser más simple de lo que parece, aunque cada
+        profesional o plataforma lo organiza a su manera. En general, el
+        proceso pasa por etapas parecidas, y saber cuáles son ayuda a llegar a
+        la primera sesión con menos incertidumbre.
+      </p>
+      <p>
+        Todo parte con un primer contacto: escribes por el formulario, el
+        correo o el sistema de reservas que indique el profesional. No
+        necesitas contar toda tu historia en ese mensaje; basta con explicar en
+        pocas líneas qué te trae y qué disponibilidad horaria tienes.
+      </p>
+      <p>
+        Antes de confirmar, es común que te hagan algunas preguntas previas: tu
+        edad, si has estado en terapia antes o el motivo general de consulta.
+        Eso sirve para saber si el profesional trabaja con ese tipo de
+        consulta —hay quienes atienden solo a adultos, por ejemplo— y, si no
+        es así, para orientarte hacia otra alternativa. Es también el momento
+        para que tú hagas tus propias preguntas.
+      </p>
+      <p>
+        Luego viene el acuerdo de horario. Lo ideal es que el día y la hora
+        queden confirmados por escrito, junto con la forma de pago y lo que
+        ocurre si necesitas cambiar la sesión. Si vives fuera de Chile o en
+        otra zona horaria, confirma a qué hora queda la cita para ti.
+      </p>
+      <p>
+        Antes de la sesión normalmente recibes el enlace o las instrucciones
+        para entrar a la plataforma de videollamada. Conviene abrirlo con algo
+        de anticipación para revisar que la cámara, el micrófono y el audio
+        funcionen, y no descubrir un problema técnico cuando la hora ya empezó.
+        El día de la sesión, lo que queda de tu lado es tener listo un lugar
+        privado y una conexión estable, en las condiciones descritas más
+        arriba.
+      </p>
+      <p>
+        Si quieres una visión general del formato antes de dar el primer paso,
+        revisa{" "}
+        <Link href="/preguntas/como-funciona-la-terapia-psicologica-online">
+          cómo funciona la terapia psicológica online
+        </Link>
+        . Y si lo que te preocupa es la protección de tus datos y de la
+        videollamada, la guía sobre si{" "}
+        <Link href="/guias/terapia-online-es-segura">
+          la terapia online es segura
+        </Link>{" "}
+        profundiza en ese tema.
       </p>
 
       <h2>Cuándo el formato online no es el adecuado</h2>
