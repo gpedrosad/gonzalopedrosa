@@ -2,6 +2,22 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-16 — Contenido nuevo: boost de /guias/como-elegir-psicologo-online (valor y proceso de pedir hora)
+
+### `/guias/como-elegir-psicologo-online`
+- Sin página nueva hoy; solo expansión de contenido. No se tocaron title, h1, description, path ni breadcrumbLabel.
+- `updatedIso` → `2026-12-16`, `updatedLabel` → "16 de diciembre de 2026".
+- Nueva sección h2 **«De qué depende el valor de una sesión online»** (antes de la última sección): factores generales (duración de la sesión, formación y experiencia en el motivo de consulta, frecuencia, boleta para reembolso), sin cifras ni montos. Recomendación neutra de preguntar el valor y la política de cancelación antes de la primera hora. Enlace a `/preguntas/reembolso-isapre-terapia-online`. Apunta a: «valor psicologo online» (10 impr, pos 14,1) y «psicologo online precio» (6 impr, pos 14,7).
+- Nueva sección h2 **«Qué pasa cuando pides hora con un psicólogo online»**: proceso genérico (primer contacto, preguntas previas, acuerdo de horario, plataforma de videollamada, lugar privado y conexión), sin CTA ni enlaces a agendar. Enlaces a `/preguntas/como-funciona-la-terapia-psicologica-online` y `/guias/terapia-online-es-segura`. Apunta a: «agendar psicologo online» (11 impr, pos 13,9), «hora psicologo online» (8 impr, pos 10,4) y «psicologo adultos online» (3 impr, pos 9,3).
+- 2 FAQs nuevas al final: «¿De qué depende el valor de un psicólogo online?» y «¿Es segura una sesión de psicoterapia online?» (breve, remite a la guía de seguridad). Esta última apunta a «sesión de psicoterapia online segura» (4 impr, pos 11,8).
+- Contexto de la página (28 d): 143 impr, 0 clics, pos 18,9. Query principal: «psicologo online» (40 impr, pos 19,9) y «psicólogo online» (14 impr, pos 13,4).
+
+Medir: 2026-12-30 (14 d) y 2027-01-13 (28 d)
+
+## 2026-12-15 — (corrida CTR día por medio, copiado de ctr-tracking) Revisión: sin cambios
+
+- Sin medición pendiente hoy. Todo el sitio congelado para CTR hasta 20/12 (auditoría Neon gonzalopedrosa#46, 13/12); /preguntas/cada-cuanto-ir-al-psicologo hasta 21/12 (contenido 12-14). Sin modelo ni PR.
+
 ## 2026-12-14 — Contenido nuevo: profundización de la pregunta sobre frecuencia de sesiones
 
 ### `/preguntas/cada-cuanto-ir-al-psicologo`
