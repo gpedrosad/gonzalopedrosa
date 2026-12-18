@@ -2,6 +2,19 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-18 — Contenido nuevo: profundización de /preguntas/pareja-con-adiccion-al-juego
+
+### `/preguntas/pareja-con-adiccion-al-juego`
+- Datos de partida: 28 d → 151 impresiones, 2 clics, posición media 7,5 (impresiones x1,96); 90 d → 322 impresiones, 6 clics, posición 7,5. Casi todas las impresiones vienen de queries anonimizadas.
+- Queries visibles (28 d y 90 d): «mi marido es ludopata que hago» (1 impr, pos 27), «para mi esposo» (1 impr, pos 7), «explícame más sobre esto» (1 impr, pos 2). La intención dominante es la de la pareja que pregunta qué hacer.
+- `updated` pasa a "2026-12-18".
+- Nueva sección «Si tu marido o esposa no reconoce el problema con el juego»: negación y minimización, hablar con hechos y no con etiquetas, anotar lo ocurrido para uno mismo, posponer la conversación en el peor momento, límites sobre la plata que no dependen de que el otro reconozca nada, y apoyo propio frente a la duda que genera la negación. Enlace interno a /guias/familiar-con-ludopatia.
+- Nueva sección «Cómo hablar con tu pareja de su adicción al juego sin que termine en pelea»: elegir el momento, frases en primera persona sobre hechos (con bullets de ejemplo), pedir sin exigir una evaluación, ofrecer compañía y cortar a tiempo. Enlace interno a /preguntas/como-poner-un-limite.
+- 3 FAQs nuevas (alimentan el FAQPage automático): «Mi marido es ludópata, ¿qué hago?», «¿Qué hago si mi pareja no reconoce que tiene un problema con el juego?» y «¿Y si mi pareja promete que no va a volver a apostar?».
+- Sin cambios en title, description, h1, lead, related ni en el texto existente. No se agregaron cifras, fuentes ni enlaces locales de Chillán en el texto nuevo.
+
+Medir: 2027-01-01 (14 d) y 2027-01-15 (28 d)
+
 ## 2026-12-16 — Contenido nuevo: boost de /guias/como-elegir-psicologo-online (valor y proceso de pedir hora)
 
 ### `/guias/como-elegir-psicologo-online`

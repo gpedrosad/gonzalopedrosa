@@ -388,7 +388,7 @@ export const guides: Guide[] = [
     breadcrumbLabel: "Pareja y juego",
     h1: "¿Qué hacer si tu pareja tiene adicción al juego?",
     lead: partnerLead,
-    updated: "2026-11-23",
+    updated: "2026-12-18",
     sections: [
       {
         heading: "Qué puedes hacer esta semana",
@@ -414,6 +414,30 @@ export const guides: Guide[] = [
           "Mira hechos de varias semanas: menos acceso a la plata del juego, una evaluación hecha, menos mentiras nuevas. Tú puedes cuidar tu lado. El cambio del juego lo tiene que hacer quien apuesta.",
         ],
       },
+      {
+        heading: "Si tu marido o esposa no reconoce el problema con el juego",
+        paragraphs: [
+          "Negar o achicar lo que pasa es una reacción común frente al juego: «no fue tanto», «lo recupero el otro mes», «todos apuestan un poco». No necesitas que tu pareja acepte la palabra ludopatía para actuar. Discutir la etiqueta suele terminar en un empate sin salida. Los hechos se discuten menos: un cargo con fecha, un monto que falta, una cuenta que no cuadra.",
+          "Anotar para ti lo que va pasando ayuda a no perder el hilo cuando te dicen que exageras. No es para armar un expediente ni para tirarlo en la cara. Es para que tu memoria no dependa de la versión del otro.",
+          "Si la conversación se calienta justo después de una pérdida, con copete de por medio o a medianoche frente a la cuenta del banco, posponerla no es rendirse. Una frase como «esto lo quiero hablar mañana con calma» corta la escalada y deja la puerta abierta.",
+          "Los límites sobre la plata no dependen de que tu pareja reconozca nada, porque hablan de lo que tú haces: no prestar, no ser aval, separar el dinero de los gastos de la casa, no inventar excusas ante terceros por las deudas. Cuando la otra persona niega, es fácil empezar a dudar de lo que viste. Hablarlo con alguien fuera de la relación te ayuda a sostener tu lectura de los hechos. La guía para [ayudar a un familiar con adicción al juego](/guias/familiar-con-ludopatia) amplía este lado de la familia.",
+        ],
+      },
+      {
+        heading: "Cómo hablar con tu pareja de su adicción al juego sin que termine en pelea",
+        paragraphs: [
+          "Busca un rato en que los dos estén tranquilos, con tiempo y en privado, sin niños escuchando y sin hacerlo por mensaje en medio de otra discusión. Una conversación corta y clara suele avanzar más que una larga en la que sale todo lo acumulado de años.",
+          "Habla desde ti y sobre hechos puntuales. «Tú siempre mientes» o «eres un irresponsable» invitan a defenderse. «Yo vi», «yo siento» y «yo necesito» describen lo que te pasa sin atacar a la persona. Uno o dos hechos bastan para esa conversación.",
+          "Pide, no exijas, una evaluación con alguien que trabaje adicciones. Un pedido concreto deja a la otra persona un paso posible. Si la respuesta es no, evita subir el tono en ese momento: puedes decir qué vas a hacer tú con la plata y volver a plantearlo otro día. Si te cuesta separar un pedido de un ultimátum, revisa [cómo poner un límite](/preguntas/como-poner-un-limite).",
+          "Ofrecer compañía baja la vergüenza: ayudar a buscar quién atiende, ir juntos a la primera hora o esperar afuera. Acompañar no es tomar el tratamiento por tu pareja. Si igual se empieza a armar la pelea, cortar a tiempo con un «lo seguimos otro día» también es parte de hablar bien.",
+        ],
+        bullets: [
+          "«El martes vi un cargo de una casa de apuestas que no conocía y me asusté.»",
+          "«Me preocupa que este mes tuvimos que pedir plata para el arriendo.»",
+          "«Necesito que lo veas con alguien que sepa de adicciones.»",
+          "«Si quieres, te acompaño a la primera hora.»",
+        ],
+      },
     ],
     related: [
       { href: "/tratamiento-ludopatia-chillan", label: "Tratamiento de ludopatía en Chillán" },
@@ -432,6 +456,21 @@ export const guides: Guide[] = [
         question: "¿Puedo obligar a mi pareja a tratarse?",
         answer:
           "Puedes poner condiciones sobre la plata y sobre lo que puedes sostener. No puedes asistir por la otra persona ni hacer que una terapia funcione si esa persona no habla. Tu propio apoyo sigue disponible igual.",
+      },
+      {
+        question: "Mi marido es ludópata, ¿qué hago?",
+        answer:
+          "Primero protege la plata: revisa cuentas y deudas, no prestes ni seas aval. Después habla en un momento tranquilo, con hechos concretos, y pídele una evaluación con alguien que trabaje adicciones, ofreciendo acompañarlo. En paralelo busca apoyo para ti. Si hay amenazas de hacerse daño o violencia, eso va antes que cualquier conversación sobre el juego.",
+      },
+      {
+        question: "¿Qué hago si mi pareja no reconoce que tiene un problema con el juego?",
+        answer:
+          "No necesitas que acepte la palabra para actuar. Habla de hechos y no de etiquetas, evita discutir en el peor momento y pon límites sobre lo que tú haces con la plata. Busca apoyo propio y vuelve a pedir la evaluación otro día, con calma.",
+      },
+      {
+        question: "¿Y si mi pareja promete que no va a volver a apostar?",
+        answer:
+          "La promesa puede ser sincera y aun así no alcanzar por sí sola. Puedes recibirla sin pelear y mantener igual tus límites sobre la plata. Lo que da más información son los hechos sostenidos en el tiempo, como una evaluación hecha y menos movimientos sin explicar.",
       },
     ],
   },
