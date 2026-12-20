@@ -797,7 +797,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
   {
     cluster: "guias",
     slug: "familiar-con-problema-de-alcohol",
-    updated: "2026-12-03",
+    updated: "2026-12-20",
     navLabel: "Familiar con problema de alcohol",
     title: "Cómo ayudar a un familiar con problema de alcohol",
     h1: "Qué hacer si un familiar tiene un problema con el alcohol",
@@ -846,6 +846,29 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
           "Cortar el alcohol de golpe puede ser peligroso si el consumo es alto. Temblores marcados, sudoración intensa, confusión o un antecedente de convulsiones al dejar de beber piden evaluación médica, no una promesa de aguantar en la casa. Si hay ideas de hacerse daño, la llamada es al *4141.",
         ],
       },
+      {
+        heading: "Cuando el consumo de alcohol va junto con depresión",
+        paragraphs: [
+          "Es común que alguien que bebe de más también ande con el ánimo por el suelo, y que ambas cosas se alimenten entre sí. El trago alivia por un rato la angustia o el vacío. Después empeora el sueño, deja culpa por lo que se dijo o se hizo, y al día siguiente el desánimo pesa más. Ese malestar invita a tomar de nuevo, y el ciclo se cierra solo.",
+          "Desde afuera conviene mirar lo que se mantiene incluso en los días sin alcohol: tristeza que no se va, pérdida de interés por lo que antes le gustaba, cansancio constante, aislamiento o frases como que nada vale la pena. Puedes revisar una lista más completa en [señales de depresión](/preguntas/senales-de-depresion). No te toca resolver qué vino primero. Anotar lo que ves sirve para contarlo bien en una evaluación.",
+          "Por eso importa una evaluación profesional integral, que mire el consumo y el ánimo al mismo tiempo. Atender solo el trago puede dejar la tristeza sin cuidado, y atender solo la tristeza mientras el alcohol sigue desordenando el sueño suele avanzar poco. Al proponerla, puedes nombrar las dos cosas sin etiquetas: te veo tomando más y también te veo apagado.",
+          "Si la persona habla de morir, de desaparecer o de hacerse daño, la conversación sobre el alcohol pasa a segundo plano. Pregúntale directamente cómo está, no la dejes sola si el riesgo se ve cercano y llama al *4141. En una urgencia, el número es el 131. Los pasos para ese momento están en [qué hacer si un cercano habla de hacerse daño](/guias/si-un-cercano-habla-de-hacerse-dano).",
+        ],
+      },
+      {
+        heading: "Pasos concretos para ayudar sin desgastarte",
+        paragraphs: [
+          "Ayudar a una persona alcohólica no consiste en convencerla en una sola conversación ni en hacerte cargo de su consumo. Sirve más una secuencia corta que puedas sostener durante semanas, aunque la primera respuesta sea un no.",
+          "Los límites sobre la plata y la convivencia funcionan mejor si los decides antes, los dices una vez y con calma, y después los cumples. Para darles forma, revisa [cómo poner un límite](/preguntas/como-poner-un-limite). Si notas que vives en alerta, con rabia o culpa que no bajan, la guía de [regulación emocional](/guias/regulacion-emocional) ofrece recursos para bajar la activación sin depender de cómo amaneció la otra persona.",
+        ],
+        bullets: [
+          "Primero, elige un momento en que esté sobrio y tú tengas algo de calma, lejos de una pelea reciente.",
+          "Segundo, habla desde dos o tres hechos recientes y de cómo te afectaron, sin repasar años de historia.",
+          "Tercero, ofrece acompañarlo a una evaluación con una propuesta concreta, y acepta que la decisión es suya.",
+          "Cuarto, define qué no vas a financiar ni a cubrir en la casa, y sostenlo aunque haya reclamos.",
+          "Quinto, protege tu sueño, tus espacios y tus propios apoyos. Ayudar desde el agotamiento dura poco.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -862,6 +885,16 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
         question: "¿Y si no quiere hablar?",
         answer:
           "Puedes mantener el límite con la plata y con lo que estás dispuesto a cubrir. También puedes buscar orientación para ti. Forzar una sesión no reemplaza esa decisión.",
+      },
+      {
+        question: "¿Cómo ayudar a una persona alcohólica?",
+        answer:
+          "Elige un momento en que esté sobria, háblale de hechos concretos y de cómo te afectan, y ofrécele acompañarla a una evaluación sin forzarla. Al mismo tiempo, define límites claros con la plata y la convivencia, y cúmplelos. Cuida también tu sueño y tus apoyos: no puedes controlar su consumo, pero sí lo que tú sostienes.",
+      },
+      {
+        question: "¿Cómo ayudar a un familiar con problema de alcohol que además está deprimido?",
+        answer:
+          "El alcohol y el ánimo bajo suelen retroalimentarse: el trago alivia por un rato, pero empeora el sueño, la culpa y el desánimo. Propón una evaluación profesional integral que mire ambas cosas juntas, no solo una. Si habla de hacerse daño o de no querer seguir, la seguridad va primero: no lo dejes solo y llama al *4141.",
       },
     ],
     related: [

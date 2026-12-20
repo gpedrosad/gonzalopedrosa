@@ -2,6 +2,21 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-20 — Contenido nuevo: alcohol + depresión y pasos concretos en guía de familiar con problema de alcohol
+
+### `/guias/familiar-con-problema-de-alcohol`
+- Contexto GSC: 28d 67 impresiones, 0 clics, posición 11,5 (90d 115 impresiones, 0 clics, posición 9,6). Crecimiento de impresiones x3,09.
+- Queries reales detectadas:
+  - "como ayudar a un alcoholico depresivo" — 2 impresiones, posición 83,5.
+  - "cómo ayudar a una persona alcohólica" — 1 impresión, posición 73.
+- Cambios:
+  - Nueva sección "Cuando el consumo de alcohol va junto con depresión": cómo se retroalimentan el trago y el ánimo bajo (sueño, culpa, desánimo), qué señales observar (enlace a `/preguntas/senales-de-depresion`), por qué conviene una evaluación profesional integral y qué hacer si aparecen ideas de hacerse daño (enlace a `/guias/si-un-cercano-habla-de-hacerse-dano`, *4141 y 131 ya presentes en `safety`).
+  - Nueva sección "Pasos concretos para ayudar sin desgastarte": cinco pasos ordenados para el familiar (momento en sobrio, hechos concretos, ofrecer evaluación sin forzar, límites con plata y convivencia, cuidado propio), con enlaces a `/preguntas/como-poner-un-limite` y `/guias/regulacion-emocional`.
+  - 2 FAQs nuevas: "¿Cómo ayudar a una persona alcohólica?" y "¿Cómo ayudar a un familiar con problema de alcohol que además está deprimido?".
+  - `updated` → 2026-12-20. Sin cambios en title, h1, description, answer, related, product, safety ni sources.
+- Sin cifras, estadísticas ni fuentes nuevas. Sin enlaces a `/agendar` ni a páginas locales.
+- Medir: 2027-01-03 (14 d) y 2027-01-17 (28 d)
+
 ## 2026-12-18 — Contenido nuevo: profundización de /preguntas/pareja-con-adiccion-al-juego
 
 ### `/preguntas/pareja-con-adiccion-al-juego`
