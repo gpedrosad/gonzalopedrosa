@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { GuiaArticle, guiaMetadata } from "../guia-article";
 
-const title = "Ayudar a un familiar con adicción al juego";
+const title = "Cómo ayudar a un familiar ludópata sin desgastarte";
 const description =
-  "Señales de ludopatía en un cercano, cómo conversar sin pelear y cómo cuidar la plata y tu propio desgaste. Información general.";
+  "Señales de ludopatía en un familiar, cómo hablarle sin pelear, por qué no pagar sus deudas de juego y cómo cuidar la plata de la casa y tu desgaste.";
 const path = "/guias/familiar-con-ludopatia";
 
 export const metadata = guiaMetadata({ title, description, path });
@@ -15,8 +15,8 @@ export default function GuiaFamiliarLudopatiaPage() {
       breadcrumbLabel="Familiar con ludopatía"
       path={path}
       description={description}
-      updatedIso="2026-12-04"
-      updatedLabel="4 de diciembre de 2026"
+      updatedIso="2026-12-21"
+      updatedLabel="21 de diciembre de 2026"
       faqs={[
         {
           question: "¿Cómo ayudar a un ludópata?",

@@ -19,10 +19,10 @@ import {
 } from "@/lib/schemas";
 
 const description =
-  "Terapia online en Chile con psicólogo clínico por videollamada, desde cualquier región. Qué es la psicoterapia online y qué esperar de ella.";
+  "Qué es la psicoterapia online en Chile: sesiones por videollamada con psicólogo clínico desde cualquier región, cómo se cuida la privacidad y qué esperar.";
 
 export const metadata: Metadata = {
-  title: "Terapia online en Chile: psicólogo online",
+  title: "Terapia online en Chile: psicoterapia por videollamada",
   description,
   alternates: {
     canonical: "/terapia-online",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "es_CL",
     siteName: "Gonzalo Pedrosa - Psicólogo",
-    title: "Terapia online en Chile: psicólogo online",
+    title: "Terapia online en Chile: psicoterapia por videollamada",
     description,
     url: `${SITE_URL}/terapia-online`,
     type: "website",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terapia online en Chile: psicólogo online",
+    title: "Terapia online en Chile: psicoterapia por videollamada",
     description: getTwitterDescription(description),
     images: ["/og.png"],
   },
