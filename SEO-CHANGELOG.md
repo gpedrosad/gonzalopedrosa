@@ -2,6 +2,29 @@
 
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
+## 2026-12-21 — Lote CTR y descanibalización 2026-12-21: familiar con ludopatía, online vs presencial y /terapia-online
+
+Copy: claude-opus-5-5. Aplicado 2026-12-21. Medir 2027-01-04 (14 d). No se tocaron `/ads/*` ni `/sitelink/*`. Solo title, meta (y fechas `updated` de las dos guías). Sin cambios de cuerpo, FAQ, H1 de `/terapia-online`, `published-guides.ts` ni `organic-routes.ts`.
+
+Métricas 28 d más recientes ya registradas en este changelog (GSC `sc-domain:gonzalopedrosa.cl`; no hay corte vivo 2026-12-21 en el repo). Diferenciación de intención: la guía de familiar cubre «cómo ayudar a un ludópata» sin desgastarte; la guía compara formatos; el hub define qué es la psicoterapia online por videollamada y deja de pelear por «psicólogo online».
+
+### `/guias/familiar-con-ludopatia`
+
+Antes (28 d al 2026-12-04): 0 clics / 65 impr / CTR 0,00 % / pos 14,3. Queries 90 d: «ludopatia» 6 impr p89,7; «como ayudar a un ludopata» 5 impr p95; «ayuda a ludopatía» 4 impr p95; «ayuda a ludopatas» 1 impr p98; «psiquiatra ludopatia» 1 impr p94.
+Consulta objetivo: «cómo ayudar a un familiar ludópata / como ayudar a un ludopata». Title `Ayudar a un familiar con adicción al juego` → `Cómo ayudar a un familiar ludópata sin desgastarte` (50). Meta → «Señales de ludopatía en un familiar, cómo hablarle sin pelear, por qué no pagar sus deudas de juego y cómo cuidar la plata de la casa y tu desgaste.» (148). H1: igual a title (misma constante). Motivo: el title anterior no copiaba la consulta «cómo ayudar»; la meta nombra familiar, pelear, deudas de juego y desgaste, distinto de `/preguntas/pareja-con-adiccion-al-juego` (pareja) y de `/tratamiento-ludopatia-chillan` (atención).
+Modelo: claude-opus-5-5. Aplicado 2026-12-21. Medir 2027-01-04 (14 d).
+
+### `/guias/terapia-online-o-presencial`
+
+Antes (28 d al 2026-11-14): 0 clics / 101 impr / CTR 0,00 % / pos 38,5. Queries: «psicólogo online o presencial» 0/13 p40,2; «terapia presencial vs online» 0/11 p39,9; «¿es mejor la terapia online o presencial?» 0/11 p32,3; «diferencias entre terapia online y presencial» 0/10 p30,3.
+Consulta objetivo: diferencias / online vs presencial / cuál elegir. Title `Terapia online o presencial: ¿cuál es mejor?` → `Terapia online o presencial: diferencias y cuál elegir` (54). Meta → «Terapia online vs presencial: qué cambia, cuándo conviene cada formato y cómo elegir psicólogo online o presencial según tu privacidad y tus horarios.» (150). H1: igual a title (misma constante). Motivo: el snippet compara formatos (diferencias y elección) y no afirma «cuál es mejor», para no solaparse con `/preguntas/la-terapia-online-funciona` ni con el hub `/terapia-online`.
+Modelo: claude-opus-5-5. Aplicado 2026-12-21. Medir 2027-01-04 (14 d).
+
+### `/terapia-online`
+
+Antes (28 d al 2026-11-16): 0 clics / 52 impr / CTR 0,00 % / pos 53,5. Queries: «¿cómo es una sesión de psicología online?» 0/20 p65,7; «¿cómo funciona la terapia psicológica online?» 0/16 p64,2; «psicólogo online o presencial» 0/8 p37,9. El 2026-12-02 la query de sesión seguía partida con esta URL en pos ~66. Title `Terapia online en Chile: psicólogo online` → `Terapia online en Chile: psicoterapia por videollamada` (54) en `metadata.title`, `openGraph.title` y `twitter.title`. Meta → «Qué es la psicoterapia online en Chile: sesiones por videollamada con psicólogo clínico desde cualquier región, cómo se cuida la privacidad y qué esperar.» (154). H1: sin cambio (`Terapia online y psicoterapia online en Chile`). Motivo: el hub define el formato (qué es, videollamada, privacidad) y deja «psicólogo online» a `/psicologo-online-chillan` y el proceso a `/preguntas/como-funciona-la-terapia-psicologica-online`.
+Modelo: claude-opus-5-5. Aplicado 2026-12-21. Medir 2027-01-04 (14 d).
+
 ## 2026-12-20 — Contenido nuevo: alcohol + depresión y pasos concretos en guía de familiar con problema de alcohol
 
 ### `/guias/familiar-con-problema-de-alcohol`

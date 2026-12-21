@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { GuiaArticle, guiaMetadata } from "../guia-article";
 
-const title = "Terapia online o presencial: ¿cuál es mejor?";
+const title = "Terapia online o presencial: diferencias y cuál elegir";
 const description =
-  "Diferencias entre terapia online y presencial y cómo elegir: lugar privado, tiempos, horarios, motivo de consulta y qué cambia en cada formato.";
+  "Terapia online vs presencial: qué cambia, cuándo conviene cada formato y cómo elegir psicólogo online o presencial según tu privacidad y tus horarios.";
 const path = "/guias/terapia-online-o-presencial";
 
 export const metadata = guiaMetadata({ title, description, path });
@@ -37,8 +37,8 @@ export default function GuiaTerapiaOnlineOPresencialPage() {
             "Cuando no tienes ningún lugar privado donde conectarte, cuando sostener una conversación a través de una pantalla te resulta muy difícil, cuando hay un desborde agudo que pide contención en el mismo espacio, o cuando la evaluación apunta a medicación y necesitas a un psiquiatra. También si vives con varias personas y no logras acordar una hora tranquila. No es que lo presencial sea superior: es que en esas condiciones concretas funciona mejor.",
         },
       ]}
-      updatedIso="2026-11-02"
-      updatedLabel="2 de noviembre de 2026"
+      updatedIso="2026-12-21"
+      updatedLabel="21 de diciembre de 2026"
       relatedSite={[
         {
           href: "/terapia-online",
