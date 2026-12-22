@@ -666,7 +666,7 @@ export const guides: Guide[] = [
     breadcrumbLabel: "Duración del duelo",
     h1: "¿Cuánto dura un duelo normal?",
     lead: griefLead,
-    updated: "2026-12-03",
+    updated: "2026-12-22",
     sections: [
       {
         heading: "No hay un calendario único",
@@ -691,6 +691,27 @@ export const guides: Guide[] = [
           "El ánimo bajo puede acompañar al duelo y a veces pide su propia evaluación. Si además de la pena hay un apagón amplio del interés, conviene decirlo. La página de [depresión](/psicologo-depresion-chillan) separa ese tema. Esta guía solo responde cuánto dura: lo que dura tu vínculo con lo perdido, con una forma que va cambiando.",
         ],
       },
+      {
+        heading: "¿Cuánto debe durar un duelo? Factores que cambian el ritmo",
+        paragraphs: [
+          "Es muy común preguntarse cuánto debe durar un duelo, como si existiera un plazo después del cual ya deberías estar bien. Esa expectativa suele venir de frases bien intencionadas (ya pasó un año, tienes que seguir adelante), pero no refleja cómo funciona el proceso. El duelo no se cierra en una fecha. Lo habitual es que su intensidad vaya cambiando: al principio puede ocuparlo casi todo y, con el tiempo, el dolor encuentra un lugar distinto en tu vida. Si quieres revisar de dónde vienen algunas de estas ideas, en esta guía sobre [etapas y mitos del duelo](/guias/duelo-etapas-y-mitos) se explica por qué no existe una secuencia ni un calendario obligatorio.",
+          "Hay factores que influyen en el ritmo de cada persona. Uno es el tipo de vínculo: no se vive igual la pérdida de una pareja, de un hijo, de un padre o de una amistad cercana, y también pesa cuánto organizaba esa relación tu día a día. Otro es si la muerte era esperada o fue repentina. Una pérdida súbita, violenta o traumática suele dejar menos espacio para procesar lo ocurrido. También importan la red de apoyo con la que cuentas, los duelos acumulados (varias pérdidas en poco tiempo o duelos anteriores que quedaron pendientes) y las circunstancias de la pérdida: si hubo conflictos sin resolver, culpa, dificultades para despedirse o cambios económicos y familiares asociados. Por eso dos personas pueden vivir la misma pérdida con tiempos muy distintos sin que ninguna lo esté haciendo mal.",
+        ],
+      },
+      {
+        heading: "Duelo habitual y duelo prolongado: qué miran el DSM-5-TR y la CIE-11",
+        paragraphs: [
+          "En un duelo habitual, el dolor puede ser muy intenso y durar bastante, pero tiende a ir cambiando: aparecen momentos de alivio, recuperas de a poco algunas rutinas y el recuerdo de la persona empieza a convivir con otras partes de tu vida. Los manuales clínicos describen además una condición específica, el trastorno de duelo prolongado. Como referencia informativa, el DSM-5-TR considera que la pérdida haya ocurrido hace al menos 12 meses en adultos y al menos 6 meses en niños y adolescentes. La CIE-11, de la Organización Mundial de la Salud, habla de una respuesta de duelo que se mantiene por un periodo atípicamente largo, con una referencia de al menos 6 meses desde la pérdida, y aclara que ese plazo puede variar según el contexto cultural y religioso.",
+          "Estos plazos no bastan por sí solos. Lo que se observa va más allá del calendario: un anhelo intenso por la persona fallecida o una preocupación constante por ella, presentes casi todos los días, junto con un dolor emocional muy marcado. Pueden sumarse dificultad para aceptar la muerte, sensación de que una parte de ti murió con esa persona, entumecimiento emocional o la impresión de que la vida perdió sentido. Lo central es que esto produce un deterioro persistente en la vida diaria (trabajo, estudios, relaciones, autocuidado) y supera lo que se esperaría en tu entorno cultural. Estos criterios sirven para entender el tema, no para autodiagnosticarte: una evaluación clínica considera tu historia completa. También es frecuente confundir este cuadro con una depresión. En [¿es duelo o depresión?](/preguntas/duelo-o-depresion) encontrarás las diferencias principales.",
+        ],
+      },
+      {
+        heading: "Cómo transitar el duelo sin apurarlo",
+        paragraphs: [
+          "Una de las cosas que más suele ayudar es dar lugar a las oleadas de tristeza en vez de forzarte a estar bien. El dolor que se evita constantemente tiende a volver con más fuerza. Permitirte llorar, hablar de la persona o quedarte un rato con un recuerdo no significa que estés retrocediendo. Al mismo tiempo, sostener lo básico marca una diferencia: intentar dormir en horarios parecidos, comer aunque sea en porciones pequeñas, moverte un poco durante el día y no exigirte el mismo rendimiento de antes. El duelo cansa física y mentalmente, y cuidar estas rutinas mínimas te da una base para atravesarlo.",
+          "Apoyarte en personas cercanas también ayuda, aunque no siempre sepan qué decir. A veces basta con pedir algo concreto: compañía, ayuda con trámites o simplemente que te escuchen sin intentar resolver nada. Otra práctica útil es anticipar las fechas difíciles, como cumpleaños, aniversarios, Navidad o Año Nuevo. Pensar con tiempo cómo quieres vivir ese día (acompañado, con algún ritual sencillo o con menos exigencias) suele hacerlo más manejable que esperar a que llegue de golpe. Avanzar en el duelo no significa olvidar. Muchas personas encuentran formas de mantener un vínculo con quien murió mientras vuelven a construir su vida.",
+        ],
+      },
     ],
     related: [
       { href: "/preguntas/duelo-o-depresion", label: "¿Es duelo o depresión?" },
@@ -709,6 +730,21 @@ export const guides: Guide[] = [
         question: "¿El duelo tiene etapas obligatorias?",
         answer:
           "Las listas de etapas circulan harto y no describen a todas las personas. Rabia, pena y alivio pueden alternarse. No hay un orden que debas cumplir para hacer el duelo bien.",
+      },
+      {
+        question: "¿Cuánto debe durar un duelo normal?",
+        answer:
+          "No existe una duración fija para un duelo normal. Hay personas que sienten un alivio progresivo en algunos meses y otras que siguen viviendo momentos muy intensos después de uno o dos años, especialmente en fechas significativas. Más que el tiempo transcurrido, lo que suele orientar es si el dolor va cambiando: si aparecen momentos de calma, si recuperas de a poco tus rutinas y si el recuerdo de la persona empieza a convivir con otras partes de tu vida. Que la tristeza vuelva de vez en cuando forma parte del proceso.",
+      },
+      {
+        question: "¿Desde cuántos meses se considera duelo prolongado?",
+        answer:
+          "Como referencia clínica informativa, el DSM-5-TR habla de trastorno de duelo prolongado cuando han pasado al menos 12 meses desde la pérdida en adultos y al menos 6 meses en niños y adolescentes. La CIE-11 usa como referencia al menos 6 meses y considera el contexto cultural de cada persona. En ambos casos el tiempo es solo un criterio más: también deben estar presentes un anhelo o una preocupación intensa por la persona fallecida, un dolor emocional muy marcado y un deterioro importante en la vida diaria. Que el duelo dure más de esos plazos no significa por sí mismo que se trate de un trastorno, y no debería usarse como autodiagnóstico.",
+      },
+      {
+        question: "¿Cómo se diferencia un duelo largo de una depresión?",
+        answer:
+          "En el duelo, el dolor suele girar en torno a la persona que murió: la extrañas, la buscas en los recuerdos y la tristeza aparece en oleadas, muchas veces gatillada por lugares, fechas u objetos. Entre esas oleadas pueden convivir momentos de alivio o incluso de humor al recordarla. En la depresión, el ánimo bajo tiende a ser más generalizado y constante. Suele acompañarse de pérdida de interés en casi todo, sensación de inutilidad o culpa que no se relaciona solo con la pérdida, y una visión negativa de ti y del futuro. Ambos cuadros pueden coexistir, y distinguirlos requiere una evaluación clínica. Si en cualquier momento aparecen ideas de morir o de hacerte daño, es importante buscar ayuda de inmediato. En Chile existe la línea *4141 de prevención del suicidio, gratuita y disponible las 24 horas.",
       },
     ],
   },

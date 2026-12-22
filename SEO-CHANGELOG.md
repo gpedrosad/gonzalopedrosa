@@ -1,5 +1,9 @@
 # SEO Changelog — gonzalopedrosa.cl
 
+## 2026-12-22 — SEO contenido nuevo (refuerzo /preguntas/cuanto-dura-un-duelo)
+- **Página nueva**: ninguna (sin huecos reales sin canibalización).
+- **Refuerzo**: `/preguntas/cuanto-dura-un-duelo` (28d: 45 impr, pos 9,9, x1,81). Se agregaron 3 secciones puramente informativas (factores que cambian el ritmo con enlace a `/guias/duelo-etapas-y-mitos`, duelo habitual vs. duelo prolongado según referencias informativas del DSM-5-TR y CIE-11 con enlace a `/preguntas/duelo-o-depresion`, cómo transitar el duelo sin apurarlo) y 3 FAQs nuevas. `updated` actualizado a `2026-12-22`. Sin cambios en title/meta/H1 ni `/ads`/`/sitelink`.
+
 Historial anterior de lotes CTR en docs/seo/ctr-tracking.md.
 
 ## 2026-12-21 — Lote CTR y descanibalización 2026-12-21: familiar con ludopatía, online vs presencial y /terapia-online
