@@ -2,6 +2,17 @@
 
 Cada entrada registra la URL, la consulta, las métricas de antes (Search Console, `sc-domain:gonzalopedrosa.cl`), el cambio, la fecha y la fecha de medición (+14 días). No se tocan `/ads`, `/sitelink` ni las páginas locales de Chillán.
 
+## 2026-12-23 — Lote CTR (title/meta) · modelo claude-opus-5-5
+
+**Fecha del cambio:** 2026-12-23 · **Medir:** 2027-01-06 (14 d) · **Ventana base:** 28 d (2026-11-25..2026-12-22)
+
+| URL | Consulta objetivo | Impr | Clics | CTR | Pos antes | Cambio |
+|---|---|---:|---:|---:|---:|---|
+| /preguntas/que-es-la-erp-para-el-toc | «terapia erp» (0/7, p8.9) · «erp psicologia» (0/8, p22.2) | 106 | 0 | 0,0 % | 10.2 | Title «Terapia ERP para el TOC: qué es y cómo funciona» → «Terapia ERP: qué es en psicología y cómo se aplica al TOC»; meta → «En psicología, ERP es exposición con prevención de respuesta: te acercas a lo que dispara la obsesión sin hacer el ritual. Cómo se aplica al TOC y qué no es.» H1 sin cambios. 2.ª iteración (anterior: 08/11). |
+| /guias/terapia-online-es-segura | «¿es segura y confidencial la terapia psicológica por videollamada?» (0/22, p9.8) | 29 | 0 | 0,0 % | 9.6 | Title «¿Es segura la terapia online? Confidencialidad y límites» → «Terapia online por videollamada: ¿es segura y confidencial?»; meta → «Cuándo la terapia psicológica por videollamada es segura y confidencial: secreto profesional, grabaciones, registros, desventajas y qué hacer ante una crisis.» H1 sin cambios (fijado como literal). |
+
+**Notas:** ambas URLs quedan congeladas hasta 2026-12-30. /guias/que-es-el-tept no entra en este lote: su cambio del mismo día es de contenido, no de snippet, y no se mide como CTR.
+
 ## 2026-12-03 — CTR 2026-12-03: familiar con problema de alcohol y cuánto dura un duelo
 
 Search Console (último día completo 2026-12-02). 90d: 81 clics / 4.614 impr / CTR 1.76 % / pos 30.8. 7d (2026-11-26..2026-12-02): 6 clics / 681 impr / CTR 0.88 % / pos 36.8 vs prev7 (2026-11-19..2026-11-25): 7 clics / 569 impr / CTR 1.23 % / pos 35.9. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-17 (14 d).

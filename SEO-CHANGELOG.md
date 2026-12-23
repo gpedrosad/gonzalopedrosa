@@ -1,5 +1,35 @@
 # SEO Changelog — gonzalopedrosa.cl
 
+## 2026-12-23 — Corrida SEO combinada (CTR + contenido)
+
+**Modelo:** claude-opus-5-5 · **Datos:** GSC hasta 2026-12-22 (7 d: 4 clics / 682 impr / CTR 0,59 % / pos 33.1 vs 7 d previos: 10 / 740 / 1,35 % / 34.8).
+
+### Bloque A — CTR (solo title/meta, H1 sin cambios)
+- `/preguntas/que-es-la-erp-para-el-toc` — Title: «Terapia ERP para el TOC: qué es y cómo funciona» → «Terapia ERP: qué es en psicología y cómo se aplica al TOC». Meta nueva abre con «En psicología, ERP es exposición con prevención de respuesta…». Es la segunda iteración (la primera fue el 08/11). Sin tasas de éxito.
+- `/guias/terapia-online-es-segura` — Title: «¿Es segura la terapia online? Confidencialidad y límites» → «Terapia online por videollamada: ¿es segura y confidencial?». Meta orientada a «¿es segura y confidencial la terapia psicológica por videollamada?». El H1 se fija como literal (antes heredaba de `title`) para mantenerlo igual.
+
+### Bloque B1 — Página nueva
+- Skip: las consultas con demanda ya tienen URL dueña y el cluster online tiene canibalización activa.
+
+### Bloque B2 — Refuerzo `/guias/que-es-el-tept`
+- Sección nueva «TEPT, TPT y PTSD: qué significa cada sigla» (antes de «Cómo se reconoce»).
+- Sección nueva «Si acompañas a alguien con TEPT» (antes de «Cuándo consultar»), con enlaces a higiene del sueño, a «si un cercano habla de hacerse daño» y mención de la línea *4141.
+- 3 FAQs nuevas: TPT en psicología, TEPT vs trauma, tratamiento según OMS 2013.
+- related: +2 enlaces. `updated` → 2026-12-23. Title/meta/H1 sin cambios.
+
+### Bloque B3 — Ajustes
+- El hub /guias ya enlaza TEPT; sitemap automático.
+- Revisar o añadir enlaces entrantes desde /preguntas/que-hace-un-especialista-en-estres-postraumatico, /preguntas/que-es-un-trauma-psicologico y /guias/que-es-el-emdr.
+
+### Congelamientos nuevos
+- `/preguntas/que-es-la-erp-para-el-toc` y `/guias/terapia-online-es-segura`: hasta 2026-12-30 (medir CTR 2027-01-06).
+- `/guias/que-es-el-tept`: hasta 2026-12-30 (contenido).
+
+### No tocado
+- /ads, /sitelink, páginas locales de Chillán, URLs congeladas (/preguntas/cuanto-dura-un-duelo, /preguntas/pareja-con-adiccion-al-juego, /guias/familiar-con-ludopatia, /guias/familiar-con-problema-de-alcohol, /guias/terapia-online-o-presencial, /terapia-online, /guias/como-elegir-psicologo-online).
+
+_Aplicación: ejecutor Fase 2B. PR en rama seo/2026-12-23-combinado. En /guias/terapia-online-es-segura el H1 se fijó como literal (antes heredaba del title) para que no cambie con el title. Enlaces entrantes a TEPT: las páginas relacionadas ya lo enlazan (especialista 3, trauma 2, EMDR 3 enlaces), sin cambios. Sin página nueva._
+
 ## 2026-12-22 — SEO contenido nuevo (refuerzo /preguntas/cuanto-dura-un-duelo)
 - **Página nueva**: ninguna (sin huecos reales sin canibalización).
 - **Refuerzo**: `/preguntas/cuanto-dura-un-duelo` (28d: 45 impr, pos 9,9, x1,81). Se agregaron 3 secciones puramente informativas (factores que cambian el ritmo con enlace a `/guias/duelo-etapas-y-mitos`, duelo habitual vs. duelo prolongado según referencias informativas del DSM-5-TR y CIE-11 con enlace a `/preguntas/duelo-o-depresion`, cómo transitar el duelo sin apurarlo) y 3 FAQs nuevas. `updated` actualizado a `2026-12-22`. Sin cambios en title/meta/H1 ni `/ads`/`/sitelink`.
