@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { GuiaArticle, guiaMetadata } from "../guia-article";
 
-const title = "¿Es segura la terapia online? Confidencialidad y límites";
+const title = "Terapia online por videollamada: ¿es segura y confidencial?";
 const description =
-  "Qué significa que la terapia online sea segura: confidencialidad, registros, plataforma, desventajas del formato y qué hacer ante una crisis en sesión.";
+  "Cuándo la terapia psicológica por videollamada es segura y confidencial: secreto profesional, grabaciones, registros, desventajas y qué hacer ante una crisis.";
 const path = "/guias/terapia-online-es-segura";
 
 export const metadata = guiaMetadata({ title, description, path });
@@ -11,7 +11,7 @@ export const metadata = guiaMetadata({ title, description, path });
 export default function GuiaTerapiaOnlineEsSeguraPage() {
   return (
     <GuiaArticle
-      h1={title}
+      h1="¿Es segura la terapia online? Confidencialidad y límites"
       breadcrumbLabel="¿Es segura la terapia online?"
       path={path}
       description={description}

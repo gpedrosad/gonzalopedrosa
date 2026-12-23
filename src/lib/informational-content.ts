@@ -310,7 +310,7 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
   {
     cluster: "guias",
     slug: "que-es-el-tept",
-    updated: "2026-10-28",
+    updated: "2026-12-23",
     navLabel: "Qué es el TEPT",
     title: "Qué significa TEPT: definición, señales y cuándo consultar",
     h1: "Qué significa TEPT",
@@ -319,6 +319,20 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     answer:
       "TEPT significa trastorno de estrés postraumático. Aparece cuando un hecho que amenazó la vida, la integridad o la de alguien cercano ya pasó, y el recuerdo no queda archivado. Vuelve en imágenes, sueños o alarma, y la persona organiza el día para no toparse con él. No todo susto fuerte es un TEPT. La definición no reemplaza una evaluación.",
     sections: [
+      {
+        heading: "TEPT, TPT y PTSD: qué significa cada sigla",
+        paragraphs: [
+          "TEPT son las iniciales de trastorno de estrés postraumático, la sigla más usada en español. A veces aparece escrita como TPT, sobre todo en búsquedas o textos informales. En inglés se escribe PTSD, por post-traumatic stress disorder, y también se acorta a PTS o, en conversación, a «estrés postraumático». Todas nombran el mismo cuadro: no son diagnósticos distintos.",
+          "Cada palabra de la sigla dice algo. «Trastorno» indica que no es solo un mal momento: el malestar se sostiene y limita la vida. «Estrés» nombra la reacción de alarma del cuerpo. «Postraumático» marca el orden: la reacción aparece o sigue después de un hecho que amenazó la vida o la integridad, propia o de alguien cercano.",
+          "La definición sirve para entender la palabra, no para diagnosticarte. Que un hecho haya sido traumático tampoco significa que derive en TEPT, como se explica más abajo. El nombre lo pone una evaluación.",
+        ],
+        bullets: [
+          "TEPT: trastorno de estrés postraumático, la sigla habitual en español.",
+          "TPT: forma abreviada que aparece a veces en búsquedas; nombra lo mismo.",
+          "PTSD: la sigla en inglés (post-traumatic stress disorder).",
+          "Estrés postraumático: la forma corta de decirlo en una conversación.",
+        ],
+      },
       {
         heading: "Cómo se reconoce",
         paragraphs: [
@@ -345,6 +359,20 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
           "Anota, con calma, si el recuerdo vuelve solo, qué evitas y si la alerta ya cambia el sueño o la pega. Ese registro no diagnostica. Te da un lenguaje más preciso si después conversas con alguien.",
           "La guía de la OMS de 2013 sobre condiciones relacionadas con el estrés nombra, para adultos con TEPT, terapias centradas en el trauma. Entre ellas están la terapia cognitivo-conductual focalizada en el trauma y el EMDR, cuando las aplica personal de salud capacitado. Que una guía las nombre no dice cuál te corresponde ni en qué orden. Las fases del método están en [qué es el EMDR](/guias/que-es-el-emdr). Qué hace quien evalúa el recuerdo está en [qué hace un especialista en estrés postraumático](/preguntas/que-hace-un-especialista-en-estres-postraumatico). Esas terapias también se describen por videollamada cuando hay un lugar privado y continuidad. El formato en Chile está en [terapia psicológica online](/terapia-online). Cómo funciona ese proceso, de una semana a la otra, está en [cómo funciona la terapia psicológica online](/preguntas/como-funciona-la-terapia-psicologica-online). Si la duda es si puede servir, está en [¿la terapia online funciona?](/preguntas/la-terapia-online-funciona).",
           "El [ejercicio de estimulación bilateral](/emdr-autoadministrado) de este sitio es para un malestar leve. No reprocesa un TEPT. Si aparecen imágenes que no puedes guardar, la propia página pide que lo pares.",
+        ],
+      },
+      {
+        heading: "Si acompañas a alguien con TEPT",
+        paragraphs: [
+          "Quien convive con alguien con TEPT suele notar primero los cambios. Duerme mal, se sobresalta, evita ciertos lugares o temas, o parece estar lejos aunque esté en la misma pieza. Esas conductas no son exageración ni falta de voluntad: son parte de cómo el recuerdo sigue activo.",
+          "Para ayudar no hace falta que le pidas contar lo que pasó. Presionar para que relate el hecho, o para que enfrente de golpe lo que evita «para superarlo», puede activar más la alarma. Ayuda más ofrecer compañía, respetar su ritmo y conversar sobre cómo está hoy, no sobre la escena. El trabajo con el recuerdo corresponde a una terapia centrada en el trauma, con personal capacitado.",
+          "También ayuda cuidar lo cotidiano: horarios, descanso y momentos de calma. Algunas pautas para dormir están en [higiene del sueño](/guias/higiene-del-sueno), aunque no reemplazan un tratamiento cuando las pesadillas vienen del recuerdo. Si tu cercano habla de hacerse daño, los pasos están en [si un cercano habla de hacerse daño](/guias/si-un-cercano-habla-de-hacerse-dano). En Chile, la línea *4141 es gratuita y atiende las 24 horas.",
+        ],
+        bullets: [
+          "Pregúntale cómo está hoy, sin pedirle detalles del hecho.",
+          "Respeta lo que evita por ahora; no lo fuerces a enfrentarlo solo.",
+          "Si nota algo que lo activa, como un ruido o una fecha, no lo minimices.",
+          "Cuida también tu descanso: acompañar cansa.",
         ],
       },
       {
@@ -377,6 +405,21 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
         answer:
           "No. Sirve para reconocer señales. El nombre de TEPT lo pone una evaluación, no una lista leída en internet.",
       },
+      {
+        question: "¿Qué es TPT en psicología?",
+        answer:
+          "TPT suele usarse como forma abreviada de trastorno de estrés postraumático, que en español se escribe más seguido TEPT. En inglés es PTSD. Las tres siglas nombran el mismo cuadro: un hecho ya pasó y el recuerdo sigue activo, con imágenes, evitación y alerta.",
+      },
+      {
+        question: "¿TEPT y trauma son lo mismo?",
+        answer:
+          "No. El trauma es el hecho y la marca que deja. El TEPT es un cuadro posible después, cuando el recuerdo sigue activo y limita la vida. No todo trauma deriva en TEPT, y para saberlo hace falta una evaluación.",
+      },
+      {
+        question: "¿El TEPT tiene tratamiento?",
+        answer:
+          "Para adultos con TEPT, la guía de la OMS de 2013 nombra terapias centradas en el trauma, como la terapia cognitivo-conductual focalizada en el trauma y el EMDR, aplicadas por personal de salud capacitado. Que una guía las nombre no dice cuál te corresponde: eso se define en una evaluación.",
+      },
     ],
     related: [
       { href: "/preguntas/que-hace-un-especialista-en-estres-postraumatico", label: "Qué hace un especialista en estrés postraumático" },
@@ -389,6 +432,8 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
       { href: "/preguntas/la-terapia-online-funciona", label: "¿La terapia online funciona?" },
       { href: "/terapia-emdr-chillan", label: "Página de atención con EMDR" },
       { href: "/estres-postraumatico-chillan", label: "Estrés postraumático en Chillán" },
+      { href: "/guias/si-un-cercano-habla-de-hacerse-dano", label: "Si un cercano habla de hacerse daño" },
+      { href: "/guias/higiene-del-sueno", label: "Higiene del sueño" },
     ],
     product: EMDR_PRODUCT,
     safety:
@@ -1123,10 +1168,10 @@ const QUESTION_PAGES: InfoPage[] = [
     slug: "que-es-la-erp-para-el-toc",
     updated: "2026-11-28",
     navLabel: "Terapia ERP para el TOC",
-    title: "Terapia ERP para el TOC: qué es y cómo funciona",
+    title: "Terapia ERP: qué es en psicología y cómo se aplica al TOC",
     h1: "¿Qué es la terapia ERP para el TOC?",
     description:
-      "La ERP (o EPR) es exposición con prevención de respuesta: te acercas a lo que dispara la obsesión sin hacer el ritual. Qué no es y errores comunes.",
+      "En psicología, ERP es exposición con prevención de respuesta: te acercas a lo que dispara la obsesión sin hacer el ritual. Cómo se aplica al TOC y qué no es.",
     answer:
       "La terapia ERP es exposición con prevención de respuesta. En el TOC te acercas, de forma planificada, a lo que dispara la obsesión y no haces el ritual que normalmente baja la angustia. La ansiedad puede subir y bajar sin la compulsión. No es el peor miedo el primer día ni un plan para armarla sin evaluación.",
     sections: [
