@@ -230,12 +230,12 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
   {
     cluster: "guias",
     slug: "comunicacion-en-pareja",
-    updated: "2026-10-27",
+    updated: "2026-12-25",
     navLabel: "Comunicación en pareja",
-    title: "Comunicación en pareja y ciclos de discusión",
+    title: "Comunicación en pareja: cómo salir de la misma pelea",
     h1: "Comunicación en pareja: cuando la pelea se repite",
     description:
-      "Cómo se arma un ciclo de discusión en la pareja, qué lo mantiene y cómo pausar la misma pelea. Una guía para entender, no para reservar hora.",
+      "Por qué se repite la misma discusión en la pareja, qué la mantiene y cómo pausarla con frases y acuerdos concretos para volver a conversar sin escalar.",
     answer:
       "Muchas parejas no discuten un tema distinto cada vez: recorren el mismo ciclo. Una persona insiste, la otra se cierra, sube el volumen o el silencio, y al final las dos quedan con la sensación de que la otra no escuchó. El contenido (plata, celos, tareas, la familia) cambia. El circuito, no.",
     sections: [
