@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { GuiaArticle, guiaMetadata } from "../guia-article";
 
-const title = "Cómo elegir psicólogo online en Chile: qué revisar";
+const title = "Psicólogo online en Chile: cómo elegir y qué revisar";
 const h1 = "Cómo elegir psicólogo online en Chile";
 const description =
-  "Verifica la habilitación en el registro de la Superintendencia de Salud, qué preguntar antes de la primera hora, privacidad y cuándo no conviene online.";
+  "Guía para elegir psicólogo online en Chile: cómo verificar su registro en la Superintendencia de Salud y qué preguntar antes de la primera hora.";
 const path = "/guias/como-elegir-psicologo-online";
 
 export const metadata = guiaMetadata({ title, description, path });
@@ -50,8 +50,8 @@ export default function GuiaComoElegirPsicologoOnlinePage() {
             "Puede serlo, pero la seguridad depende de varias partes: la plataforma que se usa, cómo el profesional maneja la información y las condiciones en que tú te conectas. Si quieres revisar esos puntos en detalle, la guía sobre si la terapia online es segura los aborda por separado.",
         },
       ]}
-      updatedIso="2026-12-16"
-      updatedLabel="16 de diciembre de 2026"
+      updatedIso="2026-12-25"
+      updatedLabel="25 de diciembre de 2026"
       relatedSite={[
         {
           href: "/terapia-online",

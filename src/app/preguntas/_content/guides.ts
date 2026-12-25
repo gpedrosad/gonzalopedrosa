@@ -482,7 +482,7 @@ export const guides: Guide[] = [
       "¿Cada cuánto se va al psicólogo? Al inicio suele ser una vez por semana y después se puede espaciar. Qué considerar para decidir el ritmo en tu caso.",
     breadcrumbLabel: "Frecuencia de sesiones",
     h1: "¿Cada cuánto ir al psicólogo?",
-    updated: "2026-12-14",
+    updated: "2026-12-25",
     lead: frequencyLead,
     sections: [
       {
@@ -537,6 +537,22 @@ export const guides: Guide[] = [
           "Para espaciar: llegas a la sesión más a revisar avances que a ordenar urgencias.",
         ],
       },
+      {
+        heading: "Cómo varía la frecuencia según el motivo y la etapa",
+        paragraphs: [
+          "La respuesta a cada cuánto se va al psicólogo cambia según lo que traes. Un trabajo centrado en algo acotado, como preparar una conversación difícil o empezar a enfrentar una situación que evitas, suele pedir sesiones cercanas mientras ensayas, porque cada intento trae información para la hora siguiente. Un malestar más antiguo, o que toca varias áreas de tu vida, a veces necesita un ritmo estable por más tiempo, sin apuro por espaciar.",
+          "La etapa del proceso también pesa. Las primeras sesiones sirven para entender qué pasa y acordar objetivos. La etapa de práctica pide revisar seguido qué funcionó y qué no. El cierre suele ir más espaciado, para comprobar que lo aprendido se sostiene en tu vida diaria. Un mismo proceso puede pasar por los tres ritmos.",
+          "Si en paralelo tienes controles con un médico por medicación, la frecuencia de esos controles la define quien prescribe y no reemplaza a la de la psicoterapia. Son dos ritmos distintos, y conviene que ambos profesionales sepan cómo va el otro.",
+        ],
+      },
+      {
+        heading: "Si desde el inicio solo puedes ir cada dos semanas",
+        paragraphs: [
+          "A veces el presupuesto, los turnos de trabajo o el cuidado de otras personas solo permiten sesiones quincenales desde el primer día. Es un punto de partida válido si lo dices al comienzo y el plan se ajusta a ese ritmo, en vez de sostener en el papel un plan semanal que después no se cumple.",
+          "Con quince días entre una sesión y otra, el trabajo entre medio pesa más. Ayuda cerrar cada hora con una tarea breve y concreta. También sirve anotar durante la quincena qué pasó cuando apareció el problema y llegar con dos o tres puntos para revisar. Así la sesión no se gasta en reconstruir las dos semanas.",
+          "Conviene acordar desde el principio qué hacer si algo se complica entre medio: si es posible adelantar una sesión puntual, qué recursos usar mientras tanto y cuándo corresponde buscar ayuda urgente. Si más adelante cambian tus condiciones, se puede conversar un tramo con sesiones semanales, por ejemplo en la etapa de más práctica.",
+        ],
+      },
     ],
     related: [
       { href: "/primera-consulta-psicologo-chillan", label: "Qué ocurre en la primera consulta" },
@@ -571,6 +587,16 @@ export const guides: Guide[] = [
         question: "¿La terapia online cambia la frecuencia?",
         answer:
           "En general no: el ritmo se decide con los mismos criterios, mirando el problema, el riesgo y tu agenda. Lo que cambia es la logística, porque no hay traslado y necesitas un lugar privado y una conexión estable. A veces eso facilita sostener un horario semanal que de otro modo costaría cumplir.",
+      },
+      {
+        question: "¿Puedo ir al psicólogo solo cuando me siento mal?",
+        answer:
+          "Ir solo en los días malos convierte cada hora en contener la urgencia del momento. Queda poco espacio para entender el patrón o practicar algo distinto. Cuando un proceso ya avanzó, algunas personas acuerdan sesiones puntuales de revisión ante situaciones nuevas. Esa modalidad funciona mejor como etapa posterior que como forma de empezar.",
+      },
+      {
+        question: "¿Qué pasa con la frecuencia en vacaciones o feriados largos?",
+        answer:
+          "Una pausa planificada no deshace el trabajo hecho. Conviene avisarla con anticipación, acordar qué vas a practicar en ese tiempo y fijar antes de salir cuándo se retoma. Si en esos días aparece riesgo para tu vida o la de otra persona, busca ayuda urgente sin esperar la fecha de regreso.",
       },
     ],
   },

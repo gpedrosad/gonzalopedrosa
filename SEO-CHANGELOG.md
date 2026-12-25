@@ -1,5 +1,37 @@
 # SEO Changelog — gonzalopedrosa.cl
 
+## 2026-12-25 — Lote CTR clúster online/informacional + boost frecuencia de sesiones
+
+### Bloque A — CTR (snippet-only, sin cambios en H1 ni cuerpo)
+
+- **`/guias/como-elegir-psicologo-online`** (`src/app/guias/como-elegir-psicologo-online/page.tsx`)
+  - Title: «Cómo elegir psicólogo online en Chile: qué revisar» (50) → «Psicólogo online en Chile: cómo elegir y qué revisar» (52).
+  - Description → «Guía para elegir psicólogo online en Chile: cómo verificar su registro en la Superintendencia de Salud y qué preguntar antes de la primera hora.» (144).
+  - `updatedIso: "2026-12-25"`, `updatedLabel: "25 de diciembre de 2026"`.
+  - Motivo: 0/63 impr, pos 14.1. Se pone la query `psicologo online` al inicio del title y se cubre `hora psicologo online` en la meta.
+- **`/guias/comunicacion-en-pareja`** (`src/lib/informational-content.ts`)
+  - Title: «Comunicación en pareja y ciclos de discusión» (44) → «Comunicación en pareja: cómo salir de la misma pelea» (52).
+  - Description → «Por qué se repite la misma discusión en la pareja, qué la mantiene y cómo pausarla con frases y acuerdos concretos para volver a conversar sin escalar.» (151).
+  - Se elimina el cierre negativo «Una guía para entender, no para reservar hora.» y se reemplaza por un beneficio concreto e informativo.
+  - `updated: "2026-12-25"`.
+  - Motivo: 0/33 impr, pos 7.8, 14d 8 → 25 (+212.5%).
+
+### Bloque B — Content expansion
+
+- **CREATE:** omitido. `psicologo tept` (0/20) ya tiene dueñas: `/preguntas/que-hace-un-especialista-en-estres-postraumatico` y `/guias/que-es-el-tept`.
+- **BOOST `/preguntas/cada-cuanto-ir-al-psicologo`** (`src/app/preguntas/_content/guides.ts`)
+  - Nuevas secciones: «Cómo varía la frecuencia según el motivo y la etapa» y «Si desde el inicio solo puedes ir cada dos semanas».
+  - Nuevas FAQs: «¿Puedo ir al psicólogo solo cuando me siento mal?» y «¿Qué pasa con la frecuencia en vacaciones o feriados largos?».
+  - Sin cambios en title, description ni h1. `updated: "2026-12-25"`.
+  - Motivo: 2/149 impr, pos 11.1, 14d 38 → 111 (+192.1%). Queries principales en p21–p28.
+
+### Verificaciones
+
+- No se tocan `/ads/*` ni `/sitelink/*`.
+- No se crean páginas locales de Chillán.
+- Tono informacional, sin copy de venta ni llamados a agendar.
+- Sin cifras clínicas, tasas de éxito, precios ni «barato».
+
 ## 2026-12-23 — Corrida SEO combinada (CTR + contenido)
 
 **Modelo:** claude-opus-5-5 · **Datos:** GSC hasta 2026-12-22 (7 d: 4 clics / 682 impr / CTR 0,59 % / pos 33.1 vs 7 d previos: 10 / 740 / 1,35 % / 34.8).

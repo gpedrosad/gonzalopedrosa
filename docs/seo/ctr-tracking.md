@@ -2,6 +2,35 @@
 
 Cada entrada registra la URL, la consulta, las métricas de antes (Search Console, `sc-domain:gonzalopedrosa.cl`), el cambio, la fecha y la fecha de medición (+14 días). No se tocan `/ads`, `/sitelink` ni las páginas locales de Chillán.
 
+## 2026-12-25 — Seguimiento CTR (baseline GSC 28d: 2026-11-26..2026-12-23)
+
+| URL | Cambio | Clics | Impr | CTR | Pos | Revisión |
+|---|---|---|---|---|---|---|
+| `/guias/como-elegir-psicologo-online` | title + description | 0 | 63 | 0.0% | 14.1 | 2027-01-22 |
+| `/guias/comunicacion-en-pareja` | title + description | 0 | 33 | 0.0% | 7.8 | 2027-01-22 |
+| `/preguntas/cada-cuanto-ir-al-psicologo` | +2 secciones, +2 FAQs (sin cambio de snippet) | 2 | 149 | 1.3% | 11.1 | 2027-01-22 |
+
+### Detalle
+
+- **`/guias/como-elegir-psicologo-online`**
+  - Title nuevo: «Psicólogo online en Chile: cómo elegir y qué revisar» (52).
+  - Description nueva: 144 caracteres.
+  - Queries a vigilar: `psicologo online` (0/18, p19.4) y `hora psicologo online` (0/8, p10.4).
+  - Éxito esperado: primeros clics y CTR > 0% con posición estable o mejor.
+- **`/guias/comunicacion-en-pareja`**
+  - Title nuevo: «Comunicación en pareja: cómo salir de la misma pelea» (52).
+  - Description nueva: 151 caracteres, sin el cierre «no para reservar hora».
+  - Tendencia 14d: 8 → 25 impr.
+  - Éxito esperado: CTR > 0% manteniendo posición en el top 10.
+- **`/preguntas/cada-cuanto-ir-al-psicologo`**
+  - Boost de contenido, no prueba de snippet.
+  - Queries a vigilar: `cada cuánto se va al psicólogo` (p28.5), `cada cuanto ir al psicologo` (p21.5) y `cada cuanto es recomendable ir al psicologo` (p11.0).
+  - Éxito esperado: mejora de posición media en estas variantes.
+
+### Notas
+
+- Las fechas de fin de año (24-31 dic) pueden bajar las impresiones. Compara contra el mismo número de días y no saques conclusiones antes de la revisión de 28 días.
+
 ## 2026-12-23 — Lote CTR (title/meta) · modelo claude-opus-5-5
 
 **Fecha del cambio:** 2026-12-23 · **Medir:** 2027-01-06 (14 d) · **Ventana base:** 28 d (2026-11-25..2026-12-22)
