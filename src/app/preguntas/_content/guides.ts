@@ -213,7 +213,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Norwood, Moghaddam, Malins y Sabin-Farrell publicaron en 2018, en Clinical Psychology & Psychotherapy, una revisión sistemática con metaanálisis. Reunieron doce estudios de psicoterapia por videollamada, en tiempo real, comparada con la presencial. No es una app de autoayuda ni un chat.",
           "En la reducción del síntoma que cada estudio buscaba tratar, la videollamada no quedó por debajo del margen de no inferioridad que los autores habían fijado. La alianza de trabajo, esa sensación de estar en la misma tarea, sí se vio más débil que en la sala, y el intervalo de confianza cruzó ese margen. La ficha de la revisión está en Fuentes.",
-          "El método es distinto del canal. Una [terapia cognitivo-conductual](/preguntas/que-es-la-terapia-cognitivo-conductual), por ejemplo, se puede conversar en una sala o por videollamada. La pantalla no crea otra terapia.",
+          "El método es distinto del canal. Una [terapia cognitivo-conductual](/preguntas/que-es-la-terapia-cognitivo-conductual), por ejemplo, se puede conversar en una sala o por videollamada. La pantalla no crea otra terapia. Si lo que buscas es el paso a paso, está en [cómo funciona la terapia psicológica online](/preguntas/como-funciona-la-terapia-psicologica-online).",
         ],
       },
       {
@@ -388,7 +388,7 @@ export const guides: Guide[] = [
     breadcrumbLabel: "Pareja y juego",
     h1: "¿Qué hacer si tu pareja tiene adicción al juego?",
     lead: partnerLead,
-    updated: "2026-12-18",
+    updated: "2026-12-28",
     sections: [
       {
         heading: "Qué puedes hacer esta semana",
@@ -438,6 +438,21 @@ export const guides: Guide[] = [
           "«Si quieres, te acompaño a la primera hora.»",
         ],
       },
+      {
+        heading: "Comportamiento de un ludópata con su pareja: qué se suele ver",
+        paragraphs: [
+          "No hay una sola forma de actuar, pero algunas conductas se repiten cuando el juego se sale de control. Con la plata: gastos sin explicación, préstamos que se conocen tarde o cuentas que ya no quiere mostrar. Con el tiempo: horas que no calzan, salidas explicadas a medias o el celular siempre escondido.",
+          "También puede cambiar el trato: irritación después de perder, euforia después de ganar y distancia el resto del día. A veces pide perdón y promete que fue la última vez. Otras veces te culpa por desconfiar. La promesa puede ser sincera en ese momento y aun así no bastar para parar.",
+          "Ninguna de estas señales prueba por sí sola una ludopatía. Un gasto raro o un cambio de ánimo pueden tener otra explicación. Importa el conjunto: si se repite, si gira en torno a las apuestas y si sigue a pesar del daño. Qué es el trastorno está en [¿la ludopatía es una enfermedad?](/preguntas/la-ludopatia-es-una-enfermedad).",
+        ],
+      },
+      {
+        heading: "Cuando el problema ya no es solo el juego",
+        paragraphs: [
+          "El juego puede ayudar a entender una mentira o una deuda. No justifica que tu pareja te amenace, te empuje, te controle o te presione para entregar plata o firmar un crédito. Si eso pasa, tu seguridad va antes que convencerla de que tiene un problema con las apuestas.",
+          "Si hay peligro inmediato, busca un lugar seguro y llama a Carabineros al 133. Si tú o tu pareja hablan de hacerse daño, llama al *4141. La guía sobre [qué hacer si un cercano habla de hacerse daño](/guias/si-un-cercano-habla-de-hacerse-dano) resume los pasos.",
+        ],
+      },
     ],
     related: [
       { href: "/tratamiento-ludopatia-chillan", label: "Tratamiento de ludopatía en Chillán" },
@@ -471,6 +486,16 @@ export const guides: Guide[] = [
         question: "¿Y si mi pareja promete que no va a volver a apostar?",
         answer:
           "La promesa puede ser sincera y aun así no alcanzar por sí sola. Puedes recibirla sin pelear y mantener igual tus límites sobre la plata. Lo que da más información son los hechos sostenidos en el tiempo, como una evaluación hecha y menos movimientos sin explicar.",
+      },
+      {
+        question: "Mi esposo apuesta a escondidas, ¿qué hago primero?",
+        answer:
+          "Parte por los hechos: anota fechas, montos y cargos que hayas visto. Después elige un momento tranquilo, no justo después de una pérdida, y cuéntale qué viste y qué te preocupa. No necesitas discutir si es ludópata. Mientras tanto, separa la plata de los gastos básicos y evita cubrir deudas de juego. Sirve igual si quien apuesta es tu esposa o tu pareja.",
+      },
+      {
+        question: "¿Por qué mi pareja me miente sobre las apuestas?",
+        answer:
+          "Puede ser por vergüenza, por miedo a tu reacción o para seguir jugando sin que nadie se lo impida. Entender el motivo no te obliga a aceptar la mentira. Puedes decir qué información necesitas sobre la plata que comparten y qué vas a hacer tú si vuelve a ocultarla.",
       },
     ],
   },
