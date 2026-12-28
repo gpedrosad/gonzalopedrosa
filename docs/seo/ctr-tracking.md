@@ -235,3 +235,16 @@ Métricas de antes: Search Console `sc-domain:gonzalopedrosa.cl`, 28d = 2026-10-
 | /tratamiento-toc-chillan | erp psicologia (0/4 pos 17,8) / terapia erp toc | 0/29/0,00 %/7,2 | 0/5 vs 0/8 | sin cambio («Terapia ERP para el TOC: qué es y cómo se practica») | H1 sin cambio. Desc «Terapia ERP para el TOC, también llamada ERP TOC: te acercas al disparador y no haces el ritual. Se practica en Chillán u online, sin un plazo de sesiones.» → «Terapia ERP para el TOC en Chillán: te acercas al disparador y no haces el ritual. También se llama EPR o ERP TOC. Presencial u online, sin un plazo fijo.» (154) | Solo snippet; no expandir; no pedir indexación |
 
 Fecha de cambio: 2026-11-10. Fecha de medición: ~2026-11-24.
+
+## 2026-12-28 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
+
+### Bloque A — CTR (propuestas diferidas por congelamiento)
+- `/guias/familiar-con-ludopatia`: modificada el 2026-12-21 (#51, medición CTR 14 d abierta hasta 2027-01-04) → diferida.
+- `/preguntas/cuanto-dura-un-duelo`: reforzada el 2026-12-22 (#52, congelada 7 d hasta 2026-12-29) → diferida al 2026-12-30.
+
+### Bloque B — Contenido
+- **CREATE:** omitido (todas las queries candidatas ya tienen URL propia).
+- **BOOST `/preguntas/pareja-con-adiccion-al-juego`** (`src/app/preguntas/_content/guides.ts`): 28d 3/195 (1,54 %, p7,0; 7d 74 vs p7 41, +80 %). Se agregaron 2 secciones («Comportamiento de un ludópata con su pareja: qué se suele ver» y «Cuando el problema ya no es solo el juego») y 2 FAQs nuevas. Sin cambios en title/meta/H1. `updated: 2026-12-28`. Congelada hasta 2027-01-04; medir 2027-01-11.
+- **ADJUST:** enlace interno desde `/preguntas/la-terapia-online-funciona` hacia `/preguntas/como-funciona-la-terapia-psicologica-online` para consolidar el clúster online.
+- `/ads/*` y `/sitelink/*` sin tocar.
+
