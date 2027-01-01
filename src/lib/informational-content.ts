@@ -312,10 +312,10 @@ export const INFORMATIONAL_PAGES: InfoPage[] = [
     slug: "que-es-el-tept",
     updated: "2026-12-23",
     navLabel: "Qué es el TEPT",
-    title: "Qué significa TEPT: definición, señales y cuándo consultar",
+    title: "Qué es el TEPT (o TPT): significado, señales y qué hacer",
     h1: "Qué significa TEPT",
     description:
-      "TEPT significa trastorno de estrés postraumático: el hecho ya pasó y el recuerdo sigue activo, con imágenes, evitación y alerta. No todo susto es TEPT.",
+      "TEPT (o TPT) es el trastorno de estrés postraumático. Qué significa la sigla, qué señales mirar, cómo se diferencia de un trauma y cuándo consultar.",
     answer:
       "TEPT significa trastorno de estrés postraumático. Aparece cuando un hecho que amenazó la vida, la integridad o la de alguien cercano ya pasó, y el recuerdo no queda archivado. Vuelve en imágenes, sueños o alarma, y la persona organiza el día para no toparse con él. No todo susto fuerte es un TEPT. La definición no reemplaza una evaluación.",
     sections: [
@@ -2449,7 +2449,7 @@ const QUESTION_PAGES: InfoPage[] = [
         heading: "Qué no responde esta pregunta",
         paragraphs: [
           "No dice si te va a servir. No describe el minuto a minuto. No pone un precio. La boleta y el reembolso Isapre, sin copiar un monto, están en [reembolso Isapre en la terapia online](/preguntas/reembolso-isapre-terapia-online). El formato para cualquier región de Chile está en [terapias online](/terapia-online). La atención con sala en Chillán es [psicólogo online en Chillán](/psicologo-online-chillan).",
-          "La videollamada es para quien está en Chile. Esta ficha no abre sedes en otras ciudades.",
+          "La videollamada es para quien está en Chile. Esta ficha no abre sedes en otras ciudades. Qué revisar antes de decidir con quién atenderte está en [cómo elegir psicólogo online en Chile](/guias/como-elegir-psicologo-online).",
         ],
       },
     ],

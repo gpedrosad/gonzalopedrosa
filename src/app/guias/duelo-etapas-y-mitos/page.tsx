@@ -34,6 +34,11 @@ export default function GuiaDueloEtapasPage() {
       ]}
       relatedGuides={[
         {
+          href: "/preguntas/cuanto-dura-un-duelo",
+          label: "Cuánto dura un duelo",
+          note: "Por qué no hay un plazo fijo y qué factores cambian el ritmo.",
+        },
+        {
           href: "/preguntas/duelo-o-depresion",
           label: "Duelo o depresión",
           note: "Criterios para no confundir la pena con un ánimo bajo que pide otra mirada.",
@@ -125,6 +130,10 @@ export default function GuiaDueloEtapasPage() {
         puede cambiar de forma: menos constante, más en oleadas. Que una oleada
         te tome por sorpresa a los dos años no significa que volviste al día
         uno.
+      </p>
+      <p>
+        Qué influye en ese ritmo y cuándo conviene pedir una evaluación está en{" "}
+        <Link href="/preguntas/cuanto-dura-un-duelo">cuánto dura un duelo</Link>.
       </p>
       <h3>Si no lloras, no quieres</h3>
       <p>

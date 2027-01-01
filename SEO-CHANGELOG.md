@@ -1,5 +1,22 @@
 # SEO Changelog — gonzalopedrosa.cl
 
+## 2027-01-01 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
+
+GSC al 2026-12-30 (28d 2026-12-03..30). Modelo: claude-opus-5-6 (effort high, suscripción contacto, vía Orca). Aplicado y verificado por Grok Bot (build OK, render local OK).
+
+### Bloque A — CTR (medir 2027-01-15)
+- `/guias/que-es-el-tept` (28d 1/229, 0,44 %, p12,3; «que es tpt enfermedad» 0/6 p1): title → «Qué es el TEPT (o TPT): significado, señales y qué hacer»; meta con la sigla TPT. H1 igual.
+- `/preguntas/cuanto-dura-un-duelo` (0/36, p10,5; diferida del 28/12): solo meta (sin siglas de manuales); title y H1 iguales.
+
+### Bloque B — Contenido
+- CREATE: omitido (candidatas con URL propia; «certificado psicológico» es servicio local).
+- BOOST propuesto `/guias/familiar-con-problema-de-alcohol` (sección «cómo ayudar a alguien que está borracho» + 2 FAQs): NO aplicado; son indicaciones de seguridad sin fuente verificada y quedan para revisión clínica de Gonzalo.
+- ADJUST: 3 enlaces internos al clúster de duelo hacia `/preguntas/cuanto-dura-un-duelo` (desde /guias/duelo-etapas-y-mitos y /guias/acompanar-a-alguien-en-duelo); enlace desde /preguntas/como-funciona-la-terapia-psicologica-online a /guias/como-elegir-psicologo-online; `/guias/como-elegir-psicologo-online` agregada a organic-routes.ts (lastModified 2026-12-25) para que el sitemap no use la fecha genérica.
+
+### Mediciones
+- `/guias/como-elegir-psicologo-online` (boost 16/12, 14 d): 0/36 p14,4 → 0/0 — sin impresiones del 17 al 30/12 (responde 200, index, canonical propia). Revisar en GSC (Inspección de URL) y decidir el 2027-01-08.
+- `/preguntas/como-es-una-sesion-de-psicologia-online` (boost 02/12, 28 d): 1/40 p13,5 → 0/38 p21,9 — peor en posición; revisar el 2027-01-15.
+
 ## 2026-12-28 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
 
 ### Bloque A — CTR (propuestas diferidas por congelamiento)

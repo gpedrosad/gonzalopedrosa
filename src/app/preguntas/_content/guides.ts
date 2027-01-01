@@ -713,7 +713,7 @@ export const guides: Guide[] = [
     path: "/preguntas/cuanto-dura-un-duelo",
     title: "¿Cuánto dura un duelo? Lo normal y cuándo consultar",
     description:
-      "No hay un plazo único: el dolor vuelve en olas. Para hablar de duelo prolongado, el DSM-5-TR usa cerca de doce meses en adultos y la CIE-11, seis meses.",
+      "No hay un plazo fijo: lo habitual es que el dolor cambie y vuelva en olas. Qué alarga un duelo, qué es esperable y cuándo conviene pedir una evaluación.",
     breadcrumbLabel: "Duración del duelo",
     h1: "¿Cuánto dura un duelo normal?",
     lead: griefLead,

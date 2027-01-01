@@ -254,6 +254,7 @@ export const ORGANIC_SITEMAP_ENTRIES: OrganicSitemapEntry[] = [
   { route: "/guias/higiene-del-sueno", lastModified: "2026-10-28", changeFrequency: "monthly", priority: 0.7 },
   { route: "/guias/emocion-y-comida", lastModified: "2026-10-23", changeFrequency: "monthly", priority: 0.7 },
   { route: "/guias/regulacion-emocional", lastModified: "2026-10-23", changeFrequency: "monthly", priority: 0.7 },
+  { route: "/guias/como-elegir-psicologo-online", lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.72 },
   { route: "/guias/terapia-online-es-segura", lastModified: "2026-11-30", changeFrequency: "monthly", priority: 0.72 },
   {
     route: "/guias/familiar-con-problema-de-alcohol",
