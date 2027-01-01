@@ -2,6 +2,15 @@
 
 Cada entrada registra la URL, la consulta, las métricas de antes (Search Console, `sc-domain:gonzalopedrosa.cl`), el cambio, la fecha y la fecha de medición (+14 días). No se tocan `/ads`, `/sitelink` ni las páginas locales de Chillán.
 
+## 2027-01-01 — CTR TEPT y cuánto dura un duelo (medir 2027-01-15)
+
+Modelo: claude-opus-5-6 vía Orca. Baseline GSC 28d 2026-12-03..30.
+
+| URL | Query | Impr | Clics | CTR | Pos | Cambio |
+|---|---|---|---|---|---|---|
+| /guias/que-es-el-tept | que es tpt enfermedad (0/6 p1) | 229 | 1 | 0,44 % | 12,3 | title + meta |
+| /preguntas/cuanto-dura-un-duelo | cuanto dura un duelo (0/1 p72) | 36 | 0 | 0 % | 10,5 | meta |
+
 ## 2026-12-25 — Seguimiento CTR (baseline GSC 28d: 2026-11-26..2026-12-23)
 
 | URL | Cambio | Clics | Impr | CTR | Pos | Revisión |

@@ -39,6 +39,11 @@ export default function GuiaAcompanarDueloPage() {
           note: "Para no exigirle a la otra persona una escalera de etapas que no existe.",
         },
         {
+          href: "/preguntas/cuanto-dura-un-duelo",
+          label: "Cuánto dura un duelo",
+          note: "Para no ponerle a la otra persona un plazo que no existe.",
+        },
+        {
           href: "/guias/si-un-cercano-habla-de-hacerse-dano",
           label: "Si un cercano habla de hacerse daño",
           note: "Si la pena incluye ideas de no querer seguir, cambia el tipo de ayuda.",
